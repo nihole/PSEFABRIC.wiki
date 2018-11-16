@@ -1,2 +1,2 @@
 
-![](https://github.com/nihole/PSEFABRIC/PSEF_DOCS/DOCS/data-flow-scheme.jpg)
+![](https://github.com/nihole/PSEFABRIC/PSEF_DOCS/data-flow-scheme.jpg)
