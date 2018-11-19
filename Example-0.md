@@ -81,9 +81,9 @@ So let's create the structure.
 conf t
 structure data-centers [ none DC1 DC2 DC3 ]
 structure equipment [ none dc1_sw1 dc1_fw1 dc3_r1 dc3_sw1 dc2_fw1 dc2_sw1 ]
-structure vrf [ none DMZ TRUST VRF1 VRF2 VRF3 ]
-structure zone [ none ]
-structure interface [ none e0/0 e0/1 e0/2 e0/3 ]
+structure VRFs [ none DMZ TRUST VRF1 VRF2 VRF3 ]
+structure zones [ none ]
+structure interfaces [ none e0/0 e0/1 e0/2 e0/3 ]
 structure vlans none vlan-number 0
 structure vlans  Vlan111 vlan-number 111
 structure vlans Vlan112 vlan-number 112
