@@ -130,15 +130,15 @@ address-sets dc2-vlan221-set addresses dc2-vlan221
 
 
 ```
-applications http-app prot 6 ports destination-port-range lower-port 80 upper-port 80
-applications https-app prot 6 ports destination-port-range lower-port 443 upper-port 443
-applications icmp-app prot 1
+services http-app prot 6 ports destination-port-range lower-port 80 upper-port 80
+services https-app prot 6 ports destination-port-range lower-port 443 upper-port 443
+services icmp-app prot 1
 ```
 
 As in the previous examples, we have to create application-sets.
 ```
-application-sets web-app-set applications [ http-app https-app ]
-application-sets icmp-app-set applications  [ icmp-app ]
+service-sets web-app-set applications [ http-app https-app ]
+service-sets icmp-app-set applications  [ icmp-app ]
 ```
 
 ### Create policies
