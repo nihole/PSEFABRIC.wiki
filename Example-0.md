@@ -137,14 +137,14 @@ services icmp-app prot 1
 
 As in the previous examples, we have to create application-sets.
 ```
-service-sets web-app-set applications [ http-app https-app ]
-service-sets icmp-app-set applications  [ icmp-app ]
+service-sets web-app-set services [ http-app https-app ]
+service-sets icmp-app-set services  [ icmp-app ]
 ```
 
 ### Create policies
 
 ```
-policies test match source-address-sets [ dc1-vlan111-set dc1-vlan112-set ] destination-address-sets dc2-vlan221-set application-sets [ icmp-app-set web-app-set ]
+policies test match source-address-sets [ dc1-vlan111-set dc1-vlan112-set ] destination-address-sets dc2-vlan221-set service-sets [ icmp-app-set web-app-set ]
 ```
 
 ### Commit
