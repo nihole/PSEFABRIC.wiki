@@ -74,6 +74,7 @@ Maybe you also need to install some modules.
   * `sudo pip install deepdiff`
   * `sudo pip install ncclient`
 * install nesassary perl modules:
+  * `sudo apt-get install libnet-ssh-perl`
   * `sudo cpan Net::Netconf::Manager` 
   * `sudo cpan Net::Telnet::Cisco`
   * `sudo cpan Net::SSH2`
