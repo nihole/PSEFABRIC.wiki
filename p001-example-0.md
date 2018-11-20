@@ -17,7 +17,7 @@ This example shows how to create
 
 ### Zero configuration
 
-Ensure that you are in p001 project ([Projects](https://github.com/nihole/PSEFABRIC/wiki/Projects) 
+Ensure that you are in p001 project ([Projects](https://github.com/nihole/PSEFABRIC/wiki/Projects) )
 
 It is assumed that this test starts with a zero configuration.
 So, let's start by cleaning some of the possible previous configurations.
@@ -51,6 +51,7 @@ All configuration of PSEFABRIC will be done in this window.
 In this point, we have 3 terminal sessions.
 
 Now we may begin our configurations.
+( See also `$PROJECT/DOCS/EXAMPLES/DC1_DC2` ) 
 
 ### Create structure
 
