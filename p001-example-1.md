@@ -40,7 +40,7 @@ At this point, we have 3 terminal sessions.
 
 Now we may begin our configurations.
 
-### Addition
+### Add new configuration
 
 * `cd $PROJECT/PSEF_DOCS/EXAMPLES/INIT/AD`
 * `more term_download.conf`
