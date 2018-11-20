@@ -96,8 +96,6 @@ export CONFD_DIR=/opt/QA/CONFD
 Now every time when you create a new terminal session the variables PSEFABRIC, PROJECT, CONFD_DIR will be
 downloaded to the shell.
 
-That's all.
-
 ### Additional modules
 
 Maybe you also need to install some modules.
