@@ -6,7 +6,7 @@
 
 * PSEFABRIC approach.
 
-For simplicity, the layers 2 through 5 of [Psefabric Management Data Flow Model](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-Management-Data-Flow-Model) are represented by one element "Demultiplexer & Configuration Layers" and layers 5, 6 are labeled as "Automation Layers".
+For simplicity, the layers 2 through 4 of [Psefabric Management Data Flow Model](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-Management-Data-Flow-Model) are represented by one element "Demultiplexer & Configuration Layers" and layers 5, 6 are labeled as "Automation Layers".
 
 ![Psefabric approach:](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/psefabric_approach.jpg)
  
