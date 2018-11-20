@@ -1,4 +1,3 @@
-_20.11.2018 Installation procedure was changed.
 _You can see all the steps on the_ [video](https://youtu.be/eHvZhgE3gY4)_
 
 The installation process is simple. You can use VM for this purpose.
@@ -8,9 +7,7 @@ Here is a step-by-step instruction for Ubuntu.
 
 ### Variables
 
-$PSEFABRIC is any path by which you want to install PSEFABRIC.
-
-`$CONFD_DIR` is any path you want ConfD  (http://www.tail-f.com) been installed.
+`$PSEFABRIC` and `$CONFD_DIR` are environment variables represented any path where you want to install PSEFABRIC and CONFD (http://www.tail-f.com).
 
 These variables are used in our scripts. So, we have to assign paths to them.
 
@@ -49,10 +46,10 @@ If ConfD  (http://www.tail-f.com) has not been installed then you have to fulfil
 Now we need to install ConfD Basic (http://www.tail-f.com)
 
 Download ConfD Basic from the page http://www.tail-f.com/confd-basic/
- (in our examples we will use confd-basic-6.4.linux.x86_64 version)
+ (in our examples we will use confd-basic-6.6.linux.x86_64 version)
 ```
-cd confd-basic-6.4.linux.x86_64/
-sudo sh confd-basic-6.4.linux.x86_64.installer.bin $CONFD_DIR
+cd confd-basic-6.6.linux.x86_64/
+sudo sh confd-basic-6.6.linux.x86_64.installer.bin $CONFD_DIR
 cd $CONFD_DIR
 ```
 
@@ -75,10 +72,15 @@ Maybe you also need to install some modules.
   * `sudo pip install deepdiff`
   * `sudo pip install ncclient`
 * install nesassary perl modules:
-  * `sudo apt-get install libnet-ssh2-perl`
   * `sudo cpan Net::Netconf::Manager` 
   * `sudo cpan Net::Telnet::Cisco`
   * `sudo cpan Net::SSH2`
+
+Maybe also some additional modules are also needed. For example for Ubuntu 18.04 I also had to install:
+* `sudo apt-get install libnet-ssh2-perl`
+* `sudo apt-get install zlib`
+* `sudo apt-get install zlib1g-dev libxml2-dev`
+
 
 ### Start PSEFABRIC
 
