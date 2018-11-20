@@ -15,13 +15,9 @@ It is assumed that this test starts with a zero configuration.
 So, let's start by cleaning some of the possible previous configurations.
 
 ```
-sudo rm $PSEFABRIC/PSEFABRIC/PSEF_CONF/pse-config.xml*
-sudo rm $PSEFABRIC/PSEFABRIC/PSEF_CONF/EQ_CONF/*
-cd $CONFD_DIR/myprojects/psefabric
-sudo make stop clean
+cd $PSEFABRIC
+sh psef_clean.sh
 ```
-
-You also need to erase (wipe) the configuration of the laboratory equipment (to load the startup configurations).
 
 * Run the CONFD.
 
@@ -33,45 +29,39 @@ Don't close this window. You will see here if everything is fine.
 
 `sudo make cli` 
 
-All configuration of psefabric will be done in this window.
+All configuration of PSEFABRIC will be done in this window.
 
 * Create one more terminal session
 
-In this point, we have 3 terminal sessions.
+At this point, we have 3 terminal sessions.
 
 Now we may begin our configurations.
 
 ### Addition
 
-* `cd PSEF_DOCS/EXAMPLES/INIT/AD`
+* `cd $PROJECT/PSEF_DOCS/EXAMPLES/INIT/AD`
 * `more term_download.conf`
-* copy this output in the clipboard this output
-
-Of course, you may not use the cut-and-paste and enter the commands by hands one after another.
-
-Insert this configuration in CONFD (second terminal window)
-* `conf t`
-* past configuration from the clipboard
+* copy and paste this output in CONFD (second window, in configuration mode)
 * `commit`
 
 If there are some errors, you will see them in the first terminal window.
 If everything is fine configuration files will be created:
 
-Current config file of psefabric
-* `PSEF_CONF/pse-config.xml` 
+Current config file of PSEFABRIC
+* `$PSEFABRIC/PSEF_CONF/pse-config.xml` 
 
 Configuration files of MOs (real equipment)
 
-* `PSEF_CONF/EQ_CONF/dc1_fw1.xml`
-* `PSEF_CONF/EQ_CONF/dc1_sw1.txt`
-* `PSEF_CONF/EQ_CONF/dc2_fw1.txt`
-* `PSEF_CONF/EQ_CONF/dc2_sw1.txt`
-* `PSEF_CONF/EQ_CONF/dc3_r1.txt`
-* `PSEF_CONF/EQ_CONF/dc3_sw1.txt`
+* `$PSEFABRIC/PSEF_CONF/EQ_CONF/dc1_fw1.xml`
+* `$PSEFABRICPSEF_CONF/EQ_CONF/dc1_sw1.txt`
+* `$PSEFABRICPSEF_CONF/EQ_CONF/dc2_fw1.txt`
+* `$PSEFABRICPSEF_CONF/EQ_CONF/dc2_sw1.txt`
+* `$PSEFABRICPSEF_CONF/EQ_CONF/dc3_r1.txt`
+* `$PSEFABRICPSEF_CONF/EQ_CONF/dc3_sw1.txt`
 
 It's a good practice to open these files and check whether everything matches your wishes.
 
-To upload these configurations at lab equipment in the folder `PSEF_SCRIPTS/EQ_SCRIPTS` execute this command
+To upload these configurations at lab equipment in the folder `$PSEFABRIC/PSEF_SCRIPTS/EQ_SCRIPTS` execute this command
 * `perl load_all.pl`
 
 If everything is fine, the output will be something like this
