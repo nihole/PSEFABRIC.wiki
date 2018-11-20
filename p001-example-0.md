@@ -112,7 +112,7 @@ addresses dc2-vlan221 ipv4-prefix 10.202.1.0/24 structure  dc DC2 zone none devi
 ### Create address-sets
 
 In our realization, we always use address-sets in the policies. You may open access only between address-sets. 
-So even you want to open access only between single networks we have to create address-sets for them.
+So if you even want to open access only between single networks we have to create address-sets for them.
 So we have to create `dc1-vlan111-set`, `dc1-vlan112-set` and `dc2-vlan221-set`.
 
 
@@ -122,7 +122,7 @@ address-sets dc1-vlan112-set addresses dc1-vlan112
 address-sets dc2-vlan221-set addresses dc2-vlan221
 ```
 
-### Create applications
+### Create services
 
 
 ```
@@ -131,7 +131,7 @@ services https-app prot 6 ports destination-port-range lower-port 443 upper-port
 services icmp-app prot 1
 ```
 
-As in the previous examples, we have to create application-sets.
+As in the previous examples, we have to create service-sets.
 ```
 service-sets web-app-set services [ http-app https-app ]
 service-sets icmp-app-set services  [ icmp-app ]
