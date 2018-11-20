@@ -16,7 +16,7 @@ Project specific files are located in the folder $PSEFABRIC/PROJECTS/_project-na
 ### Project Switching
 
 To switch between projects
-go to $PSEFABRIC folder 
+* go in $PSEFABRIC folder 
 
 `cd $PSEFABRIC`
 
