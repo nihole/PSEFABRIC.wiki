@@ -1,7 +1,7 @@
 * [Home](https://github.com/nihole/PSEFABRIC/wiki)
  * [Installation](https://github.com/nihole/PSEFABRIC/wiki/Installation)
  * [Projects](https://github.com/nihole/PSEFABRIC/wiki/Projects)
- * [p001 examples](https://github.com/nihole/PSEFABRIC/wiki/poo1 examples)
+ * [p001 examples](https://github.com/nihole/PSEFABRIC/wiki/p001 examples)
    * [p001 example 0](https://github.com/nihole/PSEFABRIC/wiki/Example-0)
    * [Example 1](https://github.com/nihole/PSEFABRIC/wiki/Example-1)
    * [Example 2](https://github.com/nihole/PSEFABRIC/wiki/Example-2)
