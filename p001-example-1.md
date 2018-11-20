@@ -54,11 +54,11 @@ Current config file of PSEFABRIC
 Configuration files of MOs (real equipment)
 
 * `$PSEFABRIC/PSEF_CONF/EQ_CONF/dc1_fw1.xml`
-* `$PSEFABRICPSEF_CONF/EQ_CONF/dc1_sw1.txt`
-* `$PSEFABRICPSEF_CONF/EQ_CONF/dc2_fw1.txt`
-* `$PSEFABRICPSEF_CONF/EQ_CONF/dc2_sw1.txt`
-* `$PSEFABRICPSEF_CONF/EQ_CONF/dc3_r1.txt`
-* `$PSEFABRICPSEF_CONF/EQ_CONF/dc3_sw1.txt`
+* `$PSEFABRIC/PSEF_CONF/EQ_CONF/dc1_sw1.txt`
+* `$PSEFABRIC/PSEF_CONF/EQ_CONF/dc2_fw1.txt`
+* `$PSEFABRIC/PSEF_CONF/EQ_CONF/dc2_sw1.txt`
+* `$PSEFABRIC/PSEF_CONF/EQ_CONF/dc3_r1.txt`
+* `$PSEFABRIC/PSEF_CONF/EQ_CONF/dc3_sw1.txt`
 
 It's a good practice to open these files and check whether everything matches your wishes.
 
