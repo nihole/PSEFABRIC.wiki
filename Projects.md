@@ -20,6 +20,10 @@ To switch between projects
 
 `cd $PSEFABRIC`
 
+* remove all PSEFABRIC configuration 
+
+`sh psef_clean.sh`
+
 * change variable PROJECT in the file env
 ```
 vi env
