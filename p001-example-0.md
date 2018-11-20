@@ -108,7 +108,8 @@ There are 3 mandatory attributes for addresses
 ```
 addresses dc1-vlan111 ipv4-prefix 10.101.1.0/24 structure dc DC1 zone none device dc1_sw1 interface e0/0 vlan 111  vrf VRF1
 addresses dc1-vlan112 ipv4-prefix 10.101.2.0/24 structure dc DC1  zone none device dc1_sw1 interface e0/0 vlan 112 vrf VRF1
-addresses dc2-vlan221 ipv4-prefix 10.202.1.0/24 structure  dc DC2 zone none device dc2_sw1 interface e0/1 vlan 221 vrf TRUST
+addresses dc1-vlan121 ipv4-prefix 10.102.1.0/24 structure dc DC1  zone none device dc1_sw1 interface e0/0 vlan 121 vrf VRF2
+addresses dc2-vlan211 ipv4-prefix 10.201.1.0/24 structure  dc DC2 zone none device dc2_sw1 interface e0/1 vlan 211 vrf DMZ
 
 ```
 
@@ -120,9 +121,11 @@ So we have to create `dc1-vlan111-set`, `dc1-vlan112-set` and `dc2-vlan221-set`.
 
 
 ```
-address-sets dc1-vlan111-set addresses dc1-vlan111
+address-sets dc1-vlan111-set adresses dc1-vlan111
 address-sets dc1-vlan112-set addresses dc1-vlan112
-address-sets dc2-vlan221-set addresses dc2-vlan221
+address-sets dc1-vlan121-set addresses dc1-vlan121
+address-sets dc2-vlan211-set addresses dc2-vlan211
+address-sets dc1-vrf1-set addresses [ dc1-vlan111 dc1-vlan112 ]
 ```
 
 ### Create services
@@ -138,6 +141,13 @@ As in the previous examples, we have to create service-sets.
 ```
 service-sets web-app-set services [ http-app https-app ]
 service-sets icmp-app-set services  [ icmp-app ]
+```
+
+### Create applications
+
+```
+applications none
+application-set none applications none
 ```
 
 ### Create policies
