@@ -12,7 +12,7 @@ So we have a straightforward view from the level of application and a very compl
 
 But the good news is that if your network infrastructure has been created, then for that particular infrastructure
 almost all of these things are now determined, and we no longer need to think about it.
-We usually have a limited set of daily operational tasks. Sometimes we have to add/change some equipment, sometimes we have to change the design/routing / ... but usually not often.
+We usually have a limited set of daily operational tasks. 
 
 The very general idea of PSEFABRIC is to take some important isolated set of operational actions (create subnets or security rules for example) and provide a simple interface for them.
 
