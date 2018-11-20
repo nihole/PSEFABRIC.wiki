@@ -41,4 +41,12 @@ export PROJECT=$PSEFABRIC/PROJECTS/new_project
 
 `sh psef_conf.sh`
 
+* in all open terminal sessions execute
+
+`source ./enc`
+
+* ensure that you are in the correct project
+
+`echo $PROJECT`
+
 
