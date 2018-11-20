@@ -16,17 +16,19 @@ Project specific files are located in the folder $PSEFABRIC/PROJECTS/_project-na
 ### Project Switching
 
 To switch between projects
-* go to $PSEFABRIC folder 
+go to $PSEFABRIC folder 
+
 `cd $PSEFABRIC`
+
 * change variable PROJECT in the file env
 ```
 vi env
 export PROJECT=$PSEFABRIC/PROJECTS/_project-name_
 ```
 * copy environment variables in /etc/profile.d/ and install new CONFD interface (YANG)
-```
-sh psef_conf.sh
-```
+
+`sh psef_conf.sh`
+
 
 ### Project p000
 
