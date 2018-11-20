@@ -155,7 +155,7 @@ application-set none applications none
 ### Create policies
 
 ```
-policies test match source-address-sets [ dc1-vlan111-set dc1-vlan112-set ] destination-address-sets dc2-vlan221-set service-sets [ icmp-app-set web-app-set ] application-sets [ none ]
+policies test match source-address-sets [ dc1-vlan111-set dc1-vlan112-set ] destination-address-sets dc2-vlan211-set service-sets [ icmp-app-set web-app-set ] application-sets [ none ]
 ```
 
 ### Commit
