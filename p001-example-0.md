@@ -123,7 +123,7 @@ So we have to create `dc1-vlan111-set`, `dc1-vlan112-set` and `dc2-vlan221-set`.
 
 
 ```
-address-sets dc1-vlan111-set adresses dc1-vlan111
+address-sets dc1-vlan111-set addresses dc1-vlan111
 address-sets dc1-vlan112-set addresses dc1-vlan112
 address-sets dc1-vlan121-set addresses dc1-vlan121
 address-sets dc2-vlan211-set addresses dc2-vlan211
