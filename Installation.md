@@ -67,7 +67,8 @@ sudo cp -r $PSEFABRIC/PSEFABRIC/CONFD/* $CONFD_DIR/myprojects/psefabric/
 sudo cp $PSEFABRIC/PSEFABRIC/PSEF_YANG/* $CONFD_DIR/myprojects/psefabric/
 ```
 
-### 
+### Save the environment variables and YANG configuration implementation
+
 As mentioned before PSEFABRIC scripts use the CONFD_DIR and PSEFABIRC variables. 
 To switch between projects additional variable PROJECT is also used. 
 To copy environment variables in /etc/profile.d/ and install new CONFD interface (YANG)
@@ -123,13 +124,6 @@ Now to start the PSEFABRIC you need to start CONFD.
 ```
 cd $CONFD_DIR/myprojects/psefabric
 sudo make all start
-```
-Now you have to create one more terminal session and in the new window 
-
-```
-export CONFD_DIR='/opt/QA/CONFD'
-cd $CONFD_DIR/myprojects/psefabric
-sudo make cli
 ```
 
 Now you may configure PSEFABRIC.
