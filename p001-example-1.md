@@ -84,7 +84,7 @@ dc1_fw1 OK
 
 ### Remove Configuration
 
-* `cd $PSEFABRIC/PSEF_DOCS/EXAMPLES/INIT/RM`
+* `cd $PROJECT/PSEF_DOCS/EXAMPLES/INIT/RM`
 
 You have to repeat the same steps as in the previous example.
 But in this case (when we want to delete all configuration we've done) the easiest way is to perform the commands
@@ -94,7 +94,7 @@ But in this case (when we want to delete all configuration we've done) the easie
 
 ### Change Configuration
 
-* `cd $PSEFABRIC/PSEF_DOCS/EXAMPLES/INIT/CH`
+* `cd $PROJECT/PSEF_DOCS/EXAMPLES/INIT/CH`
 
 You have to repeat the same steps as in the Addition example.
 
