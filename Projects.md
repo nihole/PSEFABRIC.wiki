@@ -38,6 +38,7 @@ Create templates and change cfg.py aline to vendor/equipment specific.
 Change mult_cfg.py if necessary.
 
 6. MOs Configuration Loader layer.
+
 Create scripts for uploading configuration on MOs.
 
 
