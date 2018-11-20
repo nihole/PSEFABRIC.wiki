@@ -3,31 +3,20 @@
 
 In spite of the complexity of modern networks, the main task of them is, of course, traffic transmission and from the application point of view, only two simple things are usually required: subnets and connectivity. 
 
-But in reality, from the network architecture perspective, the task is certainly not so simple.
+But from the network architecture perspective, the task is certainly not so simple.
+We have to think about such things as physical connectivity, switching, routing, security, redundancy, performance, ...
 
-When you create a subnet, for example, you usually need 
+We also need to add the possibility of using different architectures, different vendors, and different equipment. As a result, for the same task, we have a huge number of possible realizations.
 
-* to set up and configure an interface 
-* to create a vlan on the correct devices and configure it on the correct interfaces
-* maybe you need to use VRRP/HSRP/GLBP
-* perhaps you also need to make some changes in the routing
-* etc.
+So we have a straightforward view from the level of applications and a very complicated picture from the network perspective. It means that we probably can't completely resolve this conflict in general. 
 
-When you are trying to open an access between networks the situation maybe even more complicated because 
+But the good news is that if your network infrastructure has been created, then for that particular infrastructure
+almost all of these things are now determined, and we no longer need to think about it.
+We usually have a limited set of daily operational tasks. Sometimes we have to add/change some equipment, sometimes we have to change the design/routing / ... but usually not often.
 
-* sometimes you want to use common stateless ACL 
-* but for some traffic you need to use stateful firewalls
-* you must configure routing correctly
-* you need to decide at which points of your network you want to control the traffic 
-* maybe you need to use PAT/NAT or VS
-* perhaps you want the traffic to be encrypted
-* etc.
+The very general idea of PSEFABRIC is to take some important isolated set of operational actions (create subnets or security rules for example) and provide a simple interface for them.
 
-We also need to add the possibility of using different architectures, different vendors, and different equipment. As a result for the same task, we have a huge number of possible realizations.
-
-So we have a straightforward view from the level of applications and a very complicated picture from the network perspective. It means that we probably can't completely resolve this conflict in general. But the good news is that if your network infrastructure has been created then for this particular infrastructure, this task is much easier and can be solved.
-   
-There are some approaches which usually used to resolving this problem.
+This idea is not new of course. There are some approaches which usually used for that.
 
 In general, we may 
 * change our network design and implement some new approach
