@@ -84,7 +84,7 @@ dc1_fw1...
 dc1_fw1 OK
 ```
 
-### Remove
+### Remove Configuration
 
 * `cd PSEF_DOCS/EXAMPLES/INIT/RM`
 
@@ -94,7 +94,7 @@ But in this case (when we want to delete all configuration we've done) the easie
 * `rollback configuration 0`
 * `commit`
 
-### Changing
+### Change Configuration
 
 * `cd PSEF_DOCS/EXAMPLES/INIT/CH`
 
@@ -102,23 +102,10 @@ You have to repeat the same steps as in the Addition example.
 
 ### Diagnostics and Troubleshooting
 
-* First of all, if something is wrong you usually can see it log in the first terminal window (where command `make start` has been executed)
-* Also you may see logs in the process of uploading of configuration to equipment.
+* First of all, if something is wrong you usually can see logs in the first terminal window (where command `make start` has been executed)
+* You also may see logs in the process of uploading of configuration to equipment.
 * And of course you may see the configuration of lab equipment make all usual diagnostics and troubleshooting.
-* You may check the configurations for the equipment in the folder `PSEF_CONF/EQ_CONF/'
-* There is a powerful debugging mechanism in this psefabric implementation. You may examine almost any essential internal data exchange. If debugging is on (you may turn it on/off in `PSEF_SCRIPTS/psef_debug.py`) this information is saved in the folder `PSEF_LOGS/`. 
-```
-user@ubuntu:~/CONFD/examples.confd/PSEFABRIC/PSEF_LOGS$ ls | grep -v 00
-address_index_new.txt
-address_index_old.txt
-address_set_index_new.txt
-address_set_index_old.txt
-cfg.txt
-cmd_for_host.txt
-ddiff.txt
-diff_dict.txt
-policy_index.txt
-psef_conf_new.txt
-psef_conf_old.txt
-```
+* You may check the configurations for the equipment in the folder `$PSEFABRIC/PSEF_CONF/EQ_CONF/'
+* There is a powerful debugging mechanism in this PSEFABRIC implementation. You may examine any essential internal data exchange. If debugging is on (you may turn it on/off in `$PSEFABRIC/PSEF_SCRIPTS/psef_debug.py`) this information is saved in the folder `$PSEFABRIC/PSEF_LOGS/`. 
+
 To understand the meaning and the place in the Psefabric Management Data Flow Model see [Detailed scheme of implementation](https://github.com/nihole/PSEFABRIC/wiki/Detailed-scheme-of-implementation)
