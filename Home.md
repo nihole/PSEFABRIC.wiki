@@ -43,7 +43,7 @@ PSEFABRIC meets all of these requirements.
 
 ### PSEFABRIC approach
 
-![Psefabric approach:](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/DOCS/psefabric_approach.jpg)
+![Psefabric approach:](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/psefabric_approach.jpg)
 
 PSEFABRIC is a new concept in the IT management as a service market.
 
@@ -74,7 +74,7 @@ The implementation of PSEFABRIC also:
 ### [Psefabric implementation](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-Implementation-Details)
 
 
-The implementation of the PSEFABRIC concept may vary. You may use different structures, a different global logic or even different suit of scripts. The main idea is that this approach is extremely flexible. You may apply this concept for various architects, vendors or set of equipment. And it may be done easily and in the cheapest way.
+The implementation of the PSEFABRIC concept may vary. You may use different structures, a different global logic or even different suit of scripts. The main idea is that this approach is extremely flexible. You may apply this concept to various architects, vendors or set of equipment. And it may be done easily and in the cheapest way.
 
 You can also use this approach in combination with other modern solutions, such as network fabrics, sdn, usual automation (scripts, templates, irreplaceable / puppets). In this case, PSEFABRIC gives you a simple and powerful method for integrating all these solutions into one logical management system. 
 
