@@ -5,7 +5,6 @@
    * [p001 example 0](https://github.com/nihole/PSEFABRIC/wiki/p001-example-0)
    * [p001 example 1](https://github.com/nihole/PSEFABRIC/wiki/p001-example-1)
    * [p001 example 2](https://github.com/nihole/PSEFABRIC/wiki/p001-example-2)
-   * [Example 3](https://github.com/nihole/PSEFABRIC/wiki/Example-3)
 * **Main principles**
    * [Psefabric Management Data Flow Model](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-Management-Data-Flow-Model)
    * [Structure](https://github.com/nihole/PSEFABRIC/wiki/Structure)
