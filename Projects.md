@@ -7,7 +7,7 @@ To demonstrate this principle, 3 different projects have been created:
 
 ### Project structure
 
-Look at [Psefabric Management Data Flow Model](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-Management-Data-Flow-Model). All projects have common Configuration Analyser (2) and Demultiplexer (3) layers. We almost don't need to change this scripts and this, of course, is a very good news. Only one file of Demultiplexer (3) layer we have to change - file responsible for [Global Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logic) (psef_logic.py).
+Look at [Psefabric Management Data Flow Model](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-Management-Data-Flow-Model). All projects have common Configuration Analyser (2) and Demultiplexer (3) layers. Usually we don't need to change these scripts and this, of course, is a very good news. Only one file of Demultiplexer (3) layer we have to change - file responsible for [Global Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logic) (psef_logic.py).
 
 As result, we have a folder $PSEFABRIC/PSEF_SCRIPT with scripts:
 ```
