@@ -17,6 +17,8 @@ This example shows how to create
 
 ### Zero configuration
 
+Ensure that you are in p001 project ([Projects](https://github.com/nihole/PSEFABRIC/wiki/Projects) 
+
 It is assumed that this test starts with a zero configuration.
 So, let's start by cleaning some of the possible previous configurations.
 
