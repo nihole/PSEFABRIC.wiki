@@ -51,7 +51,7 @@ All configuration of PSEFABRIC will be done in this window.
 In this point, we have 3 terminal sessions.
 
 Now we may begin our configurations.
-( See also `$PROJECT/DOCS/EXAMPLES/DC1_DC2` ) 
+( See also `$PROJECT/DOCS/EXAMPLES/EXAMPLE_0` ) 
 
 ### Create structure
 
