@@ -11,7 +11,7 @@ To demonstrate this principle, 3 different projects have been created:
 * p002
   * Equipment: Cisco ACI, Palo Alto FWs
   * Topology: 2 data-centers
-  * Managements: security rules, contracts
+  * Management: security rules, contracts
 
 ### Project specific and common configuration files. 
 
