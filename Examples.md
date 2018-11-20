@@ -1,15 +1,15 @@
 ### UNL Lab Description
 
 
-![UNL Sheme](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/EXAMPLES/UNL_LAB.png)
+![UNL Sheme](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/UNL_LAB.png)
 
 [video guide](https://youtu.be/jufT_dgLRqQ)
 
 ### Lab installation
 
-[Download Scheme](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/EXAMPLES/UNL_LAB.png)
+[Download Scheme](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/UNL_LAB.png)
 
-[Downlaod Lab](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/EXAMPLES/psefabric_lab.unl.zip)
+[Downlaod Lab](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/psefabric_lab.unl.zip)
 
 [The Emulated Virtual Environment for network](http://www.eve-ng.net) (EVE) is used.
 
