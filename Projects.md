@@ -45,7 +45,7 @@ for example, for the project p001 it should be
 
 `sh psef_conf.sh`
 
-* in all open terminal sessions execute
+* for all open terminal sessions execute
 
 ```
 cd $PSEFABRIC
