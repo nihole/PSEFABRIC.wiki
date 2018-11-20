@@ -43,7 +43,10 @@ export PROJECT=$PSEFABRIC/PROJECTS/new_project
 
 * in all open terminal sessions execute
 
-`source ./enc`
+```
+cd $PSEFABRIC
+source ./enc
+```
 
 * ensure that you are in the correct project
 
