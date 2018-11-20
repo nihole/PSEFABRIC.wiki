@@ -104,7 +104,7 @@ In this example, we create few policies between different subnets. This shows ho
  
 ### General Information
 
-All information about examples 1-3 is located in the folder `$PSEFABRIC/PSEF_DOCS/EXAMPLES/`.
+All information about examples 1-3 is located in the folder `$PROJECT/PSEF_DOCS/EXAMPLES/`.
 There are four folders there: `INIT`,  `LOOP`, `DC1_DC2`, `INIT+LOOP`.
 First three folders correspond to first three examples (1 - 3) and the fourth folder is the sum of the first and second examples.
 
