@@ -1,13 +1,13 @@
 
 * Network fabric approach.
 
-![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/DOCS/Network_fabric_approach.jpg)
+![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/Network_fabric_approach.jpg)
 
 * PSEFABRIC approach.
 
 For simplicity, the layers 2 through 5 of [Psefabric Management Data Flow Model](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-Management-Data-Flow-Model) are represented by one element "Demultiplexer & Configuration Layers" and layers 5, 6 are labeled as "Automation Layers".
 
-![Psefabric approach:](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/DOCS/psefabric_approach.jpg)
+![Psefabric approach:](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/psefabric_approach.jpg)
 
 PSEFABRIC is obtained as a result of additional logic over the existing infrastructure.
 Thus, from a management perspective, it looks like fabric, but regarding hardware, it's your network that has been before.
