@@ -27,7 +27,10 @@ sh psef_clean.sh
 
 ### Run the CONFD
 
-* `sudo make all start`. 
+```
+cd $CONFD_DIR/myprojects/psefabric
+sudo make all start
+```
 
 Don't close this window. 
 
