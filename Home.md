@@ -62,12 +62,8 @@ The implementation of PSEFABRIC also:
 
 * doesn't require additional equipment
 * significantly simplifies management and implementation of NaaS, IaaS, PaaS 
-   * [psefabric vs. old approach](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-vs.-Old-Approach)
 * gives the managing benefits of network fabrics (or sdn solutions), while retaining all the advantages of the traditional approach
-   * [psefabric vs. network fabric](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-vs.-Network-Fabric) 
-   * [psefabric vs. sdn](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-vs.-SDN) 
 * also provides benefits of usual automation (perl/python/etc. scripting, ansible, puppet), but gives additional powerful instruments
-   * [psefabric vs. automation](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-vs.-Automation)
 * makes it easy to implement the DevOps approach for the network
 * makes it easy to replace or add new equipment or even data centers ( you may easily change your vendors or change network architecture for example) 
 
