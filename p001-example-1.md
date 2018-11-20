@@ -40,7 +40,7 @@ Now we may begin our configurations.
 
 ### Add Configuration
 
-* `cd $PROJECT/PSEF_DOCS/EXAMPLES/INIT/AD`
+* `cd $PROJECT/PSEF_DOCS/EXAMPLES/EXAMPLE_1/AD`
 * `more term_download.conf`
 * copy and paste this output in CONFD (second window, in configuration mode)
 * `commit`
@@ -84,7 +84,7 @@ dc1_fw1 OK
 
 ### Remove Configuration
 
-* `cd $PROJECT/PSEF_DOCS/EXAMPLES/INIT/RM`
+* `cd $PROJECT/PSEF_DOCS/EXAMPLES/EXAMPLE_1/RM`
 
 You have to repeat the same steps as in the previous example.
 But in this case (when we want to delete all configuration we've done) the easiest way is to perform the commands
@@ -94,7 +94,7 @@ But in this case (when we want to delete all configuration we've done) the easie
 
 ### Change Configuration
 
-* `cd $PROJECT/PSEF_DOCS/EXAMPLES/INIT/CH`
+* `cd $PROJECT/PSEF_DOCS/EXAMPLES/EXAMPLE_1/CH`
 
 You have to repeat the same steps as in the Addition example.
 
