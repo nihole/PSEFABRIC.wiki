@@ -1,5 +1,5 @@
-_20.11.2018 Installtion procedure has been changed 
-_You can see all the steps on the_ [video](https://youtu.be/eHvZhgE3gY4)
+_20.11.2018 Installation procedure has been changed _
+You can see all the steps on the_ [video](https://youtu.be/eHvZhgE3gY4)
 
 The installation process is simple. You can use VM for this purpose.
 
