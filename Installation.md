@@ -67,6 +67,10 @@ sudo cp -r $PSEFABRIC/PSEFABRIC/CONFD/* $CONFD_DIR/myprojects/psefabric/
 sudo cp $PSEFABRIC/PSEFABRIC/PSEF_YANG/* $CONFD_DIR/myprojects/psefabric/
 ```
 
+### 
+As mentioned before PSEFABRIC scripts use the CONFD_DIR and PSEFABIRC variables. 
+To switch between projects variable PROJECT is also used. 
+
 That's all.
 
 ### Additional modules
