@@ -19,7 +19,7 @@ All projects have common Configuration Analyser (2) and Demultiplexer (3) layers
 
 All scripts which are common for all projects are located in the folder $PSEFABRIC/PSEF_SCRIPT.
 
-Project specific files are located in the folder $PSEFABRIC/PROJECTS/_project_.
+Project specific files are located in the folder $PROJECT.
 
 ### Project Switching
 
