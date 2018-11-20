@@ -17,9 +17,7 @@ Project specific files are located in the folder $PSEFABRIC/PROJECTS/_project-na
 
 To switch between projects
 * go to $PSEFABRIC folder 
-```
-cd $PSEFABRIC
-```
+`cd $PSEFABRIC`
 * change variable PROJECT in the file env
 ```
 vi env
