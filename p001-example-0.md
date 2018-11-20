@@ -6,8 +6,8 @@ This example shows how to create
 * structure
 * addresses
 * address-sets
-* applications
-* application-sets
+* services
+* service-sets
 * policies (access between networks)
 
 ### Preconditions
@@ -21,13 +21,9 @@ It is assumed that this test starts with a zero configuration.
 So, let's start by cleaning some of the possible previous configurations.
 
 ```
-sudo rm $PSEFABRIC/PSEFABRIC/PSEF_CONF/pse-config.xml*
-sudo rm $PSEFABRIC/PSEFABRIC/PSEF_CONF/EQ_CONF/*
-cd $CONFD_DIR/myprojects/psefabric
-sudo make stop clean
+cd $PSEFABRIC
+sh psef_clean.sh
 ```
-
-You also need to erase (wipe) the configuration of the laboratory equipment (to load the startup configurations).
 
 ### Run the CONFD
 
@@ -58,10 +54,10 @@ Then it will be used at the Demultiplexer Layer to determine which network equip
 
 In our examples, we use the next list of variables:
 * data-centers 
+* VRFs 
+* zones
 * equipment 
-* vrf 
-* zone 
-* interface 
+* interfaces 
 * vlans 
 
 The idea is to use these variables in [demultiplexing](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-Management-Data-Flow-Model) decision process. 
@@ -70,9 +66,9 @@ So we have to set possible values for these parameters. For our sheme it will be
 
 * data-centers: [ none DC1 DC2 DC3 ]
 * equipment: [ none dc1_sw1 dc1_fw1 dc3_r1 dc3_sw1 dc2_fw1 dc2_sw1 ]
-* vrf: [ none DMZ TRUST VRF1 VRF2 VRF3 ]
+* VRFs: [ none DMZ TRUST VRF1 VRF2 VRF3 ]
 * zone: [ none ]
-* interface: [ none e0/0 e0/1 e0/2 e0/3]
+* interfaces: [ none e0/0 e0/1 e0/2 e0/3]
 * vlans: [(name:Vlan111, number:111) (name:Vlan112, number:112) (name:Vlan121, number:121)  ...]
 
 So let's create the structure.
