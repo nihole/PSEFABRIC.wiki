@@ -5,4 +5,4 @@ To demonstrate this principle, 3 different projects have been created:
 * p001
 * p002
 
-## P000
+## Project p000
