@@ -5,4 +5,27 @@ To demonstrate this principle, 3 different projects have been created:
 * p001
 * p002
 
-## Project p000
+### Project structure
+
+Look at [Psefabric Management Data Flow Model](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-Management-Data-Flow-Model). All projects have common Configuration Management Engine and Configuration Analyser layers. We almost don't need to change this scripts and this, of course, a very good news. Only one file we have to change - file responsible for [Global Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logic) (psef_logic.py).
+
+As result, we have a folder $PSEFABRIC/PSEF_SCRIPT with scripts:
+```
+cda.py
+create_pse_config_initial.py
+multiplexer.py
+pse-config-initial.xml
+psefabric.py
+psef_debug.py
+psef_index.py
+versionfile.py
+xml-get.py
+```
+which is common for all projects.
+
+
+
+
+### Project p000
+
+This is project with a base configuration
