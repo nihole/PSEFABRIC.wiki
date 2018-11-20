@@ -25,20 +25,20 @@ which are common for all projects and don't need to be touched.
 
 What do we have to adapt? All other layers and PSEFABRIC Global Logic:
 
-1. Configuration Management Engine layer
-Adjust YANG files in accordance with the required interface
+1. Configuration Management Engine layer.
+Adjust YANG files in accordance with the required interface.
 
-3. Demultiplexer layer
-Change psef_logic.py file in accordance with Global Logic
+3. Demultiplexer layer.
+Change psef_logic.py file in accordance with Global Logic.
 
-4. Configurator
-Create templates and change cfg.py aline to vendor/equipment specific 
+4. Configurator layer.
+Create templates and change cfg.py aline to vendor/equipment specific.
 
-5. Configuration Encapsulator
-Change mult_cfg.py if necessary
+5. Configuration Encapsulator layer.
+Change mult_cfg.py if necessary.
 
-6. MOs Configuration Loader
-Create scripts for uploading configuration on MOs
+6. MOs Configuration Loader layer.
+Create scripts for uploading configuration on MOs.
 
 
 
