@@ -37,6 +37,10 @@ To switch between projects
 vi env
 export PROJECT=$PSEFABRIC/PROJECTS/new_project
 ```
+for example, for the project p001 it should be
+
+`export PROJECT=$PSEFABRIC/PROJECTS/p001`
+ 
 * copy environment variables in /etc/profile.d/ and install new CONFD interface (YANG)
 
 `sh psef_conf.sh`
@@ -51,5 +55,4 @@ source ./enc
 * ensure that you are in the correct project
 
 `echo $PROJECT`
-
 
