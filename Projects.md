@@ -11,7 +11,7 @@ Look at [Psefabric Management Data Flow Model](https://github.com/nihole/PSEFABR
 
 All scripts which are common for all projects are located in a folder $PSEFABRIC/PSEF_SCRIPT.
 
-Project specific files are located in the folder $PSEFABRIC/PROJECTS/_project-name_.
+Project specific files are located in the folder $PSEFABRIC/PROJECTS/_project_name_.
 
 ### Project Switching
 
@@ -23,7 +23,7 @@ To switch between projects
 * change variable PROJECT in the file env
 ```
 vi env
-export PROJECT=$PSEFABRIC/PROJECTS/_project-name_
+export PROJECT=$PSEFABRIC/PROJECTS/new_project-name
 ```
 * copy environment variables in /etc/profile.d/ and install new CONFD interface (YANG)
 
