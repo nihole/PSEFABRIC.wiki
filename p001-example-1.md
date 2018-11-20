@@ -7,8 +7,6 @@ This example shows how to manage (create/delete/change) vlans, networks, interfa
 * [Installation procedure](https://github.com/nihole/PSEFABRIC/wiki/Installation) has to be done
 * [EVE lab environment](https://github.com/nihole/PSEFABRIC/wiki/Examples) has to be installed
 
-**In our examples, we always suppose that our starting folder is $PSEFABRIC**
-
 ### Zero Configuration
 
 It is assumed that this test starts with a zero configuration.
