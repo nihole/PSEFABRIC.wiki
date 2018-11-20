@@ -52,7 +52,13 @@ cd confd-basic-6.6.linux.x86_64/
 sudo sh confd-basic-6.6.linux.x86_64.installer.bin $CONFD_DIR
 cd $CONFD_DIR
 ```
+With the default ConfD configuration confd.conf, the default value will not show. 
+We want to change that behavior in the confd.conf ConfD configuration. 
 
+For this purpose in confd.conf we have to add this line
+```
+<defaultHandlingMode>report-all</defaultHandlingMode>
+```
 Create folders for [Configuration Managent Engine](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-Management-Data-Flow-Model). The names of course may be different.
 ```
 sudo mkdir $CONFD_DIR/myprojects
@@ -76,7 +82,7 @@ Maybe you also need to install some modules.
   * `sudo cpan Net::Telnet::Cisco`
   * `sudo cpan Net::SSH2`
 
-Maybe also some additional modules are also needed. For example for Ubuntu 18.04 I also had to install:
+Maybe some additional modules are also needed. For example for Ubuntu 18.04 I also had to install:
 * `sudo apt-get install libnet-ssh2-perl`
 * `sudo apt-get install zlib`
 * `sudo apt-get install zlib1g-dev libxml2-dev`
