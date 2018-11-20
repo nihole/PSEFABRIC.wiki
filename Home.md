@@ -8,7 +8,7 @@ We have to think about such things as physical connectivity, switching, routing,
 
 We also need to add the possibility of using different architectures, different vendors, and different equipment. As a result, for the same task, we have a huge number of possible realizations.
 
-So we have a straightforward view from the level of applications and a very complicated picture from the network perspective. It means that we probably can't completely resolve this conflict in general. 
+So we have a straightforward view from the level of application and a very complicated picture from the network perspective. It means that we probably can't completely resolve this conflict in general. 
 
 But the good news is that if your network infrastructure has been created, then for that particular infrastructure
 almost all of these things are now determined, and we no longer need to think about it.
