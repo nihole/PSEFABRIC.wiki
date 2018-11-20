@@ -101,7 +101,7 @@ You have to repeat the same steps as in the Addition example.
 ### Diagnostics and Troubleshooting
 
 * First of all, if something is wrong you usually can see logs in the first terminal window (where command `make start` has been executed)
-* You also may see logs in the process of uploading of configuration to equipment.
+* You may also see logs in the process of uploading of configuration to equipment.
 * And of course you may see the configuration of lab equipment make all usual diagnostics and troubleshooting.
 * You may check the configurations for the equipment in the folder `$PSEFABRIC/PSEF_CONF/EQ_CONF/`
 * There is a powerful debugging mechanism in this PSEFABRIC implementation. You may examine any essential internal data exchange. If debugging is on (you may turn it on/off in `$PSEFABRIC/PSEF_SCRIPTS/psef_debug.py`) this information is saved in the folder `$PSEFABRIC/PSEF_LOGS/`. 
