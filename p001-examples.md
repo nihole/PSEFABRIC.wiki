@@ -86,8 +86,8 @@ Introduction. This example shows how to create/delete/change
     structure
     addresses
     address-sets
-    applications
-    application-sets
+    services
+    service-sets
     policies (access between networks)
 
 * Example 1
