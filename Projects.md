@@ -1,8 +1,8 @@
-One of the most significant advantages of PSEFABRIC is flexibility.
-It means that we rather easy may implement this approach to network infrastructure with a different design, vendors, equipment, topology, routing ...
+One of the most important advantages of PSEFABRIC is flexibility. This means that we can quite easily implement this approach to the network infrastructure with a different design, vendors, equipment, topology, routing ...
 
-To demonstrate this principle 3 different projects are created:
+To demonstrate this principle, 3 different projects have been created:
 * p000
 * p001
 * p002
 
+P000## 
