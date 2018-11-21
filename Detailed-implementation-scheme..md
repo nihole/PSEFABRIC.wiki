@@ -1,4 +1,4 @@
-### PMDFM Elements Interaction 
+### PMDFM elements interaction 
 
 ![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/PMDFM_logic.png)
 
@@ -16,5 +16,8 @@ To adjust the PSEFABRIC for a new project you need to adjust the next entities (
 * Encapsulation scripts
 * Loading scripts
 
+### Data exchange
+
+This scheme shows which data the different elements of PSEFABRIC exchange.
 
 ![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/PMDFM_Data_Exchange.png)
