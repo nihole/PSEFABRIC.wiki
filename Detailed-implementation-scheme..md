@@ -57,6 +57,4 @@ Here is the list of all python dictionaries used for data exchange:
 * cmd_for_host_diff
 * cfg
 
-There is a powerful debugging mechanism in this PSEFABRIC implementation. You may examine all essential internal data exchange. If debugging is on this information is saved in the folder $PSEFABRIC/PSEF_LOGS/. For ease of reading, they will be saved in json format.
-
-### psefabric.py
+There is a powerful debugging mechanism in this PSEFABRIC implementation. You may examine all essential internal data exchange. If debugging is on this information is saved in the folder $PSEFABRIC/PSEF_LOGS/. For ease of reading, they will be saved in json format ([Debugging](https://github.com/nihole/PSEFABRIC/wiki/Debugging))
