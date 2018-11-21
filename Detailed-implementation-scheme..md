@@ -1,3 +1,4 @@
+The detailed scheme of PMDFM realization:
 
 ![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/PMDFM_logic.png)
 
