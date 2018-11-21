@@ -8,6 +8,7 @@
  * [p000 examples](https://github.com/nihole/PSEFABRIC/wiki/p000-examples)
 * **Main principles**
    * [Psefabric Management Data Flow Model](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-Management-Data-Flow-Model)
+     * [Psefabric Management Data Flow Model](https://github.com/nihole/PSEFABRIC/wiki/Configuration-Management-Engine)
    * [Structure](https://github.com/nihole/PSEFABRIC/wiki/Structure)
    * [Global Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logic)
 * [Psefabric Implementation Details](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-Implementation-Details)
