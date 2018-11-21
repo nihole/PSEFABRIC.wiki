@@ -62,6 +62,8 @@ Python functions:
 * cda.address_full
 * cda.psef_full
 
+The idea is for the objects which have some child objects (address-sets, service-sets, application-sets, policies) to add complete information associated with these child objects. 
+
 ![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/psef_conf_policy_full.png)
 
 ### Diff
