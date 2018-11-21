@@ -16,9 +16,17 @@ To adjust the PSEFABRIC for a new project you need to adjust the next entities (
 * Encapsulation scripts
 * Loading scripts
 
+### psefabric.py
+
+The psefabric.py is the dataflow manager
+- located in $PSEFABRIC/PSEF_SCRIPTS
+- runs scripts in the correct order 
+- responsible for data exchanging between them.
+
 ### Data exchange scheme of PMDFM
 
 This diagram shows what data the different elements of the PECEFABRIC exchange.
+This order of action is determined by psefabric.py.
 
 ![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/PMDFM_Data_Exchange.png)
 
@@ -52,4 +60,3 @@ Here is the list of all python dictionaries used for data exchange:
 There is a powerful debugging mechanism in this PSEFABRIC implementation. You may examine all essential internal data exchange. If debugging is on this information is saved in the folder $PSEFABRIC/PSEF_LOGS/. For ease of reading, they will be saved in json format.
 
 ### psefabric.py
-
