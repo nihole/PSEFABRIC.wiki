@@ -25,8 +25,8 @@ The psefabric.py is the dataflow manager
 
 ### Data exchange scheme of PMDFM
 
-This diagram shows what data the different elements of the PECEFABRIC exchange.
-This order of action is determined by psefabric.py.
+This diagram shows python functions and data they exchange.
+The order of operations and data exchange is determined by psefabric.py.
 
 ![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/PMDFM_Data_Exchange.png)
 
