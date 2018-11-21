@@ -26,7 +26,7 @@ It is thanks to this element that the administrator gets an impression that he w
 Configuration Management Engine is an essential part of the PSEFABRIC, but it is not a part of this project except one element.
 This element is YANG data model. We use it to describe a PSEFABRIC configuration model structure. This way we may create cisco-like or juniper-like etc. configuration model or create something new one.  
 
-### CONFD Interface
+### PSEFABRIC Interface
 
 We have the next configuration objects in this implementation of PSEFABRIC:
 
@@ -43,7 +43,7 @@ This scheme describes the relationships between them:
 
 ![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/initial_relation.png)
 
-This approach is usual for some vendors (Palo Alto, Juniper for example). And you can see that interface is like for Juniper or Palo Alto FWs (see [p001 example 0](https://github.com/nihole/PSEFABRIC/wiki/p001-example-0)).
+This approach is usual for some vendors (Palo Alto, Juniper for example). And you can see that PSEFABRIC cli interface is similar to Juniper or Palo Alto FWs cli interfaces (see [p001 example 0](https://github.com/nihole/PSEFABRIC/wiki/p001-example-0)).
 
 It is assumed that these relations should not be changed, but there are a few things which may be adapted to the specific project:
  
