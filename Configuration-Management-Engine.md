@@ -41,7 +41,7 @@ We have the next configuration objects in this implementation of PSEFABRIC:
 
 This scheme describes the relationships between them:
 
-![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/initial_relation.jpg)
+![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/initial_relation.png)
 
 psefabric-types.yang    
 structure.yang
