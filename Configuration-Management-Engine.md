@@ -68,9 +68,9 @@ policy.yang
 For each project, these files may be changed in accordance with specific interface requirements for 
 this particular project.
 
-### Vocabular
+### Vocabulary
 
-Every time we change the names of the PSEFABRIC structural elements or object parameters name we have to let PSEFABRIC be aware of new names. For that purpose dictionaries in $PROJECT/PSEF_SCRIPTS/vocabulary.py are used:
+Every time we change the names of the PSEFABRIC structural elements or object parameters name we have to let PSEFABRIC be aware of it. The dictionaries located in $PROJECT/PSEF_SCRIPTS/vocabulary.py are used for this:
 
 * par_voc
 * str_voc
