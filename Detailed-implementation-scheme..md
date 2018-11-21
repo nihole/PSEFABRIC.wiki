@@ -5,7 +5,8 @@
 ### Project adaptation
 
 One of the most important advantages of PSEFABRIC is flexibility. This means that we can quite easily implement this approach to the network infrastructures with different designs, vendors, equipment, topologies, routing ...
-To adjust the PSEFABRIC for a new project you need to change these files (highlighted in red in our scheme above):
+
+To adjust the PSEFABRIC for a new project you need to adjust the next entities (highlighted in red in our scheme above):
 
 * YANG (YANG files)
 * Vocabulary
