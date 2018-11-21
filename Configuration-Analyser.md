@@ -68,7 +68,16 @@ The idea is for the objects which have some child objects (address-sets, service
 
 ### Diff
 
+Python functions:
+
+* DeepDiff from python module deepdiff
+* cda.diff_dict
+
+Creates python dictionary with change information (a difference between new and old PSEFABRIC configuration)
+
 ### Indexing
+
+![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/indexing.png)
 
 ### Vocabulary
 
