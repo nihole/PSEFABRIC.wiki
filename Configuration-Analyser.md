@@ -1,5 +1,7 @@
 ### Resolving Element
 
+This concept is important for the Multiplexer layer.
+
 ### Vocabulary
 
 See [Layer 1](https://github.com/nihole/PSEFABRIC/wiki/Configuration-Management-Engine)
