@@ -18,11 +18,11 @@ To adjust the PSEFABRIC for a new project you need to adjust the next entities (
 
 ### Data exchange scheme of PMDFM
 
-This scheme shows which data the different elements of PSEFABRIC exchange.
+This diagram shows what data the different elements of the PECEFABRIC exchange.
 
 ![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/PMDFM_Data_Exchange.png)
 
-Here is the list of all dictionaries by which different part of PSEFABRIC exchange:
+Here is the list of all python dictionaries used for data exchange:
 
 * psef_conf_new
 * psef_conf_old
@@ -48,3 +48,8 @@ Here is the list of all dictionaries by which different part of PSEFABRIC exchan
 * cmd_for_host_mult
 * cmd_for_host_diff
 * cfg
+
+There is a powerful debugging mechanism in this PSEFABRIC implementation. You may examine all essential internal data exchange. If debugging is on this information is saved in the folder $PSEFABRIC/PSEF_LOGS/. For ease of reading, they will be saved in json format.
+
+### psefabric.py
+
