@@ -12,7 +12,7 @@ We can distinguish seven layers:
 6. MOs Configuration Loader
 7. Control/Data Plans of MOs 
 
-![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/PMDFM.jpg)
+![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/PDFM.png)
 
 ### Main principles of management data flow
 
