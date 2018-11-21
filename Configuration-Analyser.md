@@ -12,17 +12,43 @@ Structure and parameters names used in the PSEFABRIC code are fixed:
 These are:
 
 * Structure: str_1, str_2, ..., str_9, vlans
-* Address objects parameters: addr_par_1, addr_par_2, ..., addr_par6
-* Address sets parameters: addrset_par_1, addrset_par_2, ..., addrset_par6
-* Services parameters:  svc_par_1, svc_par_2, ..., svc_par6
-* Service sets parameters: svcset_par_1, svcset_par_2, ..., svcset_par6
-* Application parameters: app_par_1, app_par_2, ..., app_par6
-* Application sets parameters: appset_par_1, appset_par_2, ..., appset_par6
-* Policies parameters: plc_par_1, plc_par_2, ..., plc_par6
+* Address objects parameters: 
+  * addr_par_1 
+  * addr_par_2
+  * ...
+  * addr_par6
+* Address sets parameters: 
+  * addrset_par_1
+  * addrset_par_2
+  * ...
+  * addrset_par6
+* Services parameters:  
+  * svc_par_1
+  * svc_par_2
+  * ...
+  * svc_par6
+* Service sets parameters:
+  * svcset_par_1
+  * svcset_par_2
+  * ...
+  * svcset_par6
+* Application parameters:
+  * app_par_1
+  * app_par_2
+  * ...
+  * app_par6
+* Application sets parameters:
+  * appset_par_
+  * appset_par_2
+  * ...
+  * appset_par6
+* Policies parameters:
+  * plc_par_1
+  * plc_par_2
+  * ...
+  * plc_par6
 
-
-
-But it is possible to use other names in COND interface (YANG configuration).
+If we want to use other names in COND interface (YANG configuration) then we have to use vocabulary to let PSEFABRIC be aware of it. Using this vocabulary PSEFABRIC transforms interface names to the predefined ones.
 
 
 ### Addition
