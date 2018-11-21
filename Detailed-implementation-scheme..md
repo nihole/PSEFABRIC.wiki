@@ -1,4 +1,4 @@
-### Logical scheme of PMDFM
+### PMDFM Elements Interaction 
 
 ![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/PMDFM_logic.png)
 
