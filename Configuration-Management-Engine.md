@@ -43,6 +43,8 @@ This scheme describes the relationships between them:
 
 ![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/initial_relation.png)
 
+See [p001 example 0](https://github.com/nihole/PSEFABRIC/wiki/p001-example-0)
+
 psefabric-types.yang    
 structure.yang
 addresses.yang
