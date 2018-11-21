@@ -1,4 +1,4 @@
-### Logical scheme of the curent PMDFM realization
+### Logical scheme of PMDFM
 
 ![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/PMDFM_logic.png)
 
