@@ -51,7 +51,7 @@ Configuration Management Engine is an essential part of the PSEFABRIC, but it is
 This element is YANG data model. We use it to describe a PSEFABRIC configuration model structure. This way we may create cisco-like or juniper-like etc. configuration model or create something new one.  
 
 #### 2. Configuration Analyser Layer
-The function of this layer is a preliminary data processing.
+The function of this layer is preliminary data processing.
 
 * takes new PSEFABRIC configuration data from Configuration Management Engine database
 * takes previous PSEFABRIC configuration data 
