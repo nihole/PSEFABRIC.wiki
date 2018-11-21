@@ -62,6 +62,7 @@ Python functions:
 * cda.address_full
 * cda.psef_full
 
+![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/psef_conf_policy_full.png)
 
 ### Diff
 
