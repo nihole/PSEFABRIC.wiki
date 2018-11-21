@@ -50,6 +50,8 @@ These are:
 
 If we want to use other names in COND interface (YANG configuration) then we have to use vocabulary to let PSEFABRIC be aware of it. Using this vocabulary PSEFABRIC transforms interface names to the predefined ones.
 
+See file $PROJECT/PSEF_SCRIPTS/vocabulary.py in the examples.
+
 
 ### Addition
 
