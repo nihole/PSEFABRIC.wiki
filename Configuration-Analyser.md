@@ -46,7 +46,7 @@ These are:
   * plc_par_1
   * plc_par_2
   * ...
-  * plc_par6
+  * plc_par_6
 
 If we want to use other names in COND interface (YANG configuration) then we have to use vocabulary to let PSEFABRIC be aware of it. Using this vocabulary PSEFABRIC transforms interface names to the predefined ones.
 
@@ -54,6 +54,14 @@ See file $PROJECT/PSEF_SCRIPTS/vocabulary.py in the examples.
 
 
 ### Addition
+
+Python functions:
+
+* cda.application_full
+* cda.service_full
+* cda.address_full
+* cda.psef_full
+
 
 ### Diff
 
