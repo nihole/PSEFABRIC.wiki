@@ -21,3 +21,30 @@ To adjust the PSEFABRIC for a new project you need to adjust the next entities (
 This scheme shows which data the different elements of PSEFABRIC exchange.
 
 ![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/PMDFM_Data_Exchange.png)
+
+Here is the list of all dictionaries by which different part of PSEFABRIC exchange:
+
+* psef_conf_new
+* psef_conf_old
+* address_full_new
+* address_full_old
+* address_set_full_new
+* address_set_full_old
+* service_full_new
+* service_full_old
+* service_set_full_new
+* service_set_full_old
+* application_full_new
+* application_full_old
+* application_set_full_new
+* application_set_full_old
+* psef_conf_policy_full_new
+* psef_conf_policy_full_old
+* diff_dict_full
+* address_set_index_new
+* address_set_index_old
+* cmd_for_host_full
+* policy_index
+* cmd_for_host_mult
+* cmd_for_host_diff
+* cfg
