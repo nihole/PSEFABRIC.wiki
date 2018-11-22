@@ -1,4 +1,4 @@
-_You can see all the steps on the_ [video](https://youtu.be/eHvZhgE3gY4)_
+_You can see all the steps on the [video](https://youtu.be/eHvZhgE3gY4)
 
 The installation process is simple. You can use VM for this purpose.
 
