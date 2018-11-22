@@ -13,17 +13,17 @@ Order of actions for different PSEFABRIC objects:
 
 * For each created/deleted/changed address:
   * Values of parameters and structured elements are sent to [Global Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logix) (psef_logic.py) module.
-  * Reply is equipment names with equipment parameter and list of commands for each combination of equipment/equipment parameter
+  * Reply consists of equipment names with equipment parameter and list of commands for each combination of equipment/equipment parameter
   * This answer is used for the creation of a new python dictionary 
 
 * For each created/deleted/changed full (see "Addition" section in [Layer 1](https://github.com/nihole/PSEFABRIC/wiki/Configuration-Management-Engine)) address-set, service-set, application-set
   * Values of parameters are sent to [Global Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logix) (psef_logic.py) module.
-  * Reply is equipment names with equipment parameter and list of commands for each combination of equipment/equipment parameter
+  * Reply consists of equipment names with equipment parameter and list of commands for each combination of equipment/equipment parameter
   * This answer is used for the creation of a new python dictionary 
 
 * For each created/deleted/changed full policy (see "Addition" section in [Layer 1](https://github.com/nihole/PSEFABRIC/wiki/Configuration-Management-Engine)): 
   * Based on Resolving Element (See [Layer 2](https://github.com/nihole/PSEFABRIC/wiki/Configuration-Analyser)) for each unique combination of source and destination Resolving Elements separate requests to module describing [Global Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logix) (psef_logic.py) is sent.
-  * Reply is equipment names with equipment parameter and list of commands for each combination of equipment/equipment parameter
+  * Reply consists of equipment names with equipment parameter and list of commands for each combination of equipment/equipment parameter
   * This answer is used for the creation of a new python dictionary 
 
 ### Multiplexing
