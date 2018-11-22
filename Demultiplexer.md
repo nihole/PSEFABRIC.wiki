@@ -7,7 +7,7 @@ Python functions:
 
 * multiplexer.demultiplex
 
-The idea of demultiplexing is to, based on the structural elements and Resolving Elements [Global Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logix) created from them, extract from the PSEFABRIC configuration parts intended for individual MOs.
+The idea of demultiplexing is to, based on the structural elements and Resolving Elements (See [Layer 2](https://github.com/nihole/PSEFABRIC/wiki/Configuration-Analyser)) created from them, extract from the PSEFABRIC configuration parts intended for individual MOs.
 
 Order of actions for different PSEFABRIC objects:
 
@@ -22,8 +22,8 @@ Order of actions for different PSEFABRIC objects:
   * This answer is used for the creation of a new python dictionary 
 
 * For each created/deleted/changed full policy (see "Addition" section in [Layer 1](https://github.com/nihole/PSEFABRIC/wiki/Configuration-Management-Engine)): 
-  * For each unique combination of source and destination Resolving Elements (See [Layer 2](https://github.com/nihole/PSEFABRIC/wiki/Configuration-Analyser)) separate request is created
-  * This request with values of parameters and source and destination Resolving Elements is sent to description module (psef_logic.py)
+  * For each unique combination of source and destination Resolving Elements separate request is created
+  * This request with values of parameters and source and destination Resolving Elements is sent to [Global Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logix) description module (psef_logic.py)
   * Reply consists of equipment names with equipment parameters and list of commands for each combination of equipment/equipment parameter
   * This answer is used for the creation of a new python dictionary 
 
