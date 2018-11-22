@@ -11,7 +11,7 @@
    * [Structure](https://github.com/nihole/PSEFABRIC/wiki/Structure)
    * [Global Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logic)
 * [Psefabric Implementation Details](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-Implementation-Details)
-   * [Detailed scheme of implementation](https://github.com/nihole/PSEFABRIC/wiki/Detailed-implementation-scheme.)
+   * [PMDFL](https://github.com/nihole/PSEFABRIC/wiki/Detailed-implementation-scheme.)
      * [Layer 1](https://github.com/nihole/PSEFABRIC/wiki/Configuration-Management-Engine)
      * [Layer 2](https://github.com/nihole/PSEFABRIC/wiki/Configuration-Analyser)
    * [Folders Tree](https://github.com/nihole/PSEFABRIC/wiki/Folders-Tree)
