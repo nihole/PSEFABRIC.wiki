@@ -17,7 +17,7 @@ Order of actions for different PSEFABRIC objects:
   * This answer is used for the creation of a new python dictionary 
 
 * For each created/deleted/changed full (see "Addition" section in [Layer 1](https://github.com/nihole/PSEFABRIC/wiki/Configuration-Management-Engine)) address-set, service-set, application-set
-  * Values of parameters are sent to [Global Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logix) description module (psef_logic.py)
+  * Values of parameters are sent to [Global Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logic) description module (psef_logic.py)
   * The reply consists of equipment names with equipment parameters and list of commands for each combination of equipment name/parameter
   * This answer is used for the creation of a new python dictionary 
 
@@ -52,3 +52,7 @@ This is performed for the next objects:
 * address-sets, service-sets, application-sets in policies 
 
 New dictionary (cmd_for_host_diff) will be used together with the old one (cmd_for_host_full) in configuration decision process.
+
+### PSEFABRIC (or Global) Logic
+
+See [Global Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logix)
