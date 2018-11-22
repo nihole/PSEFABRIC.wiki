@@ -70,32 +70,8 @@ The decision of which commands for which MOs have to be implemented is made on t
 Creates configurations for real network equipment.
 Takes the data from Demultiplexer Layer and translates it to the configuration. For this purpose, templates are used.
 
-Examples of possible templates:
-
-* ctemplates.cisco_create_svi
-```python
-    def cisco_create_svi (name, ipv4_prefix, vlan, vrf, interface):
-        network, netmask, gate = cidr_to_netmask.cidr_to_netmask(ipv4_prefix)
-        vrf_forw = ''
-        if not vrf == 'none':
-            vrf_forw = 'ip vrf forwarding %s\n' % vrf
-        config_txt = '''
-    interface vlan%s
-    description %s
-    %sip address %s %s
-    no shut''' % (vlan, name, vrf_forw, gate, netmask)
-        return config_txt
-```
-* ctemplate.cisco_delete_svi
-```python
-    def cisco_delete_svi (name, ipv4_prefix, vlan, vrf, interface):
-        config_txt = '''
-    no interface vlan%s''' % vlan
-        return config_txt
-```
-
 #### 5. Configuration Encapsulator Layer
-The purpose of this layer is to encapsulate or adapt the data to protocols or tools at layer 6 (telnet / ssh, netconf, ansible, etc.).
+The purpose of this layer is to encapsulate or adapt the data to protocols or tools at layer 6 (telnet/ssh, netconf, ansible, etc.).
 
 #### 6. MOs Configuration Loader Layer
 This is a layer of automation. All necessary data have prepared on the previous layers, and we need to deliver it and implement. Any appropriate tools may be used. In our examples, we use perl scripting.
