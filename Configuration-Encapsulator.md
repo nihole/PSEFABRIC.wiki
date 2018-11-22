@@ -4,7 +4,7 @@
 
 python function:
 
-mult_cfg.mult_cfg
+* mult_cfg.mult_cfg
 
 Three purposes of this layer:
 * some additional configuration manipulation, for example:
