@@ -13,6 +13,7 @@ To setup PSEFABRIC for a new project you need to adjust the next entities (highl
 * Resolving Element
 * PSEFABRIC Logic
 * Templates
+* Host to type mapping
 * Encapsulation scripts
 * Loading scripts
 
