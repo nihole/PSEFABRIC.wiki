@@ -12,4 +12,5 @@ Actually, implementation of PSEFABRIC means the creation of
 * Encapsulation scripts
 * Loading scripts
 
-We also usually need to change a bit cfg.cfg f
+We also usually need to slightly modify the cfg.cfg and mult_cfg scripts according to the set of network equipment types.
+
