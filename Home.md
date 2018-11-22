@@ -67,11 +67,5 @@ The implementation of PSEFABRIC also:
 * makes it easy to implement the DevOps approach for the network
 * makes it easy to replace or add new equipment or even data centers ( you may easily change your vendors or change network architecture for example) 
 
-### [Psefabric implementation](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-Implementation-Details)
-
-
-The implementation of the PSEFABRIC concept may vary. You may use different structures, a different global logic or even different suit of scripts. The main idea is that this approach is extremely flexible. You may apply this concept to various architects, vendors or set of equipment. And it may be done easily and in the cheapest way.
-
-You can also use this approach in combination with other modern solutions, such as network fabrics, sdn, usual automation (scripts, templates, irreplaceable / puppets). In this case, PSEFABRIC gives you a simple and powerful method for integrating all these solutions into one logical management system. 
 
  
