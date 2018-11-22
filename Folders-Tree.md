@@ -76,7 +76,7 @@ The MOs (real equipment) configuration files are stored in this folder.
 
 * PSEF_LOGS
 
-There is a powerful debugging mechanism in this PSEFABRIC implementation. You may examine almost any essential internal data exchange. If debugging is on (you may turn it on/off in `PSEFABRIC/PSEF_SCRIPTS/psef_debug.py`) this information is saved in the folder `PSEFABRIC/PSEF_LOGS/`. 
+There is a powerful debugging mechanism in this PSEFABRIC implementation. You may examine almost any essential internal data exchange. If debugging is on (you may turn it on/off in `PSEFABRIC/PSEF_SCRIPTS/psef_debug.py`) this information is saved in the folder `$PSEFABRIC/PSEF_LOGS/`. 
 
 * PSEF_SCRIPTS
 
