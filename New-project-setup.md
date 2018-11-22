@@ -27,7 +27,7 @@ For which operations are we going to use PSEFABRIC?
 
 For example, in the project p001 we use it for the security rules management and subnet configuration but in the project p002 only for security management.
 
-### Logical Segmentation
+### Network Logical Segmentation
 We need to create PSEFABRIC Structure. 
 
 For this purpose, we have to answer the next questions:
