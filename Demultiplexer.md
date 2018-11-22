@@ -10,11 +10,16 @@ Python functions:
 Order of action description:
 
 * For addresses:
-  * values of parameters and structured elements are sent to [Global Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logix) (psef_logic.py) are sent.
-  * 
+  * values of parameters and structured elements are sent to [Global Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logix) (psef_logic.py) module.
+  * Reply is equipment names with equipment parameter and list of commands for each combination of equipment/equipment parameter
+  * This answer is used for the creation of a new python dictionary 
+
+
 * For policies: 
   * Based on Resolving Element (See [Layer 2](https://github.com/nihole/PSEFABRIC/wiki/Configuration-Analyser)) for each unique combination of source and destination Resolving Elements separate requests to module describing [Global Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logix) (psef_logic.py) is sent.
-  * 
+  * Reply is equipment names with equipment parameter and list of commands for each combination of equipment/equipment parameter
+  * This answer is used for the creation of a new python dictionary 
+
 
 ### Multiplexing
 
