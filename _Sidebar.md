@@ -13,12 +13,6 @@
      * [Layer 6](https://github.com/nihole/PSEFABRIC/wiki/Configuration-Loader)
    * [Folders Tree](https://github.com/nihole/PSEFABRIC/wiki/Folders-Tree)
    * [Debugging](https://github.com/nihole/PSEFABRIC/wiki/Debugging)
-* **Comparison with Other Approaches**
-   * [Psefbric vs. Network Fabric](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-vs.-Network-Fabric)
-   * [Psefabric vs. Automation](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-vs.-Automation)
-   * [Psefabric vs. Old Approach](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-vs.-Old-Approach)
-   * [Psefabric vs. SDN](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-vs.-SDN)
-   * [Psefabric vs. Management Systems](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-vs.-Management-Systems)
  * [Installation](https://github.com/nihole/PSEFABRIC/wiki/Installation)
  * [Projects](https://github.com/nihole/PSEFABRIC/wiki/Projects)
  * [p001 examples](https://github.com/nihole/PSEFABRIC/wiki/p001-examples)
@@ -26,3 +20,9 @@
    * [p001 example 1](https://github.com/nihole/PSEFABRIC/wiki/p001-example-1)
    * [p001 example 2](https://github.com/nihole/PSEFABRIC/wiki/p001-example-2)
  * [p000 examples](https://github.com/nihole/PSEFABRIC/wiki/p000-examples)
+* **Comparison with Other Approaches**
+   * [Psefbric vs. Network Fabric](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-vs.-Network-Fabric)
+   * [Psefabric vs. Automation](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-vs.-Automation)
+   * [Psefabric vs. Old Approach](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-vs.-Old-Approach)
+   * [Psefabric vs. SDN](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-vs.-SDN)
+   * [Psefabric vs. Management Systems](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-vs.-Management-Systems)
