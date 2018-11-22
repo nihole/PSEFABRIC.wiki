@@ -1,3 +1,5 @@
+**module multiplexer**
+
 Demultiplexer Layer is a heart of PSEFABRIC. 
 At this layer, PSEFABRIC decides where (for which equipment) and which set of commands should be implemented. 
 
