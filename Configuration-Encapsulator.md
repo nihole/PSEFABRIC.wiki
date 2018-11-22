@@ -17,7 +17,7 @@ Three purposes of this layer:
 
 Additional scripts may be used for the configuration manipulation.
 
-For example, this script from p001 project (cisco_cfg_correction.py) adds `conf t` line at the beginning of configuration for Cisco equipment:
+For example, this script from p001 project (cisco_cfg_correction.py) adds `conf t` line at the beginning of configuration for cisco equipment:
 
 ```
 import re
