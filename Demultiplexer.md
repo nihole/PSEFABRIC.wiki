@@ -55,4 +55,4 @@ New dictionary (cmd_for_host_diff) will be used together with the old one (cmd_f
 
 ### PSEFABRIC (or Global) Logic
 
-See [Global Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logix)
+See [Global Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logic)
