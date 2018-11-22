@@ -41,4 +41,14 @@ Python functions:
 
 * multiplexer.opt_policy
 
-See script's comment.
+The operation of changing an object is represented as two operations in the cmd_for_host dictionary: remove & creation. It means that this changing object presents in both lists (as creation as deleting).
+
+The purpose of this function is to exclude such objects from both lists.
+
+This is performed for the next objects:
+
+* addresses, services, applications
+* addresses in address-sets, services in service-sets, applications in application-sets
+* address-sets, service-sets, application-sets in policies 
+
+New dictionary (cmd_for_host_diff) will be used together with the old one (cmd_for_host_full) in configuration decision process.
