@@ -1,6 +1,6 @@
 ### Common and project-specific folders
 
-**Common for all projects parts (only essential files and folders are represented):**
+* Common for all projects parts (only essential files and folders are represented)
 
 ```
 cd $PSEFABRIC
@@ -27,7 +27,7 @@ tree
 
 ```
 
-**Project-specific folders and files:**
+* Project-specific folders and files
 
 ```
 cd $PROJECT
