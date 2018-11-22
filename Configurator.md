@@ -1,4 +1,4 @@
-module cfg
+**module cfg**
 
 The goal of this layer is real equipment (MO) configuration creation.
 
