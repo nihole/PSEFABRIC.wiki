@@ -1,30 +1,3 @@
-### Resolving Element
-
-This concept is important for the Multiplexer layer. Four structure elements are used for the creation of resolving element:
-
-`(str_1, str_2, str_3, str_4)`
-
-The decision on which elements of the structure should participate in Resolving Element is one of the important steps that we must take during the new project creation. For this purpose `vocabulary.str_voc` dictionary is used.
-
-In this example structure elements `'dc', 'vrf' and 'zone'` will be used for the demultiplexing decision.
-
-```
-str_voc = {}
-str_voc['str_1'] = 'dc'
-str_voc['str_2'] = 'vrf'
-str_voc['str_3'] = 'zone'
-str_voc['str_4'] = 'str_4'
-str_voc['str_5'] = 'str_5'
-str_voc['str_6'] = 'device'
-str_voc['str_7'] = 'interface'
-str_voc['str_8'] = 'str_8'
-str_voc['str_9'] = 'str_9'
-```
-
-### Vocabulary
-
-See [Layer 1](https://github.com/nihole/PSEFABRIC/wiki/Configuration-Management-Engine)
-
 ### Correction
 
 Python functions: 
@@ -104,6 +77,31 @@ Creates a python dictionary representing the difference between new and old PSEF
 
 ### Indexing
 
-
-
 ![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/indexing.png)
+
+### Resolving Element
+
+This concept is important for the Multiplexer layer. Four structure elements are used for the creation of resolving element:
+
+`(str_1, str_2, str_3, str_4)`
+
+The decision on which elements of the structure should participate in Resolving Element is one of the important steps that we must take during the new project creation. For this purpose `vocabulary.str_voc` dictionary is used.
+
+In this example structure elements `'dc', 'vrf' and 'zone'` will be used for the demultiplexing decision.
+
+```
+str_voc = {}
+str_voc['str_1'] = 'dc'
+str_voc['str_2'] = 'vrf'
+str_voc['str_3'] = 'zone'
+str_voc['str_4'] = 'str_4'
+str_voc['str_5'] = 'str_5'
+str_voc['str_6'] = 'device'
+str_voc['str_7'] = 'interface'
+str_voc['str_8'] = 'str_8'
+str_voc['str_9'] = 'str_9'
+```
+
+### Vocabulary
+
+See [Layer 1](https://github.com/nihole/PSEFABRIC/wiki/Configuration-Management-Engine)
