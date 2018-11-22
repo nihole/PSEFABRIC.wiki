@@ -8,6 +8,7 @@ Actually, implementation of PSEFABRIC means the creation of
 * Resolving Element
 * PSEFABRIC Logic
 * Templates
+* Host to equipment type mapping
 * Encapsulation scripts
 * Loading scripts
 
