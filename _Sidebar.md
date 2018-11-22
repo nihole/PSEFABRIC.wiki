@@ -3,6 +3,7 @@
    * [Psefabric Management Data Flow Model](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-Management-Data-Flow-Model)
    * [Structure](https://github.com/nihole/PSEFABRIC/wiki/Structure)
    * [Global Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logic)
+* [Implementation](https://github.com/nihole/PSEFABRIC/wiki/Implementation)
    * [PMDFM Details](https://github.com/nihole/PSEFABRIC/wiki/Detailed-implementation-scheme.)
      * [Layer 1](https://github.com/nihole/PSEFABRIC/wiki/Configuration-Management-Engine)
      * [Layer 2](https://github.com/nihole/PSEFABRIC/wiki/Configuration-Analyser)
