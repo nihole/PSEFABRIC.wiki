@@ -34,7 +34,7 @@ For this purpose, we have to answer the next questions:
 * Which network logical entities are essential for the decision-making process at Demultiplexer layer? Examples:
   * in the p001 project: data-centers, VRFs, security zones, devices, interfaces, VLANs
   * in the p002 project: data-centers, areas, zones, sub-zones
-* Which structure elements will make up the Resolver Element? Example:
+* Which structure elements will make up the Resolver Element? Examples:
   * in the p001 project: data-centers, VRFs, security zones
   * in the p002 project: data-centers, areas, zones, sub-zones
   
