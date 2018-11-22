@@ -21,7 +21,7 @@ We can distinguish seven layers:
 * A data exchange always occurs only either within the layer (between different part of the layer) or between adjacent layers.
 
 ### Layers description
-This is only brief general information of the PMDFM layers. Refer to [PMDFM](https://github.com/nihole/PSEFABRIC/wiki/Detailed-implementation-scheme.) for the details about the current PSEFABRIC implementation.
+_This is only a brief general information about the PMDFM layers. Refer to [PMDFM](https://github.com/nihole/PSEFABRIC/wiki/Detailed-implementation-scheme.) for information on the current implementation of PSEFABRIC._
 
 #### 1. Configuration Management Engine Layer
 In our examples, we use a free version of Tail-f ConfD Management Agent.
