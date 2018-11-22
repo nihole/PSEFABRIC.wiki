@@ -38,7 +38,7 @@ For this purpose, we have to answer the next questions:
   * in the p001 project: data-centers, VRFs, security zones
   * in the p002 project: data-centers, areas, zones, sub-zones
 
-### PSEFABRIC objects mapping
+### PSEFABRIC objects mapping on the network infrestructure
 
 We have the next objects on PSEFABBRIC:
 
@@ -52,6 +52,6 @@ We have the next objects on PSEFABBRIC:
 
 We may have different vendors and different type of equipment in our network. We have to map all these entities on our real network.
 
-For example, for the project p002 we have 2 kind of equipment: Palo Alto FWs and Cisco ACI. And the mapping is:
+For example, for the project p002 we have 2 kinds of equipment: Palo Alto FWs and Cisco ACI. And the mapping is:
 
  
