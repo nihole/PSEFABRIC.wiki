@@ -3,8 +3,6 @@
 * Common for all projects parts (only essential files and folders are represented)
 
 During PSEFABRIC setup process for a new project, you DON'T NEED TO CHANGE CODE IN THIS FILES
-***
-
 
 ```
 cd $PSEFABRIC
@@ -31,7 +29,7 @@ tree
 
 ```
 
-* Project-specific folders and files
+* Project-specific folders and files (p001 project)
 
 ```
 cd $PROJECT
