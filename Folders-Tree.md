@@ -34,8 +34,7 @@ cd $PROJECT
 tree
 .
 ├── DOCS
-│   └── EXAMPLES
-││  
+│   └── EXAMPLES 
 ├── EQ_SCRIPTS  
 ├── PSEF_SCRIPTS
 │   ├── cfg.py
