@@ -19,8 +19,6 @@ The using of these two dictionaries is the result of the fact that for different
 
 For each command received from the Demultiplexer layer, a template has to be provided on the basis of which the actual equipment configuration will be created.
 
-In our examples python is used for template creation. 
-
 Here is an example of a template for VLAN creation on Cisco switches (project p001 file ctemplate.py):
 
 ```
