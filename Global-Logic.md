@@ -43,7 +43,7 @@ So we require the next sequences of actions with dc1_sw1 as a result of adding o
 ```python
 ctemplates.cisco_delete_address
 ```
-And if the structure element attached to the removed address is dc1_sw1 and this address is not aggregation network then:
+And if the structure element attached to the removed address is `dc1_sw1` and this address is not aggregation network then:
 
 ```python
 ctemplates.cisco_remove_vlan_to_trunk
@@ -55,7 +55,7 @@ ctemplates.cisco_delete_address
 ```python
 ctemplates.cisco_create_address
 ```
-And if the structure element attached to the removed address is dc1_sw1 and this address is not aggregation network then:
+And if the structure element attached to the removed address is `dc1_sw1` and this address is not aggregation network then:
 
 ```python
 ctemplates.cisco_create_vlan
