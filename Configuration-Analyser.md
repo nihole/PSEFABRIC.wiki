@@ -5,9 +5,9 @@ Python functions:
 * cda.dict_correct
 * cda.default_change
 
-There are few tasks are solving in this layer (see comments in the script).
+At this level, several tasks are solved (see scripts comments).
 
-But we have one important task for creating a new project at this level.
+But we have one important for creating a new project task here.
 When we set up PSEFABRIC for a new network infrastructure, we need to keep that in mind.
 
 Structure and parameters names used in the PSEFABRIC code are fixed:
