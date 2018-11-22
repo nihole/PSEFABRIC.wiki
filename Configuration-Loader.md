@@ -1,8 +1,4 @@
-At this stage, we have all the configuration files corresponding to the PSEFABIRIC configuration change been created.
-
-Now we have to implement this to our real network.
-
-Actually, this is not a task of this project to provide tools for this layer.
+**In fact, it is not the task of this project to provide tools for this layer.**
 
 Different methods may be used here:
 
@@ -10,6 +6,11 @@ Different methods may be used here:
 * Ansible/puppet
 * cisco UCSD
 * ...
+
+
+At this stage, we have created all the configuration files corresponding to the PSEFABIRIC configuration change.
+
+Now we have to implement it in our real network.
 
 We used python/Perl scripts in our projects (see p001 for example).
 
