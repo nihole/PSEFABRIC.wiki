@@ -2,7 +2,7 @@
 
 ![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/PMDFM_logic.png)
 
-### Project adaptation
+### Project setup tools
 
 One of the most important advantages of PSEFABRIC is flexibility. This means that we can quite easily implement this approach to the network infrastructures with different designs, vendors, equipment, topologies, routing ...
 
