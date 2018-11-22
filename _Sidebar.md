@@ -14,6 +14,7 @@
    * [PMDFM](https://github.com/nihole/PSEFABRIC/wiki/Detailed-implementation-scheme.)
      * [Layer 1](https://github.com/nihole/PSEFABRIC/wiki/Configuration-Management-Engine)
      * [Layer 2](https://github.com/nihole/PSEFABRIC/wiki/Configuration-Analyser)
+     * [Layer 3](https://github.com/nihole/PSEFABRIC/wiki/Demultiplexer)
    * [Folders Tree](https://github.com/nihole/PSEFABRIC/wiki/Folders-Tree)
    * [Modules description](https://github.com/nihole/PSEFABRIC/wiki/Modules-description)
    * [Debugging](https://github.com/nihole/PSEFABRIC/wiki/Debugging)
