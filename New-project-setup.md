@@ -19,18 +19,24 @@ We also usually need to slightly modify the cfg.cfg and mult_cfg scripts accordi
 ### Operations
 For which operations are we going to use PSEFABRIC? 
 
-  * security rules
-  * subnets configuration
+  * security rules management
+  * subnets management
   * VMs creation/deleting
   * Load Balancing VSs creation/deleting
   * ...
 
-For example in the project p001 we use it for the security rules management and subnet configuration but in the project p002 only for security management.
+For example, in the project p001 we use it for the security rules management and subnet configuration but in the project p002 only for security management.
 
 ### Logical Segmentation
-We need to create PSEFABRIC structure elements. 
+We need to create PSEFABRIC Structure. 
 
-* Which network logical entities are essential for the decision-making process at Demultiplexer layer?
-* Which structure elements will make up the Resolver Element?  
+For this purpose, we have to answer the next questions:
+* Which network logical entities are essential for the decision-making process at Demultiplexer layer? Examples:
+  * in the p001 project: data-centers, VRFs, security zones, devices, interfaces, VLANs
+  * in the p002 project: data-centers, areas, zones, sub-zones
+* Which structure elements will make up the Resolver Element? Example:
+  * in the p001 project: data-centers, VRFs, security zones
+  * in the p002 project: data-centers, areas, zones, sub-zones
+  
 
  
