@@ -1,4 +1,4 @@
-Steps necessary for new project setup with a PSEFABRIC.
+## What information we have to get?
 
 Refer to [Project setup tools](https://github.com/nihole/PSEFABRIC/wiki/Detailed-Implemetation-Scheme).
 Actually, implementation of PSEFABRIC means the creation of
@@ -14,3 +14,23 @@ Actually, implementation of PSEFABRIC means the creation of
 
 We also usually need to slightly modify the cfg.cfg and mult_cfg scripts according to the set of network equipment types.
 
+## What questions we have to answer?
+
+### Operations
+For which operations are we going to use PSEFABRIC? 
+
+  * security rules
+  * subnets configuration
+  * VMs creation/deleting
+  * Load Balancing VSs creation/deleting
+  * ...
+
+For example in the project p001 we use it for the security rules management and subnet configuration but in the project p002 only for security management.
+
+### Logical Segmentation
+We need to create PSEFABRIC structure elements. 
+
+* Which network logical entities are essential for the decision-making process at Demultiplexer layer?
+* Which structure elements will make up the Resolver Element?  
+
+ 
