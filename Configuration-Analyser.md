@@ -84,8 +84,7 @@ Python functions:
 * psef_index.policy_index
 * psef_index.address_index
 
-Change python dictionary for the decision-making process on Demultiplexer layer.
-
+Change the python dictionary to a form suitable for decision making at the demultiplexer level.
 
 ![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/indexing.png)
 
@@ -99,7 +98,7 @@ Four structure elements are used for the creation of resolving element:
 
 `(str_1, str_2, str_3, str_4)`
 
-The decision on which elements of the structure should participate in Resolving Element is one of the important steps that we must take during the new project creation. For this purpose `vocabulary.str_voc` dictionary is used.
+The decision on which elements of the structure should participate in Resolving Element is one of the important steps that we must take during the new project creation. For this purpose the `vocabulary.str_voc` dictionary is used.
 
 In this example structure elements `'dc', 'vrf' and 'zone'` will be used for the demultiplexing decision.
 
