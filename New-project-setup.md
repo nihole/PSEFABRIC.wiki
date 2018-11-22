@@ -37,6 +37,21 @@ For this purpose, we have to answer the next questions:
 * Which structure elements will make up the Resolver Element? Examples:
   * in the p001 project: data-centers, VRFs, security zones
   * in the p002 project: data-centers, areas, zones, sub-zones
-  
+
+### PSEFABRIC objects mapping
+
+We have the next objects on PSEFABBRIC:
+
+* Addresses
+* Address-sets
+* Services
+* Service-sets
+* Application
+* Application-sets
+* Policies
+
+We may have different vendors and different type of equipment in our network. We have to map all these entities on our real network.
+
+For example, for the project p002 we have 2 kind of equipment: Palo Alto FWs and Cisco ACI. And the mapping is:
 
  
