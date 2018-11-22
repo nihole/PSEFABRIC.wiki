@@ -24,4 +24,4 @@ debug['cfg'] = True
 
 ```
 
-[Detailed-scheme-of-implementation](https://github.com/nihole/PSEFABRIC/wiki/Detailed-scheme-of-implementation) shows the place of each examined dictionary in the process of managing data flow in PSEFABRIC. 
+Data exchange scheme of PMDFM (see [Detailed implementation](https://github.com/nihole/PSEFABRIC/wiki/Detailed-implementation-schemen) shows the place of each examined dictionary in the process of managing data flow in PSEFABRIC. 
