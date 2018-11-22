@@ -1,18 +1,62 @@
-### The folders tree without PSEF_DOCS
+### Common and project-specific folders
+
+**Common for all projects parts (only essential files and folders are represented):**
+
 ```
+cd $PSEFABRIC
+tree
 .
 ├── CONFD
-│   ├── cli-history
-│   ├── confd-cdb
-│   └── ssh-keydir -> ../../../etc/confd/ssh
+├── env
 ├── PSEF_CONF
-│   └── EQ_CONF
-├── PSEF_LOGS
+│   └── EQ_CONF
+├── psef_conf.sh
+├── psef_clean.sh
+├── PSEF_DOCS
+│   ├── PSEF_LOGS
 ├── PSEF_SCRIPTS
-│   └── EQ_SCRIPTS
-│       ├── cisco
-│       └── juniper
+│   ├── cda.py
+│   ├── create_pse_config_initial.py
+│   ├── multiplexer.py
+│   ├── pse-config-initial.xml
+│   ├── psefabric.py
+│   ├── psef_debug.py
+│   ├── psef_index.py
+│   ├── versionfile.py
+│   └── xml-get.py
+
+```
+
+**Project-specific folders and files:**
+
+```
+cd $PROJECT
+tree
+.
+├── DOCS
+│   └── EXAMPLES
+││  
+├── EQ_SCRIPTS  
+├── PSEF_SCRIPTS
+│   ├── cfg.py
+│   ├── cisco_cfg_correction.py
+│   ├── ctemplates.py
+│   ├── host_to_type.py
+│   ├── jtemplates.py
+│   ├── juniper_cfg_correction.py
+│   ├── mult_cfg.py
+│   ├── psef_logic.py
+│   ├── vocabulary.py
+│   └── vocabulary.pyc
 └── PSEF_YANG
+    ├── addresses.yang
+    ├── applications.yang
+    ├── ietf-inet-types.yang
+    ├── ietf-packet-fields.yang
+    ├── policy.yang
+    ├── psefabric-types.yang
+    ├── services.yang
+    ├── structure.yang
 ```
 
 ### Description of folders
