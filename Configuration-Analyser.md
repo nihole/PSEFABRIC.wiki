@@ -6,7 +6,7 @@ This concept is important for the Multiplexer layer. Four structure elements are
 
 The decision on which elements of the structure should participate in Resolving Element is one of the important steps that we must take during the new project creation. For this purpose `vocabulary.str_voc` dictionary is used.
 
-For example, here structure elements 'dc', 'vrf' and 'zone' will be used for the demultiplexing decision.
+In this example structure elements `'dc', 'vrf' and 'zone'` will be used for the demultiplexing decision.
 
 ```
 str_voc = {}
