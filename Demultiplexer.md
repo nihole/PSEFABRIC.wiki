@@ -7,7 +7,7 @@ Python functions:
 
 * multiplexer.demultiplex
 
-The idea of demultiplexing is to, based on the structural elements and the Resolving Elements [Global Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logix) created from them, extract from the PSEFABRIC configuration parts intended for individual MOs.
+The idea of demultiplexing is to, based on the structural elements and Resolving Elements [Global Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logix) created from them, extract from the PSEFABRIC configuration parts intended for individual MOs.
 
 Order of actions for different PSEFABRIC objects:
 
