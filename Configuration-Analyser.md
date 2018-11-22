@@ -79,7 +79,13 @@ Creates a python dictionary representing the difference between new and old PSEF
 
 ### Indexing
 
-For source and destination address-sets in the policies  
+Python functions:
+
+* psef_index.policy_index
+* psef_index.address_index
+
+Change python dictionary for the decision-making process on Demultiplexer layer.
+
 
 ![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/indexing.png)
 
