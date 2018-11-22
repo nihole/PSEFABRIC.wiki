@@ -12,12 +12,12 @@ The idea of demultiplexing is to, based on the structural elements (and the Reso
 Order of actions for different PSEFABRIC objects:
 
 * For each created/deleted/changed address:
-  * Values of parameters and structured elements are sent to [Global Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logix) (psef_logic.py) module.
+  * Values of parameters and structured elements are sent to [Global Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logix) description module (psef_logic.py)
   * Reply consists of equipment names with equipment parameter and list of commands for each combination of equipment/equipment parameter
   * This answer is used for the creation of a new python dictionary 
 
 * For each created/deleted/changed full (see "Addition" section in [Layer 1](https://github.com/nihole/PSEFABRIC/wiki/Configuration-Management-Engine)) address-set, service-set, application-set
-  * Values of parameters are sent to [Global Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logix) (psef_logic.py) module.
+  * Values of parameters are sent to [Global Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logix) description module (psef_logic.py)
   * Reply consists of equipment names with equipment parameter and list of commands for each combination of equipment/equipment parameter
   * This answer is used for the creation of a new python dictionary 
 
