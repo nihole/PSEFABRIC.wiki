@@ -7,7 +7,7 @@ Python functions:
 
 * multiplexer.demultiplex
 
-The idea of demultiplexing is to, based on the structural elements (and the Resolving Element created from them), extract from the PSE FABRIC configuration parts intended for individual MOs.
+The idea of demultiplexing is to, based on the structural elements and the Resolving Element created from them, extract from the PSE FABRIC configuration parts intended for individual MOs.
 
 Order of actions for different PSEFABRIC objects:
 
