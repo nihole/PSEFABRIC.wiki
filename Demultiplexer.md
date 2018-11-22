@@ -9,7 +9,7 @@ Python functions:
 
 The idea of demultiplexing is to, based on the structural elements (and the Resolving Element created from them), extract from the PSE FABRIC configuration parts intended for individual MOs.
 
-Order of action description:
+Order of actions for different PSEFABRIC objects:
 
 * For addresses:
   * values of parameters and structured elements are sent to [Global Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logix) (psef_logic.py) module.
