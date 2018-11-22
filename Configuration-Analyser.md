@@ -77,11 +77,17 @@ Creates a python dictionary representing the difference between new and old PSEF
 
 ### Indexing
 
+For source and destination address-sets in the policies  
+
 ![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/indexing.png)
 
 ### Resolving Element
 
-This concept is important for the Multiplexer layer. Four structure elements are used for the creation of resolving element:
+This concept is important for the Multiplexer layer. 
+
+Resolving Element is the key for the decision-making process, on the basis of which PSEFABRIC determines where and which commands should be implemented.
+
+Four structure elements are used for the creation of resolving element:
 
 `(str_1, str_2, str_3, str_4)`
 
