@@ -14,6 +14,8 @@ To demonstrate this principle, 3 different projects have been created:
   * Management: security rules, contracts
 
 ### Project specific and common configuration files
+See also [Folders Tree](https://github.com/nihole/PSEFABRIC/wiki/Folders-Tree)
+
 
 All projects have common Configuration Analyser (2) and Demultiplexer (3) layers ([Psefabric Management Data Flow Model](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-Management-Data-Flow-Model)). Usually, we don't need to change anything in these layers and this, of course, is a very good news. Only one Demultiplexer (3) layer file that we need to modify is the file responsible for [Global Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logic) (psef_logic.py).
 
@@ -55,4 +57,3 @@ source ./enc
 * ensure that you are in the correct project
 
 `echo $PROJECT`
-
