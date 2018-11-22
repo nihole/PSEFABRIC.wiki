@@ -25,7 +25,7 @@ For which operations are we going to use PSEFABRIC?
   * Load Balancing VSs creation/deleting
   * ...
 
-For example, in the project p001 we use it for the security rules management and subnet configuration but in the project p002 only for security management.
+For example, in the p001 project, we use it to manage the security rules and configure the subnet, but in the p002 project, only for security management.
 
 ### Network Logical Segmentation
 We need to create PSEFABRIC Structure. 
