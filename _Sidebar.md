@@ -1,5 +1,5 @@
 * [Home](https://github.com/nihole/PSEFABRIC/wiki)
-* Main principles
+* [Main Principles](https://github.com/nihole/PSEFABRIC/wiki/Main-Principles)
    * [Psefabric Management Data Flow Model](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-Management-Data-Flow-Model)
    * [Structure](https://github.com/nihole/PSEFABRIC/wiki/Structure)
    * [Global Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logic)
