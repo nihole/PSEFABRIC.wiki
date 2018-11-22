@@ -29,8 +29,16 @@ Order of actions for different PSEFABRIC objects:
 
 ### Multiplexing
 
+Python functions:
+
 * multiplexer.multiplex
+
+The goal of this function is removing the repeated combination of equipment name/parameter and commands.
 
 ### Policy optimization
 
+Python functions:
+
 * multiplexer.opt_policy
+
+See script's comment.
