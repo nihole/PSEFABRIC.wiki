@@ -8,11 +8,9 @@ Different methods may be used here:
 * ...
 
 
-At this stage, we have created all the configuration files corresponding to the PSEFABIRIC configuration change.
+At this stage, we have created all the configuration files corresponding to the PSEFABIRIC configuration change and now we have to implement it in our real network.
 
-Now we have to implement it in our real network.
-
-We used python/Perl scripts in our projects (see p001 for example).
+We use python/Perl scripts in our projects (see p001 for example).
 
 A few general notices about the process. We may do it automatically, semi-automatically or manually.
 
