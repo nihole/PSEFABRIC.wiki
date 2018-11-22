@@ -14,7 +14,7 @@ Actually, implementation of PSEFABRIC means the creation of
 
 We also usually need to slightly modify the cfg.cfg and mult_cfg scripts according to the set of network equipment types.
 
-## What questions we have to answer?
+## What questions we have to answer during implementation?
 
 ### Operations
 For which operations are we going to use PSEFABRIC? 
