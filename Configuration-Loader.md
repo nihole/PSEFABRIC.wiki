@@ -1,4 +1,4 @@
-At this stage, we have created all the configuration files corresponding to the PSEFABIRIC configuration change.
+At this stage, we have all the configuration files corresponding to the PSEFABIRIC configuration change been created.
 
 Now we have to implement this to our real network.
 
@@ -13,13 +13,15 @@ Different methods may be used here:
 
 We used python/Perl scripts in our projects (see p001 for example).
 
-A few general notices about the process.
+A few general notices about the process. We may do it automatically, semi-automatically or manually.
 
-* Full automation:
+* Full automation
   * Automatically upload the data received from Layer 5 of DMDFM to the Control Planes (CP) of Managed Objects (MO)
-* Partial automation
+* Semi-automation
   * We may use configuration files saved on the disc. For example, we may want to verify them before uploading and after that use some scripts to upload configuration to CP of MOs.
 * Manual
   * Copy & Paste the configuration to the CP of MOs.
 
-We may also use some additional methods of automation like Ansible, puppet, cisco UCSD, ...
+The recommended method is to use the “Manual” or “Semi-Automation” methods to change the configuration you are doing the first time or are not sure for any reason. When you have repeatedly tested some changes, you can add them to the automation processes.
+
+And, of course, having some kind of laboratory environment in which you can test any changes before production is the best approach.
