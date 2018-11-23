@@ -242,4 +242,27 @@ if (dst_dc == 'DC1'):
 
 ### 4. Templates
 
-Example
+We have to use vendor/equipment configuration syntaxys for the templates creation.
+
+We use python scripts for that.
+
+See files: ctemplates (cisco) and jtemplates (juniper).
+
+Example:
+
+For commands cisco_create_vlan, cisco_delete_vlan we use templates:
+
+```
+######## vlan ###########
+
+def cisco_create_vlan (name, ipv4_prefix, vlan, vrf, interface):
+    config_txt = '''
+vlan %s
+name %s''' % (vlan, name)
+    return config_txt
+
+def cisco_delete_vlan (name, ipv4_prefix, vlan, vrf, interface):
+    config_txt = '''
+no vlan %s''' % vlan
+    return config_txt
+```
