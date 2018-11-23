@@ -1,10 +1,11 @@
 Along with [Psefbric Management Data Flow Model](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-Management-Data-Flow-Model) and [Structure](https://github.com/nihole/PSEFABRIC/wiki/Structure) the `Global Logic` is a fundamental concept of PSEFABRIC. 
 
+
 To understand this point answer the question: "what we have to do if we want to automate some operations in our network?"
-Fist of all, of course, we need to describe the algorithm how the automation will work.
+First of all, of course, we need to describe the algorithm how the automation will work.
 We have the same situation here. 
 
-In our case, we use python dictionaries for this purpose.
+In our case, we use python dictionaries for this purpose (see **psef_logic.py**).
 For example this part of code (p001 project) describes what PSEFABRIC has to do when we add or remove address with structure parameters: 
 ```
 def mult_dict_address(str_dict, parameters):
