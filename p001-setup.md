@@ -10,7 +10,26 @@ Now we have enough information to
 
 ### 1. YANG
 
-* Change structure.yang file with new Structure Elements (data-centers, VRFs, equipment, interfaces, VLANs):
+* Add PSEFABRIC Structure types in psefabric-types.yang (data-centers, VRFs, equipment, interfaces, VLANs):
+
+```
+ typedef dc {
+	  type string;
+  }
+  typedef vrf {
+	  type string;
+  }
+  typedef zone {
+	  type string;
+  }
+  typedef eq {
+	  type string;
+  }
+  typedef interface {
+	  type string;
+  }
+```
+* Change structure.yang file with new Structure Elements:
 
 ```
  container structure {
@@ -42,3 +61,5 @@ Now we have enough information to
 	  }
   }
 ``` 
+
+* Change parameter names for all PSEFABRIC objects (addresses.yang, services.yang, policies.yang)
