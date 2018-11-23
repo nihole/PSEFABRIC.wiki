@@ -242,11 +242,11 @@ if (dst_dc == 'DC1'):
 
 ### 4. Templates
 
-We have to use vendor/equipment configuration syntaxys for the templates creation.
+We have to use vendor/equipment configuration syntax to create templates.
 
-We use python scripts for that.
+For this we use python scripts.
 
-See files: ctemplates (cisco) and jtemplates (juniper).
+See files: ctemplates.py (cisco) and jtemplates.py (juniper).
 
 Example:
 
