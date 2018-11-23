@@ -62,4 +62,60 @@ Now we have enough information to
   }
 ``` 
 
-* Change parameter names for all PSEFABRIC objects (addresses.yang, services.yang, policies.yang)
+* Change parameter and structure names for all PSEFABRIC objects (addresses.yang, services.yang, policies.yang). For example for addresses:
+
+```
+list addresses {
+	  key address-name;
+	  leaf address-name {
+		  mandatory true;
+		  type string;
+	  }
+	  leaf ipv4-prefix {
+		  mandatory true;
+		  type ietf:ipv4-prefix;
+		  description
+			  "ipv4 prefix";
+  	  }
+	  container parameters {
+		  leaf configure-addr {
+			  default true;
+			  type boolean;
+		  }
+		  leaf aggregation-addr {
+			  default false;
+			  type boolean;
+		  }
+	  }
+	  container structure {
+		  leaf dc {
+			  type leafref {
+				  path "/structure:structure/structure:data-centers";
+			  }
+			  mandatory true;
+		  }
+		  leaf vrf {
+			  type leafref {
+				  path "/structure:structure/structure:VRFs";
+			  }
+			  mandatory true;
+		  }
+		  leaf device {
+			  type leafref {
+				  path "/structure:structure/structure:equipment";
+			  }
+			  mandatory true;
+		  }
+		  leaf interface {
+			  type leafref {
+				  path "/structure:structure/structure:interfaces";
+			  }
+			  mandatory true;
+		  }
+		  leaf vlan {
+			  type leafref {
+				  path "/structure:structure/structure:vlans/structure:vlan-number";
+			  }
+		  }
+	  }
+```
