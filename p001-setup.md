@@ -7,3 +7,38 @@ Now we have enough information to
 5. describe equipment in **host_to_type.py**
 6. create **encapsulation scripts**, if necessary, to adapt configuration to the automation tools or equipment interface
 7. crate **configuration download scripts** or integrate PSEFABRIC with an existing automation solution
+
+### 1. YANG
+
+* Change structure.yang file with new Structure Elements (data-centers, VRFs, equipment, interfaces, VLANs):
+
+```
+ container structure {
+	  leaf-list data-centers {
+		  type types:dc;
+	  }
+	  leaf-list VRFs {
+		  type types:vrf;
+	  }
+	  leaf-list zones {
+		  type types:zone;
+	  }
+	  leaf-list equipment {
+		  type types:eq;
+	  }
+	  leaf-list  interfaces {
+		  type types:interface;
+	  }	  
+	  list vlans {
+		  key vlan-name;
+		  leaf vlan-name {
+			  type string;
+		  }
+		  leaf vlan-number {
+			  type int16 {
+			  range "0..4095";  
+			  }
+		  }
+	  }
+  }
+``` 
