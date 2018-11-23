@@ -26,17 +26,6 @@ For which operations are we going to use PSEFABRIC?
 
 For example, in the p001 project, we use it to manage the security rules and configure the subnet, but in the p002 project, only for security management.
 
-### Network Logical Segmentation
-First of all, we must think about a PSEFABRIC Structure Elements and Global Logic.
-
-So we have to answer the next questions:
-* Which network logical entities are essential for the decision-making process at Demultiplexer layer? Examples:
-  * in the p001 project: data-centers, VRFs, security zones, devices, interfaces, VLANs
-  * in the p002 project: data-centers, areas, zones, sub-zones
-* Which structure elements will make up the Resolver Element? Examples:
-  * in the p001 project: data-centers, VRFs, security zones
-  * in the p002 project: data-centers, areas, zones, sub-zones
-
 ### PSEFABRIC objects mapping on the network infrastructure
 
 We have the next objects on PSEFABBRIC:
@@ -67,9 +56,29 @@ For example, for the project p002 we have 2 kinds of equipment: Palo Alto FWs an
 * Applications
   * Applications for PA
   * - for ACI
+* Application-setd
+  * Application groups for PA
+  * - for ACI
 * Policies
   * Security rules for PA
   * Contracts for ACI
+
+If it is possible, this is a good sign, because we will have a unified approach.
+If it is not we may use other PSEFABRIC instruments to mitigate this. 
+
+For example, in the p002 project, we do not have entities corresponding to the Application / Application-set in ACI. In this case and use the object parameters to inform the PSEFABRIC that this objects are not applicable to ACI.
+
+### Network Logical Segmentation
+First of all, we must think about a PSEFABRIC Structure Elements and Global Logic.
+
+So we have to answer the next questions:
+* Which network logical entities are essential for the decision-making process at Demultiplexer layer? Examples:
+  * in the p001 project: data-centers, VRFs, security zones, devices, interfaces, VLANs
+  * in the p002 project: data-centers, areas, zones, sub-zones
+* Which structure elements will make up the Resolver Element? Examples:
+  * in the p001 project: data-centers, VRFs, security zones
+  * in the p002 project: data-centers, areas, zones, sub-zones
+
 
 
  
