@@ -1,20 +1,3 @@
-
-Refer to [Project setup tools](https://github.com/nihole/PSEFABRIC/wiki/Detailed-implementation-scheme).
-
-Actually, for PSEFABRIC setup for a new project, we must
-
-* change YANG files according to PSEFABRIC interface we want to use
-* fill out the Vocabulary with new parameters and names of Structure Elements
-* create dictionaries in psef_logic.py in accordance with PSEFABRIC Logic
-* create templates for each command used in psef_logic.py
-* describe equipment in host_to_type.py
-* create encapsulation scripts, if necessary, to adapt configuration to the automation tools or equipment interface
-* crate configuration download scripts or integrate PSEFABRIC with an existing automation solution
-
-We also usually need to slightly modify the cfg.cfg and mult_cfg scripts according to the network equipment types.
-
-What information do we need for?
-
 ### 1. Operations
 For which operations are we going to use PSEFABRIC? 
 
@@ -103,4 +86,19 @@ At this stage, we must answer the question of how we are going to load the confi
 
 Actually, this is not a question of this project to provide you with methods of configuration uploading.
 This is some separate task and we have to use some known tools or use something simple like netconf, python scripts or even copy & paste.
+
+### PSEFABRIC setup
+
+Refer to [Project setup tools](https://github.com/nihole/PSEFABRIC/wiki/Detailed-implementation-scheme).
+
+Now we have all the necessary information to
+
+* change YANG files according to PSEFABRIC interface we want to use
+* fill out the Vocabulary with new parameters and names of Structure Elements
+* create dictionaries in psef_logic.py in accordance with PSEFABRIC Logic
+* create templates for each command used in psef_logic.py
+* describe equipment in host_to_type.py
+* create encapsulation scripts, if necessary, to adapt configuration to the automation tools or equipment interface
+* crate configuration download scripts or integrate PSEFABRIC with an existing automation solution
+
 
