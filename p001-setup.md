@@ -6,7 +6,7 @@ Now we have enough information to
 4. create **templates** for each command used in psef_logic.py
 5. describe equipment in **host_to_type.py**
 6. create **encapsulation scripts**, if necessary, to adapt configuration to the automation tools or equipment management interface
-7. create **configuration download scripts** or integrate PSEFABRIC with an existing automation solution
+7. create **configuration uploading scripts** or integrate PSEFABRIC with an existing automation solution
 
 ### 1. YANG
 
@@ -303,3 +303,9 @@ def cisco_cli_correction(cfg_txt):
 
     return (config_)
 ```
+
+### 7. Uploading scripts
+
+We follow the semi-automation approach in p001 (see [Configuration Loader](https://github.com/nihole/PSEFABRIC/wiki/Configuration-Loader)
+
+For more details see **cload_txt.pl jload_xml.pl load_all.pl SendCommands.pm** scripts.
