@@ -79,6 +79,7 @@ So we have to answer the next questions:
   * in the p001 project: data-centers, VRFs, security zones
   * in the p002 project: data-centers, areas, zones, sub-zones
 
-
+### Global Logic
+Now when we created PSEFABRIC Structure and Resolving Element we have to describe Global (PSEFABRIC) Logic.
 
  
