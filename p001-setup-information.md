@@ -112,21 +112,21 @@ Not all devices have VRFs so we need some mapping.
 
 ### 3. Object parameters
 * Addresses
-  * 'addr_par_1' -> 'configure-addr'
-  * 'addr_par_2' -> 'aggregation-addr' 
+  * addr_par_1 -> configure-addr
+  * addr_par_2 -> aggregation-addr 
 * Address-sets
-  * 'addrset_par_1' -> 'configure-addrset'
+  * addrset_par_1 -> configure-addrset
 * Services
-  * 'svc_par_1' -> 'configure-svc'
+  * svc_par_1 -> configure-svc
 * Service-sets
-  * 'svcset_par_1' -> 'configure-svcset'
+  * svcset_par_1 -> configure-svcset
 * Application
   * n/a
 * Application-sets
   * n/a
 * Polcies
-  * 'plc_par_1' -> 'configure-plc'
+  * plc_par_1 -> configure-plc
 
-`'addr_par_1' -> 'configure-addr'` means that the name of the first parameter for address-object will be 'configure-addr'. This parameter will be used to inform PSEFABRIC if we want to configure this object or not.
+`addr_par_1 -> configure-addr` means that the name of the first parameter for address-object will be 'configure-addr'. This parameter will be used to inform PSEFABRIC if we want to configure this object or not.
 
-'addr_par_2' -> 'aggregation-addr' means that the name of the second parameter for address-object will be 'aggregation-addr'. This parameter will be used to inform PSEFABRIC if this address is network aggregation or not.
+`addr_par_2 -> aggregation-addr` means that the name of the second parameter for address-object will be 'aggregation-addr'. This parameter will be used to inform PSEFABRIC if this address is network aggregation or not.
