@@ -130,3 +130,24 @@ Not all devices have VRFs so we need some mapping.
 `addr_par_1 -> configure-addr` means that the name of the first parameter for address object will be 'configure-addr'. This parameter will be used to inform PSEFABRIC if we want to configure this object or not.
 
 `addr_par_2 -> aggregation-addr` means that the name of the second parameter for address object will be 'aggregation-addr'. This parameter will be used to inform PSEFABRIC if this address is a network aggregation or not.
+
+### 4. Global Logic
+
+For each PSEFABRIC configuration creation/deleting/change action has to be described.
+
+Change is considered as "delete/create new" (it doesn't mean that outcome real configuration will really delete the object and after that create new one). So we have to take into account creation and deleting only. 
+
+* Addresses creation/deleting 
+  * create/delete correspondent object on dc1_sw1, dc1_fw1, dc2_fw1, dc3_r1
+* Address-sets creation/deleting 
+  * create/delete correspondent object on dc1_sw1, dc1_fw1, dc2_fw1, dc3_r1
+* Services creation/deleting 
+  * create/delete correspondent object on dc1_sw1, dc1_fw1, dc2_fw1, dc3_r1
+* Service-sets creation/deleting creation/deleting 
+  * create/delete correspondent object on dc1_sw1, dc1_fw1, dc2_fw1, dc3_r1
+* Application
+  * n/a
+* Application-sets
+  * n/a
+* Polcies
+  * plc_par_1 -> configure-plc
