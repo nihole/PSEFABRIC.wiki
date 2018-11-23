@@ -306,6 +306,6 @@ def cisco_cli_correction(cfg_txt):
 
 ### 7. Uploading scripts
 
-We follow the semi-automation approach in p001 (see [Configuration Loader](https://github.com/nihole/PSEFABRIC/wiki/Configuration-Loader)
+We follow the semi-automation approach in p001 (see [Configuration Loader](https://github.com/nihole/PSEFABRIC/wiki/Configuration-Loader))
 
 For more details see **cload_txt.pl jload_xml.pl load_all.pl SendCommands.pm** scripts.
