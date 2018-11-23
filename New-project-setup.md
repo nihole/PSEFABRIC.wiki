@@ -43,10 +43,10 @@ For example, for the project p002 we have 2 different kinds of equipment: Palo A
   * Subjects for ACI
 * Applications
   * Applications for PA
-  * - for ACI
-* Application-setd
+  * n/a for ACI
+* Application-sets
   * Application groups for PA
-  * - for ACI
+  * n/a for ACI
 * Policies
   * Security rules for PA
   * Contracts for ACI
@@ -81,7 +81,7 @@ Example (poo2 project):
   * Security zone for PA
   * VRF for ACI
 * Sub-zone
-  * - for PA
+  * n/a for PA
   * EPG for ACI
 
 
