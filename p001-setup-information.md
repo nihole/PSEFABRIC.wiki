@@ -59,7 +59,7 @@ A: to manage security rules and subnets configuration
   * dc3_r1 (cisco router with ZBF): n/a
   * dc3_sw1 (cisco L2 switch): sub-interface creation for e0/0
 
-* 2. Network Logical Segmentation
+### 2. Network Logical Segmentation
 
 **For security rules management:**
 
@@ -90,3 +90,8 @@ Not all devices have VRFs so we need some mapping.
 * DC3
   * N/A
 
+**For subnets management:**
+
+* Devices
+* Interfaces
+* VLANs
