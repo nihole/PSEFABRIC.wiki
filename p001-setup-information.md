@@ -138,13 +138,17 @@ For each PSEFABRIC configuration creation/deleting/change action has to be descr
 Change is considered as "delete/create new" (it doesn't mean that outcome real configuration will really delete the object and after that create new one). So we have to take into account creation and deleting only. 
 
 * Addresses creation/deleting 
-  * create/delete correspondent object on dc1_sw1, dc1_fw1, dc2_fw1, dc3_r1
+  * dc1_sw1, dc2_fw1, dc3_r1: cisco_create_address/cisco_delete_address
+  * dc1_fw1: srx_create_address/srx_delete_address
 * Address-sets creation/deleting 
-  * create/delete correspondent object on dc1_sw1, dc1_fw1, dc2_fw1, dc3_r1
+  * dc1_sw1, dc2_fw1, dc3_r1: cisco_create_address_set/cisco_delete_address_set
+  * dc1_fw1: srx_create_address_set/srx_delete_address_set
 * Services creation/deleting 
-  * create/delete correspondent object on dc1_sw1, dc1_fw1, dc2_fw1, dc3_r1
+  * dc1_sw1, dc2_fw1, dc3_r1: cisco_create_address/cisco_delete_address
+  * dc1_fw1: srx_create_application/srx_delete_application
 * Service-sets creation/deleting creation/deleting 
-  * create/delete correspondent object on dc1_sw1, dc1_fw1, dc2_fw1, dc3_r1
+  * dc1_sw1, dc2_fw1, dc3_r1: cisco_create_address/cisco_delete_address
+  * dc1_fw1: srx_create_address/srx_delete_address
 * Application
   * n/a
 * Application-sets
