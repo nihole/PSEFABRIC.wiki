@@ -100,7 +100,7 @@ structure vlans Vlan222 vlan-number 222
 structure vlans Vlan311 vlan-number 311
 structure vlans Vlan312 vlan-number 312 
 ```
-(CUT & PASTE may be used)
+(COPY & PASTE may be used)
 ### Create addresses
 
 There are 3 mandatory attributes for addresses
