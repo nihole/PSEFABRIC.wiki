@@ -216,7 +216,7 @@ One example. Let's consider condition:
        * dc1_fw1: **srx_create_policy/srx_delete_policy**
        * dc1_sw1: **cisco_create_access/cisco_delete_access**
 
-In psef_logic.py it looks like:
+In psef_logic.py this part looks like:
 
 ```
 if (dst_dc == 'DC1'):
