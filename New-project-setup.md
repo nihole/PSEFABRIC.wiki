@@ -15,7 +15,7 @@ We also usually need to slightly modify the cfg.cfg and mult_cfg scripts accordi
 
 What information do we need for?
 
-### Operations
+### 1. Operations
 For which operations are we going to use PSEFABRIC? 
 
   * security rules management
@@ -26,7 +26,7 @@ For which operations are we going to use PSEFABRIC?
 
 For example, in the p001 project, we use it to manage the security rules and configure the subnet, but in the p002 project, only for security management.
 
-### PSEFABRIC objects mapping onto the network infrastructure
+### 2. PSEFABRIC objects mapping onto the network infrastructure
 
 We have the next objects on PSEFABBRIC:
 
@@ -68,7 +68,7 @@ If it is not we may use other PSEFABRIC instruments to mitigate this.
 
 For example, in the p002 project, we do not have entities corresponding to the Application / Application-set objects for ACI. In this case and use the object parameters to inform the PSEFABRIC that these objects are not applicable to ACI.
 
-### Network Logical Segmentation
+### 3. Network Logical Segmentation
 First of all, we must think about a PSEFABRIC Structure Elements and Global Logic.
 
 So we have to answer the next questions:
@@ -79,7 +79,7 @@ So we have to answer the next questions:
   * in the p001 project: data-centers, VRFs, security zones
   * in the p002 project: data-centers, areas, zones, sub-zones
 
-### Global Logic
+### 4. Global Logic
 Now when we created PSEFABRIC Structure and Resolving Element we have to describe Global (PSEFABRIC) Logic.
 
  
