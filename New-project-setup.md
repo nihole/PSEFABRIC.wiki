@@ -49,7 +49,7 @@ We have the next objects on PSEFABBRIC:
 * Application-sets
 * Policies
 
-We may have different vendors and different type of equipment in our network. We have to map all these entities on our real network.
+We may have different vendors and different types of equipment in our network. We have to map all these entities on our real network.
 
 For example, for the project p002 we have 2 kinds of equipment: Palo Alto FWs and Cisco ACI. And the mapping is:
 * Addresses
