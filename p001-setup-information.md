@@ -4,7 +4,16 @@ Let's refer to [New-Project-Setup](https://github.com/nihole/PSEFABRIC/blob/mast
 
 We are going to manage security rules and subnets configuration.
 
-### 1. PSEFABRIC objects mapping onto the network infrastructure
+### 1. Describe the equipment types
+
+* dc1_sw1 - cisco L3 switch
+* dc1_fw1 - juniper SRX
+* dc2_fw1 - cisco ASA
+* dc2_sw1 - cisco l3 switch
+* dc3_sw1 - cisco l2 switch
+* dc3_r1 - cisco router with ZBF
+
+### 2. PSEFABRIC objects mapping onto the network infrastructure
 
 **For security rules management:**
 
@@ -58,7 +67,7 @@ We are going to manage security rules and subnets configuration.
   * dc3_r1 (cisco router with ZBF): n/a
   * dc3_sw1 (cisco L2 switch): sub-interface creation for e0/0
 
-### 2. Network Logical Segmentation
+### 3. Network Logical Segmentation
 
 **For security rules management:**
 
@@ -110,7 +119,7 @@ Not all devices have VRFs so we need some mapping.
 
 **Reloving Element is (dc, VRF)**
 
-### 3. Object parameters
+### 4. Object parameters
 * Addresses
   * addr_par_1 -> configure-addr
   * addr_par_2 -> aggregation-addr 
@@ -131,7 +140,7 @@ Not all devices have VRFs so we need some mapping.
 
 `addr_par_2 -> aggregation-addr` means that the name of the second parameter for address object will be 'aggregation-addr'. This parameter will be used to inform PSEFABRIC if this address is a network aggregation or not.
 
-### 4. Global Logic
+### 5. Global Logic
 
 For each PSEFABRIC configuration creation/deleting/change action has to be described.
 
@@ -178,16 +187,15 @@ Change is considered as "delete/create new" (it doesn't mean that outcome real c
 
 These command names are arbitrary. Later they will be associated with templates that provide real configuration commands for the equipment.
 
-### 5. Configuration data format
+### 6. Configuration data format
 
 We will use cli for cisco devices configuration and xml for the juniper devices.
 
-### 6. Templates
+### 7. Templates
 
 See jtemplates.py and ctemplates.py
 
-### 7. Uploading tools
+### 8. Uploading tools
 
 We will use perl scripts for uploading configuration.
 See cload_txt.pl  jload_xml.pl  load_all.pl  SendCommands.pm scripts.
-
