@@ -1,6 +1,6 @@
 Before you start setting up PSEFABRIC for a new project, you need to collect the following information.
 
-### 1. Operations
+### 0. Operations
 For which operations are we going to use PSEFABRIC? 
 
   * security rules management
@@ -11,7 +11,7 @@ For which operations are we going to use PSEFABRIC?
 
 For example, in the p001 project, we use it to manage the security rules and configure the subnet, but in the p002 project, only for security management.
 
-### 2. PSEFABRIC objects mapping onto the network infrastructure
+### 1. PSEFABRIC objects mapping onto the network infrastructure
 
 We have the next objects on PSEFABBRIC:
 
@@ -53,7 +53,7 @@ If it is not we may use other PSEFABRIC instruments to mitigate this.
 
 For example, in the p002 project, we do not have entities corresponding to the Application / Application-set objects for ACI. In this case and use the object parameters to inform the PSEFABRIC that these objects are not applicable to ACI.
 
-### 3. Network Logical Segmentation
+### 2. Network Logical Segmentation
 First of all, we must think about a PSEFABRIC Structure Elements and Global Logic.
 
 So we have to answer the next questions:
@@ -64,10 +64,19 @@ So we have to answer the next questions:
   * in the p001 project: data-centers, VRFs, security zones
   * in the p002 project: data-centers, areas, zones, sub-zones
 
+### 3. Object parameters
+
+For all PSEFABRIC objects, parameters should be defined.
+Up to 8 parameters may be defined. Two of them are logical and 6 are string types.
+The most common implementation of parameters are
+
+* to inform PSYFABRIC create or not the configuration for this object
+* to use different object names for different equipment
+ 
 ### 4. Global Logic
 This is a central concept od PSEFABRIC.
 
-We need to describe which command we need to implement and for which element of our network to respond to a PSEFABRIC configuration change.
+We need to describe which command we need to implement and for which element of our network to respond to a PSEFABRIC configuration change. The decision is made on the Demultiplexer layer on the basis of Structural Elements and parameters.
 
 The command, in this case, means some name of the operation, for example, 'create_vlan'.
  
@@ -93,7 +102,9 @@ This is some separate task and we have to use some known tools or use something 
 
 Refer to [Project setup tools](https://github.com/nihole/PSEFABRIC/wiki/Detailed-implementation-scheme).
 
-Now we have all the necessary information to
+After receiving the answers to all the questions above, you can start a new project setup with PSEFABRIC.
+
+Now you can
 
 * change YANG files according to PSEFABRIC interface we want to use
 * fill out the Vocabulary with new parameters and names of Structure Elements
@@ -102,4 +113,3 @@ Now we have all the necessary information to
 * describe equipment in host_to_type.py
 * create encapsulation scripts, if necessary, to adapt configuration to the automation tools or equipment interface
 * crate configuration download scripts or integrate PSEFABRIC with an existing automation solution
-
