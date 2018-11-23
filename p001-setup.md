@@ -191,11 +191,51 @@ par_rvoc = dict((v,k) for k,v in par_voc.iteritems())
 str_rvoc = dict((v,k) for k,v in str_voc.iteritems())
 ```
 
-* !!! Important. Structure Elements participating in Resolving Element should be the vaues of the keys `'str_1'`, `'str_2'`, `'str_3'`, `'str_4'`. In our example these are 'dc', 'vrf':
+* Important.Structure Elements participating in Resolving Element should be the values of the keys `'str_1'`, `'str_2'`, `'str_3'`, `'str_4'`. In our example these are 'dc', 'vrf':
 
 ```
 str_voc['str_1'] = 'dc'
 str_voc['str_2'] = 'vrf'
 str_voc['str_3'] = 'str_3'
 str_voc['str_4'] = 'str_4'
+```
+
+### 3. psef_logic.py
+
+See psef_logic.py file.
+
+One example. Let's consider condition:
+
+* Policies
+  * if the source and the destination data-centers are different then
+    * if destination data-center is DC1 then
+      * dc1_fw1: **srx_create_policy/srx_delete_policy**
+      * dc1_sw1: **cisco_create_access/cisco_delete_access**
+  if the source and destination data-centers are same but the source and destination VRFs are different then
+    * for DC1 (any source/destination VRFs) then
+       * dc1_fw1: **srx_create_policy/srx_delete_policy**
+       * dc1_sw1: **cisco_create_access/cisco_delete_access**
+
+In psef_logic.py it looks like:
+
+```
+if (dst_dc == 'DC1'):
+        mult.append({})
+        mult[0]['eq_addr'] = 'dc1_sw1'
+        mult[0]['eq_parameter'] = ''
+        mult[0]['cmd'] = {}
+        mult[0]['cmd']['ad'] = []
+        mult[0]['cmd']['rm'] = []
+        mult[0]['cmd']['ad'].append('ctemplates.cisco_create_access')
+        mult[0]['cmd']['rm'].append('ctemplates.cisco_delete_access')
+        if (not (same_dc_flag and same_vrf_flag)):
+            # May be some logic based on par1, par2, ... value
+            mult.append({})
+            mult[1]['eq_addr'] = 'dc1_fw1'
+            mult[1]['eq_parameter'] = ''
+            mult[1]['cmd'] = {}
+            mult[1]['cmd']['ad'] = []
+            mult[1]['cmd']['rm'] = []
+            mult[1]['cmd']['ad'].append('jtemplates.srx_create_policy')
+            mult[1]['cmd']['rm'].append('jtemplates.srx_delete_policy')
 ```
