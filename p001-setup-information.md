@@ -177,3 +177,17 @@ Change is considered as "delete/create new" (it doesn't mean that outcome real c
        * nothing
 
 These command names are arbitrary. Later they will be associated with templates that provide real configuration commands for the equipment.
+
+### 5. Configuration data format
+
+We will use cli for cisco devices configuration and xml for the juniper devices.
+
+### 6. Templates
+
+See jtemplates.py and ctemplates.py
+
+### 7. Uploading tools
+
+We will use perl scripts for uploading configuration.
+See cload_txt.pl  jload_xml.pl  load_all.pl  SendCommands.pm scripts.
+
