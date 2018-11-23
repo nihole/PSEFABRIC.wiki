@@ -1,4 +1,4 @@
-Let's refer to [New-Project-Setup](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/New-Project-Setup) questionnaire and go through it.
+Let's refer to [New Project Setup](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/New-Project-Setup) questionnaire and go through it.
 
 ### 0. Operations
 
