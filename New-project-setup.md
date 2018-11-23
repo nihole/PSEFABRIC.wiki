@@ -1,20 +1,18 @@
-## What information we have to get?
 
 Refer to [Project setup tools](https://github.com/nihole/PSEFABRIC/wiki/Detailed-Implemetation-Scheme).
-Actually, implementation of PSEFABRIC means the creation of
+Actually, for PSEFABRIC implementation we have to
 
-* YANG (YANG files)
-* Vocabulary
-* Resolving Element
-* PSEFABRIC Logic
-* Templates
-* Host to equipment type mapping
-* Encapsulation scripts
-* Loading scripts
+* change YANG files according to PSEFABRIC interface we want to use
+* fill out the Vocabulary with new parameters and names of Structure Elements
+* create dictionaries in psef_logic.py in accordance with PSEFABRIC Logic
+* create templates for each command used in psef_logic.py
+* describe equipment in host_to_type.py
+* create encapsulation scripts, if necessary, to adapt configuration to the automation tools or equipment interface
+* crate configuration download scripts or integrate PSEFABRIC with an existing automation solution
 
 We also usually need to slightly modify the cfg.cfg and mult_cfg scripts according to the used network equipment types.
 
-## What questions we have to answer during implementation?
+What information do we need for?
 
 ### Operations
 For which operations are we going to use PSEFABRIC? 
@@ -28,7 +26,6 @@ For which operations are we going to use PSEFABRIC?
 For example, in the p001 project, we use it to manage the security rules and configure the subnet, but in the p002 project, only for security management.
 
 ### Network Logical Segmentation
-We need to create PSEFABRIC Structure. 
 
 For this purpose, we have to answer the next questions:
 * Which network logical entities are essential for the decision-making process at Demultiplexer layer? Examples:
@@ -38,7 +35,7 @@ For this purpose, we have to answer the next questions:
   * in the p001 project: data-centers, VRFs, security zones
   * in the p002 project: data-centers, areas, zones, sub-zones
 
-### PSEFABRIC objects mapping on the network infrestructure
+### PSEFABRIC objects mapping on the network infrastructure
 
 We have the next objects on PSEFABBRIC:
 
@@ -53,5 +50,24 @@ We have the next objects on PSEFABBRIC:
 We may have different vendors and different type of equipment in our network. We have to map all these entities on our real network.
 
 For example, for the project p002 we have 2 kinds of equipment: Palo Alto FWs and Cisco ACI. And the mapping is:
+* Addresses
+  * Address-objects for PA
+  * End Points for ACI
+* Address-sets
+  * Address-group for PA
+  * EPG for ACI
+* Services
+  * Services for PA
+  * Filters for ACI
+* Service-sets
+  * Service-group for PA
+  * Subjects for ACI
+* Applications
+  * Applications for PA
+  * - for ACI
+* Policies
+  * Security rules for PA
+  * Contracts for ACI
+
 
  
