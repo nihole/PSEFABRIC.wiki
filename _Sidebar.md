@@ -15,7 +15,7 @@
    * [Debugging](https://github.com/nihole/PSEFABRIC/wiki/Debugging)
  * [PSEFABRIC Installation](https://github.com/nihole/PSEFABRIC/wiki/Installation)
  * [Projects](https://github.com/nihole/PSEFABRIC/wiki/Projects)
- * [New Project Setup](https://github.com/nihole/PSEFABRIC/wiki/New-Project-Setup-Prerequisites)
+ * [New Project Setup Prerequisites](https://github.com/nihole/PSEFABRIC/wiki/New-Project-Setup-Prerequisites)
  * [p001 design](https://github.com/nihole/PSEFABRIC/wiki/p001-design)
  * [p001 setup prerequisites](https://github.com/nihole/PSEFABRIC/wiki/p001-setup-prerequisites)
  * [p001 setup](https://github.com/nihole/PSEFABRIC/wiki/p001-setup)
