@@ -143,4 +143,4 @@ Now you can
 * create templates for each command used in psef_logic.py
 * describe equipment in host_to_type.py
 * create encapsulation scripts, if necessary, to adapt configuration to the automation tools or equipment management interface
-* crate configuration download scripts or integrate PSEFABRIC with an existing automation solution
+* create configuration download scripts or integrate PSEFABRIC with an existing automation solution
