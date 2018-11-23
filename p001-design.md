@@ -1,5 +1,3 @@
-### Design description
-
 We have the network shown in the figure below, and I will demonstrate here how to setup PSEFABRIC for this.
 
 ![UNL Sheme](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/UNL_LAB.png)
@@ -10,7 +8,7 @@ List of data-centers:
 * DC2
 * DC3
 
-List of equipment:
+### List of equipment:
 
 * dc1_sw1 - cisco L3 switch
 * dc1_fw1 - juniper SRX
@@ -19,7 +17,7 @@ List of equipment:
 * dc3_sw1 - cisco l2 switch
 * dc3_r1 - cisco router with ZBF
 
-Logical Segmentation:
+### Logical Segmentation:
 
 * DC1
   * VRFs on dc1_sw1: VRF1, VRF2, VRF3 
