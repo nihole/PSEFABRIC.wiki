@@ -13,7 +13,7 @@
      * [Layer 6](https://github.com/nihole/PSEFABRIC/wiki/Configuration-Loader)
    * [Folders Tree](https://github.com/nihole/PSEFABRIC/wiki/Folders-Tree)
    * [Debugging](https://github.com/nihole/PSEFABRIC/wiki/Debugging)
- * [Installation](https://github.com/nihole/PSEFABRIC/wiki/Installation)
+ * [PSEFABRIC Installation](https://github.com/nihole/PSEFABRIC/wiki/Installation)
  * [Projects](https://github.com/nihole/PSEFABRIC/wiki/Projects)
  * [New Project Setup](https://github.com/nihole/PSEFABRIC/wiki/New-Project-Setup)
  * [p001 design](https://github.com/nihole/PSEFABRIC/wiki/p001-design)
