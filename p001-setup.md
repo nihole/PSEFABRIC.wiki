@@ -6,7 +6,7 @@ Now we have enough information to
 4. create **templates** for each command used in psef_logic.py
 5. describe equipment in **host_to_type.py**
 6. create **encapsulation scripts**, if necessary, to adapt configuration to the automation tools or equipment management interface
-7. crate **configuration download scripts** or integrate PSEFABRIC with an existing automation solution
+7. create **configuration download scripts** or integrate PSEFABRIC with an existing automation solution
 
 ### 1. YANG
 
