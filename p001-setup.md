@@ -239,3 +239,7 @@ if (dst_dc == 'DC1'):
             mult[1]['cmd']['ad'].append('jtemplates.srx_create_policy')
             mult[1]['cmd']['rm'].append('jtemplates.srx_delete_policy')
 ```
+
+### 4. Templates
+
+Example
