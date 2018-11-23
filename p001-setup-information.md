@@ -94,30 +94,16 @@ Not all devices have VRFs so we need some mapping.
 * equipment: dc1_fw1, dc1_sw1, dc2_fw1, dc2_sw1, dc3_r1, dc3_sw1, none
 * interfaces: e0/0, e0/1, e0/2, e0/3, none
 * VLANs: 
-
-Vlan111
- vlan-number 111
-Vlan112
- vlan-number 112
-Vlan121
- vlan-number 121
-Vlan122
- vlan-number 122
-Vlan131
- vlan-number 131
-Vlan132
- vlan-number 132
-Vlan211
- vlan-number 211
-Vlan212
- vlan-number 212
-Vlan221
- vlan-number 221
-Vlan222
- vlan-number 222
-Vlan311
- vlan-number 311
-Vlan312
- vlan-number 312
-none
- vlan-number 0
+  * Vlan111: vlan-number 111
+  * Vlan112: vlan-number 112
+  * Vlan121: vlan-number 121
+  * Vlan122: vlan-number 122
+  * Vlan131: vlan-number 131
+  * Vlan132: vlan-number 132
+  * Vlan211: vlan-number 211
+  * Vlan212: vlan-number 212
+  * Vlan221: vlan-number 221
+  * Vlan222: vlan-number 222
+  * Vlan311: vlan-number 311
+  * Vlan312: vlan-number 312
+  * none: vlan-number 0
