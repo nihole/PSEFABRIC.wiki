@@ -179,7 +179,7 @@ par_voc['plc_par_6'] = 'plc_par_6'
 str_voc = {}
 str_voc['str_1'] = 'dc'
 str_voc['str_2'] = 'vrf'
-str_voc['str_3'] = 'zone'
+str_voc['str_3'] = 'str_3'
 str_voc['str_4'] = 'str_4'
 str_voc['str_5'] = 'str_5'
 str_voc['str_6'] = 'device'
@@ -191,7 +191,7 @@ par_rvoc = dict((v,k) for k,v in par_voc.iteritems())
 str_rvoc = dict((v,k) for k,v in str_voc.iteritems())
 ```
 
-* !!! Important. Structure Elements participating in Resolving Element should be the vaues of the key `'str_1'`, `'str_2'`, `'str_3'`, `'str_4'`. In our example these are 'dc', 'vrf':
+* !!! Important. Structure Elements participating in Resolving Element should be the vaues of the keys `'str_1'`, `'str_2'`, `'str_3'`, `'str_4'`. In our example these are 'dc', 'vrf':
 
 ```
 str_voc['str_1'] = 'dc'
@@ -199,4 +199,3 @@ str_voc['str_2'] = 'vrf'
 str_voc['str_3'] = 'str_3'
 str_voc['str_4'] = 'str_4'
 ```
-
