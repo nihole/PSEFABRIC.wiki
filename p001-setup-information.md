@@ -109,3 +109,20 @@ Not all devices have VRFs so we need some mapping.
   * none: vlan-number 0
 
 **Reloving Element is (dc, VRF)**
+
+* 3. Object parameters
+* Addresses
+  * 'addr_par_1' -> 'configure-addr' and will use to inform PSEFABRIC if we want to configure this object or not.
+  * 'addr_par_2' -> 'aggregation-addr' and will use to inform PSEFABRIC if this address is network aggregation ore also have to create overlay subnet.
+* Address-sets
+  * 'addrset_par_1' -> 'configure-addrset'
+* Services
+  * 'svc_par_1' -> 'configure-svc'
+* Service-sets
+  * 'svcset_par_1' -> 'configure-svcset'
+* Application
+  * n/a
+* Application-sets
+  * n/a
+* Polcies
+  * 'plc_par_1' -> 'configure-plc'
