@@ -36,7 +36,7 @@ We have the network shown in the figure below, and I will demonstrate here how t
 
 ### Routing
 
-* BGP between Data-centers (between dc1_fw1, dc2_fw2, dc3_r1)
+* BGP between data-centers (between dc1_fw1, dc2_fw2, dc3_r1)
 * OSPF inside DC
 * Mutual redistribution between OSPF and BGP
 * Static route 0/0 towards local FWs from each VRF (for dc1_sw1, dc2_sw2) and for dc3_sw3
