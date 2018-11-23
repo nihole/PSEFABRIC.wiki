@@ -92,7 +92,7 @@ The command, in this case, means some name of the operation, for example, 'creat
 * are we going to use some additional automation tools (do we need to adapt our data to the required format)?
 
 ### 6. Templates
-Now for each command, we have to provide a template (with a correct data format).
+Now for each command, we have to provide a template (in a correct data format).
 
 ### 7. Uploading tools.
 
