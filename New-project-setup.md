@@ -1,7 +1,7 @@
 
 Refer to [Project setup tools](https://github.com/nihole/PSEFABRIC/wiki/Detailed-Implemetation-Scheme).
 
-Actually, for PSEFABRIC implementation we have to
+Actually, for PSEFABRIC setup for a new project, we must
 
 * change YANG files according to PSEFABRIC interface we want to use
 * fill out the Vocabulary with new parameters and names of Structure Elements
@@ -11,7 +11,7 @@ Actually, for PSEFABRIC implementation we have to
 * create encapsulation scripts, if necessary, to adapt configuration to the automation tools or equipment interface
 * crate configuration download scripts or integrate PSEFABRIC with an existing automation solution
 
-We also usually need to slightly modify the cfg.cfg and mult_cfg scripts according to the used network equipment types.
+We also usually need to slightly modify the cfg.cfg and mult_cfg scripts according to the network equipment types.
 
 What information do we need for?
 
