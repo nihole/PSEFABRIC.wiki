@@ -14,7 +14,17 @@ For example
 * in the p001 project, we use it to manage security rules and subnets configuration
 * in the p002 project security rules management is implemented only
 
-### 1. PSEFABRIC objects mapping onto the network infrastructure
+### 1. Describe the equipment types
+
+For example for p001 we have:
+* dc1_sw1 - cisco L3 switch
+* dc1_fw1 - juniper SRX
+* dc2_fw1 - cisco ASA
+* dc2_sw1 - cisco l3 switch
+* dc3_sw1 - cisco l2 switch
+* dc3_r1 - cisco router with ZBF
+
+### 2. PSEFABRIC objects mapping onto the network infrastructure
 
 In this PSEFABRIC implementation we have the next objects:
 
@@ -56,7 +66,7 @@ If this is not the case, you can use other PSEFABRIC tools to mitigate this.
 
 For example, in the p002 project, we do not have entities corresponding to the Application/Application-set objects for ACI and we use the object parameters to inform PSEFABRIC that these objects are not applicable to ACI.
 
-### 2. Network Logical Segmentation
+### 3. Network Logical Segmentation
 First of all, we must think about a PSEFABRIC Structure Elements and Global Logic.
 
 So we have to answer the next questions:
@@ -85,7 +95,7 @@ Example (poo2 project):
   * EPG for ACI
 
 
-### 3. Object parameters
+### 4. Object parameters
 
 For all PSEFABRIC objects, parameters should be defined.
 Up to 8 parameters may be defined. Two of them are logical and 6 are string types.
@@ -94,14 +104,14 @@ The most common implementation of parameters are
 * informing PSYFABRIC about the creation/not creation  of a configuration for this object
 * use of different object names for different equipment
  
-### 4. Global Logic
+### 5. Global Logic
 This is a central concept od PSEFABRIC.
 
 We need to describe which commands we need to implement and for which element as a response to a PSEFABRIC configuration change. The decision is made on the Demultiplexer layer on the basis of Structural Elements and parameters.
 
 The command, in this case, means some name of the operation, for example, 'create_vlan'.
  
-### 5. Configuration data format
+### 6. Configuration data format
 * Which format are we going to use for configuration data?
   * cli
   * xml
@@ -109,10 +119,10 @@ The command, in this case, means some name of the operation, for example, 'creat
   * ...
 * are we going to use some additional automation tools (do we need to adapt our data to the required format)?
 
-### 6. Templates
+### 7. Templates
 Now for each command, we have to provide a template (in a correct data format).
 
-### 7. Uploading tools.
+### 8. Uploading tools.
 
 At this stage, we must answer the question of how we are going to load the configuration into real equipment.
 
