@@ -102,5 +102,5 @@ Now for each command, we have to provide a template (with a correct data format)
 At this stage, we must answer the question of how we are going to load the configuration into real equipment.
 
 Actually, this is not a question of this project to provide you with methods of configuration uploading.
-This is some separate task and we have to use some known tools or use something simple like python scripts or even copy & paste.
+This is some separate task and we have to use some known tools or use something simple like netconf, python scripts or even copy & paste.
 
