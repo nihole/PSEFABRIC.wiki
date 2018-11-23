@@ -1,3 +1,5 @@
+Before you start setting up PSEFABRIC for a new project, you need to collect the following information.
+
 ### 1. Operations
 For which operations are we going to use PSEFABRIC? 
 
@@ -100,5 +102,4 @@ Now we have all the necessary information to
 * describe equipment in host_to_type.py
 * create encapsulation scripts, if necessary, to adapt configuration to the automation tools or equipment interface
 * crate configuration download scripts or integrate PSEFABRIC with an existing automation solution
-
 
