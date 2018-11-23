@@ -27,8 +27,9 @@ For which operations are we going to use PSEFABRIC?
 For example, in the p001 project, we use it to manage the security rules and configure the subnet, but in the p002 project, only for security management.
 
 ### Network Logical Segmentation
+First of all, we must think about a PSEFABRIC Structure Elements.
 
-For this purpose, we have to answer the next questions:
+So we have to answer the next questions:
 * Which network logical entities are essential for the decision-making process at Demultiplexer layer? Examples:
   * in the p001 project: data-centers, VRFs, security zones, devices, interfaces, VLANs
   * in the p002 project: data-centers, areas, zones, sub-zones
