@@ -1,5 +1,5 @@
 
-Refer to [Project setup tools](https://github.com/nihole/PSEFABRIC/wiki/Detailed-Implemetation-Scheme).
+Refer to [Project setup tools](https://github.com/nihole/PSEFABRIC/wiki/Detailed-implemetation-scheme).
 
 Actually, for PSEFABRIC setup for a new project, we must
 
