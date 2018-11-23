@@ -2,8 +2,7 @@ Let's refer to [New-Project-Setup](https://github.com/nihole/PSEFABRIC/blob/mast
 
 ### 0. Operations
 
-Q: For which operations are you going to use PSEFABRIC?
-A: to manage security rules and subnets configuration
+We are going to manage security rules and subnets configuration.
 
 ### 1. PSEFABRIC objects mapping onto the network infrastructure
 
