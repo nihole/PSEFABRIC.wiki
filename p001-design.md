@@ -29,7 +29,7 @@ We have the network shown in the figure below, and I will demonstrate here how t
   * Security Zones on ASA: TRUST, DMZ, outside
   * trunk between ASA and dc2_sw1. VLANs: 201 (DMZ), 202 (TRUST)
   * subinterfaces on dc2_sw1 e0/1 for overlay subnetworks: VLANs 211, 212 (DMZ); 221, 222 (TRUST)
-*DC3
+* DC3
   * Security Zones on dc3_r1: trust, untrust
   * p2p L3 link between dc3_r1 and dc3_sw1
   * subinterfaces on dc3_sw1 e0/0 for overlay subnetworks: VLANs 311, 312 (DMZ)
