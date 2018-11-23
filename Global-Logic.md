@@ -5,7 +5,7 @@ Fist of all, of course, we need to describe the algorithm how the automation wil
 We have the same situation here. 
 
 In our case, we use python dictionaries for this purpose.
-For example this part of code form the p001 project describes what PSEFABRIC has to do when we add or remove address with structure parameters: 
+For example this part of code (p001 project) describes what PSEFABRIC has to do when we add or remove address with structure parameters: 
 ```
 def mult_dict_address(str_dict, parameters):
 
