@@ -211,7 +211,7 @@ One example. Let's consider condition:
     * if destination data-center is DC1 then
       * dc1_fw1: **srx_create_policy/srx_delete_policy**
       * dc1_sw1: **cisco_create_access/cisco_delete_access**
-  if the source and destination data-centers are same but the source and destination VRFs are different then
+  * if the source and destination data-centers are same but the source and destination VRFs are different then
     * for DC1 (any source/destination VRFs) then
        * dc1_fw1: **srx_create_policy/srx_delete_policy**
        * dc1_sw1: **cisco_create_access/cisco_delete_access**
