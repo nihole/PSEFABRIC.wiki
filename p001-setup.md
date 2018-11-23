@@ -10,7 +10,7 @@ Now we have enough information to
 
 ### 1. YANG
 
-* Add PSEFABRIC Structure Element types in psefabric-types.yang (data-centers, VRFs, equipment, interfaces, VLANs):
+* Add PSEFABRIC Structure Element types in **psefabric-types.yang** (data-centers, VRFs, equipment, interfaces, VLANs):
 
 ```
  typedef dc {
@@ -29,7 +29,7 @@ Now we have enough information to
 	  type string;
   }
 ```
-* Change structure.yang file with new Structure Elements:
+* Change **structure.yang** file with new Structure Elements:
 
 ```
  container structure {
@@ -59,7 +59,7 @@ Now we have enough information to
   }
 ``` 
 
-* Change parameter and structure names for all PSEFABRIC objects (addresses.yang, services.yang, policies.yang). For example for addresses:
+* Change parameter and structure names for all PSEFABRIC objects (**addresses.yang, services.yang, policies.yang**). For example for addresses:
 
 ```
 list addresses {
@@ -117,7 +117,8 @@ list addresses {
 	  }
 ```
 
-### 2. Vocabulary
+### 2. vocabulary.py
+
 
 * Describe all structure and parameter'names.
 
@@ -199,7 +200,6 @@ str_voc['str_4'] = 'str_4'
 
 ### 3. psef_logic.py
 
-See psef_logic.py file.
 
 One example. Let's consider condition:
 
@@ -243,7 +243,7 @@ We have to use vendor/equipment configuration syntax to create templates.
 
 For this we use python scripts.
 
-See files: ctemplates.py (cisco) and jtemplates.py (juniper).
+See files: **ctemplates.py** (cisco) and **jtemplates.py** (juniper).
 
 Example:
 
@@ -266,6 +266,7 @@ no vlan %s''' % vlan
 
 ### 5. host_to_type.py
 
+
 ```
 def host_to_type():
     host = {}
@@ -282,7 +283,7 @@ def host_to_type():
 
 Due to we are not going to use any intermediate auromation tools these files are pretty simple:
 
-* For juniper equipment (juniper_cfg_correction.py):
+* For juniper equipment (**juniper_cfg_correction.py**):
 
 ```  
 def juniper_xml_correction(cfg_xml):
@@ -292,7 +293,7 @@ def juniper_xml_correction(cfg_xml):
     return config_
 ```
 
-* For cisco equipment (cisco_cfg_correction.py):
+* For cisco equipment (**cisco_cfg_correction.py**):
 
 ```
 def cisco_cli_correction(cfg_txt):
@@ -302,4 +303,3 @@ def cisco_cli_correction(cfg_txt):
 
     return (config_)
 ```
-
