@@ -1,8 +1,9 @@
+### Design description
+
 We have the network shown in the figure below, and I will demonstrate here how to setup PSEFABRIC for this.
 
 ![UNL Sheme](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/UNL_LAB.png)
 
-### Design brief description
 List of data-centers:
 
 * DC1
@@ -16,7 +17,7 @@ List of equipment:
 * dc2_fw1 - cisco ASA
 * dc2_sw1 - cisco l3 switch
 * dc3_sw1 - cisco l2 switch
-* dc3_fw1 - cisco router with ZBF
+* dc3_r1 - cisco router with ZBF
 
 Logical Segmentation:
 
@@ -31,18 +32,13 @@ Logical Segmentation:
   * trunk between ASA and dc2_sw1. VLANs: 201 (DMZ), 202 (TRUST)
   * subinterfaces on dc2_sw1 e0/1 for overlay subnetworks: VLANs 211, 212 (DMZ); 221, 222 (TRUST)
 *DC3
-  * Security Zones on dc3_fw1: trust, untrust
-  * p2p L3 link between dc3_fw1 and dc3_sw1
+  * Security Zones on dc3_r1: trust, untrust
+  * p2p L3 link between dc3_r1 and dc3_sw1
   * subinterfaces on dc3_sw1 e0/0 for overlay subnetworks: VLANs 311, 312 (DMZ)
 
+### Routing
 
-
-Let's refer to [New-Project-Setup](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/New-Project-Setup) questionnaire and go through it.
-
-### 0. Operations
-
-Q: For which operations are you going to use PSEFABRIC?
-A: to manage security rules and subnets configuration
-
-### 1. PSEFABRIC objects mapping onto the network infrastructure
-
+* BGP between Data-centers (between dc1_fw1, dc2_fw2, dc3_r1)
+* OSPF inside DC
+* Mutual redistribution between OSPF and BGP
+* Static route 0/0 towards local FWs from each VRF (for dc1_sw1, dc2_sw2) and for dc3_sw3
