@@ -10,7 +10,7 @@ Now we have enough information to
 
 ### 1. YANG
 
-* Add PSEFABRIC Structure types in psefabric-types.yang (data-centers, VRFs, equipment, interfaces, VLANs):
+* Add PSEFABRIC Structure Element types in psefabric-types.yang (data-centers, VRFs, equipment, interfaces, VLANs):
 
 ```
  typedef dc {
