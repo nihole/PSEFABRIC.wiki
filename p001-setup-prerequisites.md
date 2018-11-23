@@ -146,6 +146,8 @@ For each PSEFABRIC configuration creation/deleting/change action has to be descr
 
 Change is considered as "delete/create new" (it doesn't mean that outcome real configuration will really delete the object and after that create new one). So we have to take into account creation and deleting only. 
 
+**For security rules management:**
+
 * Addresses creation/deleting 
   * dc1_sw1, dc2_fw1, dc3_r1: **cisco_create_address/cisco_delete_address**
   * dc1_fw1: **srx_create_address/srx_delete_address**
@@ -186,6 +188,20 @@ Change is considered as "delete/create new" (it doesn't mean that outcome real c
        * nothing
     * if data-center is DC3 then: 
        * nothing
+
+**For subnets management:**
+
+* Addresses creation/deleting 
+  * if Structure Elemenet `device` is 'dc1_sw1' and parameter `aggregation-addr` is 'false' then
+    * if delete then
+       * cisco_remove_vlan_to_trunk
+       * cisco_delete_svi
+       * cisco_delete_vlan
+    * if create then
+       * cisco_create_vlan
+       * cisco_create_vlan_to_trunk
+       * cisco_create_svi
+The same for 'dc1_sw2' and for 'dc1_sw3'
 
 These command names are arbitrary. Later they will be associated with templates that provide real configuration commands for the equipment.
 
