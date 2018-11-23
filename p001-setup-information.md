@@ -138,20 +138,40 @@ For each PSEFABRIC configuration creation/deleting/change action has to be descr
 Change is considered as "delete/create new" (it doesn't mean that outcome real configuration will really delete the object and after that create new one). So we have to take into account creation and deleting only. 
 
 * Addresses creation/deleting 
-  * dc1_sw1, dc2_fw1, dc3_r1: cisco_create_address/cisco_delete_address
-  * dc1_fw1: srx_create_address/srx_delete_address
+  * dc1_sw1, dc2_fw1, dc3_r1: **cisco_create_address/cisco_delete_address**
+  * dc1_fw1: **srx_create_address/srx_delete_address**
 * Address-sets creation/deleting 
-  * dc1_sw1, dc2_fw1, dc3_r1: cisco_create_address_set/cisco_delete_address_set
-  * dc1_fw1: srx_create_address_set/srx_delete_address_set
+  * dc1_sw1, dc2_fw1, dc3_r1: **cisco_create_address_set/cisco_delete_address_set**
+  * dc1_fw1: **srx_create_address_set/srx_delete_address_set**
 * Services creation/deleting 
-  * dc1_sw1, dc2_fw1, dc3_r1: cisco_create_address/cisco_delete_address
-  * dc1_fw1: srx_create_application/srx_delete_application
+  * dc1_sw1, dc2_fw1, dc3_r1: **cisco_create_service/cisco_delete_service**
+  * dc1_fw1: **srx_create_application/srx_delete_application**
 * Service-sets creation/deleting creation/deleting 
-  * dc1_sw1, dc2_fw1, dc3_r1: cisco_create_address/cisco_delete_address
-  * dc1_fw1: srx_create_address/srx_delete_address
+  * dc1_sw1, dc2_fw1, dc3_r1: **cisco_create_service_set/cisco_delete_service_set**
+  * dc1_fw1: **srx_create_application_set/srx_delete_applciation_set**
 * Application
   * n/a
 * Application-sets
   * n/a
-* Polcies
-  * plc_par_1 -> configure-plc
+* Policies
+  * if the source and the destination data-centers are different then
+    * if destination data-center is DC1 then
+      * dc1_fw1: **srx_create_policy/srx_delete_policy**
+    * if destination data-center is DC2 then
+      * dc2_fw1: **asa_create_policy/asa_delete_policy**
+    * if destination data-center is DC3 then
+      * dc1_r1: **zbf_create_policy/zbf_delete_policy**
+  * if the source and destination data-centers are same but the source and destination VRFs are different then
+    * for DC1 (any source/destination VRFs) then
+       * dc1_fw1: **srx_create_policy/srx_delete_policy**
+    * for DC2 (any sorce/destination VRFs) then
+       * dc2_fw1: **asa_create_policy/asa_delete_policy**
+    * for DC2
+       * n/a
+  * if the source and destination data-centers are same and the source and destination VRFs are same then
+    * for DC1 (any VRF):    
+       * dc1_sw1: c**isco_create_access/cisco_delete_access**
+    * for DC2 (any VRF): 
+       * nothing
+    * for DC3: 
+       * nothing
