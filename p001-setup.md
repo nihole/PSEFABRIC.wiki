@@ -282,7 +282,7 @@ def host_to_type():
 
 Due to we are not going to use any intermediate auromation tools these files are pretty simple:
 
-For juniper equipment (juniper_cfg_correction.py):
+* For juniper equipment (juniper_cfg_correction.py):
 
 ```  
 def juniper_xml_correction(cfg_xml):
@@ -292,7 +292,7 @@ def juniper_xml_correction(cfg_xml):
     return config_
 ```
 
-For cisco equipment (cisco_cfg_correction.py):
+* For cisco equipment (cisco_cfg_correction.py):
 
 ```
 def cisco_cli_correction(cfg_txt):
