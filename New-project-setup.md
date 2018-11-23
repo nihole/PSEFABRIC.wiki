@@ -27,7 +27,7 @@ For which operations are we going to use PSEFABRIC?
 For example, in the p001 project, we use it to manage the security rules and configure the subnet, but in the p002 project, only for security management.
 
 ### Network Logical Segmentation
-First of all, we must think about a PSEFABRIC Structure Elements.
+First of all, we must think about a PSEFABRIC Structure Elements and Global Logic.
 
 So we have to answer the next questions:
 * Which network logical entities are essential for the decision-making process at Demultiplexer layer? Examples:
