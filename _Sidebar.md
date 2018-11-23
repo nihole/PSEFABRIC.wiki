@@ -18,6 +18,7 @@
  * [New Project Setup](https://github.com/nihole/PSEFABRIC/wiki/New-Project-Setup)
  * [p001 design](https://github.com/nihole/PSEFABRIC/wiki/p001-design)
  * [p001 setup prerequisites](https://github.com/nihole/PSEFABRIC/wiki/p001-setup-prerequisites)
+ * [p001 setup](https://github.com/nihole/PSEFABRIC/wiki/p001-setup)
  * [p001 examples](https://github.com/nihole/PSEFABRIC/wiki/p001-examples)
    * [p001 example 0](https://github.com/nihole/PSEFABRIC/wiki/p001-example-0)
    * [p001 example 1](https://github.com/nihole/PSEFABRIC/wiki/p001-example-1)
