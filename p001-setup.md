@@ -39,9 +39,6 @@ Now we have enough information to
 	  leaf-list VRFs {
 		  type types:vrf;
 	  }
-	  leaf-list zones {
-		  type types:zone;
-	  }
 	  leaf-list equipment {
 		  type types:eq;
 	  }
