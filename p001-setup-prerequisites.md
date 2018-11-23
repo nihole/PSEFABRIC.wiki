@@ -192,7 +192,7 @@ Change is considered as "delete/create new" (it doesn't mean that outcome real c
 **For subnets management:**
 
 * Addresses creation/deleting 
-  * if Structure Elemenet `device` is 'dc1_sw1' and parameter `aggregation-addr` is 'false' then
+  * if Structure Elemenet _device_ is 'dc1_sw1' and parameter _aggregation-addr_ is 'false' then
     * if delete then
        * cisco_remove_vlan_to_trunk
        * cisco_delete_svi
