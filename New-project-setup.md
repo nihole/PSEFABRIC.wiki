@@ -11,8 +11,8 @@ For which operations are you going to use PSEFABRIC?
 
 For example 
 
-* in the p001 project, we use it to manage the security rules and subnets configuration
-* in the p002 project only security rules management is implemented
+* in the p001 project, we use it to manage security rules and subnets configuration
+* in the p002 project security rules management is implemented only
 
 ### 1. PSEFABRIC objects mapping onto the network infrastructure
 
@@ -28,7 +28,7 @@ In this PSEFABRIC implementation we have the next objects:
 
 We may have different vendors and different types of equipment in our network. We have to map all these entities onto our real network.
 
-For example, for the project p002 we have 2 kinds of equipment: Palo Alto FWs and Cisco ACI. And the mapping is:
+For example, for the project p002 we have 2 different kinds of equipment: Palo Alto FWs and Cisco ACI. And the mapping is:
 * Addresses
   * Address objects for PA
   * End Points for ACI
@@ -51,10 +51,10 @@ For example, for the project p002 we have 2 kinds of equipment: Palo Alto FWs an
   * Security rules for PA
   * Contracts for ACI
 
-If you can create a one-to-one correspondence relationship across the entire infrastructure, this is a good sign, because we will have a unified approach.
-If this is not the case, we can use other PSEFABRIC tools to mitigate this.
+If you can create a one-to-one correspondence relationship across the entire infrastructure, this is a good sign, because you will have a unified approach.
+If this is not the case, you can use other PSEFABRIC tools to mitigate this.
 
-For example, in the p002 project, we do not have entities corresponding to the Application/Application-set objects for ACI. In this case and use the object parameters to inform the PSEFABRIC that these objects are not applicable to ACI.
+For example, in the p002 project, we do not have entities corresponding to the Application/Application-set objects for ACI and we use the object parameters to inform PSEFABRIC that these objects are not applicable to ACI.
 
 ### 2. Network Logical Segmentation
 First of all, we must think about a PSEFABRIC Structure Elements and Global Logic.
@@ -66,6 +66,24 @@ So we have to answer the next questions:
 * Which structure elements will make up the Resolver Element? 
   * Example 1 (p001 project): data-centers, VRFs, security zones
   * Example 2 (p002 project): data-centers, areas, zones, sub-zones
+
+For each Structural Element, you may also have different entities for different vendors/equipment.
+As in the case of PSEFABRIC objects mapping (see the section above) you have to create a one-to-one correspondence relationship across the entire infrastructure for the Logical areas.
+
+Example (poo2 project):
+* Data-center
+  * data-center for PA
+  * data-center for ACI
+* Area
+  * VSYS for PA
+  * Tenant for ACI
+* Zone
+  * Security zone for PA
+  * VRF for ACI
+* Sub-zone
+  * - for PA
+  * EPG for ACI
+
 
 ### 3. Object parameters
 
