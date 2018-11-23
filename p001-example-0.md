@@ -44,7 +44,7 @@ cd $CONFD_DIR/myprojects/psefabric
 sudo make cli
 ```
 
-All configuration of PSEFABRIC will be done in this window.
+All configuration of PSEFABRIC will be performed in this window.
 
 * Create one more terminal session
 
