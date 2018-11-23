@@ -104,7 +104,3 @@ At this stage, we must answer the question of how we are going to load the confi
 Actually, this is not a question of this project to provide you with methods of configuration uploading.
 This is some separate task and we have to use some known tools or use something simple like python scripts or even copy & paste.
 
-
-
-
- 
