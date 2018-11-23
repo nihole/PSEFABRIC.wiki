@@ -163,7 +163,7 @@ Change is considered as "delete/create new" (it doesn't mean that outcome real c
 * Application-sets
   * n/a
 * Policies
-  * if the source and the destination data-centers are different then
+  * if source and destination data-centers are different then
     * if destination data-center is DC1 then
       * dc1_fw1: **srx_create_policy/srx_delete_policy**
       * dc1_sw1: **cisco_create_access/cisco_delete_access**
@@ -171,20 +171,20 @@ Change is considered as "delete/create new" (it doesn't mean that outcome real c
       * dc2_fw1: **asa_create_policy/asa_delete_policy**
     * if destination data-center is DC3 then
       * dc1_r1: **zbf_create_policy/zbf_delete_policy**
-  * if the source and destination data-centers are same but the source and destination VRFs are different then
-    * for DC1 (any source/destination VRFs) then
+  * if source and destination data-centers are the same but source and destination VRFs are different then
+    * if data-center is DC1 (any source/destination VRFs) then
        * dc1_fw1: **srx_create_policy/srx_delete_policy**
        * dc1_sw1: **cisco_create_access/cisco_delete_access**
-    * for DC2 (any sorce/destination VRFs) then
+    * if data-center is DC2 (any sorce/destination VRFs) then
        * dc2_fw1: **asa_create_policy/asa_delete_policy**
-    * for DC2
+    * if data-center is DC2 then
        * n/a
-  * if the source and destination data-centers are same and the source and destination VRFs are same then
-    * for DC1 (any VRF):    
+  * if source and destination data-centers are the same and source and destination VRFs are the same then
+    * if data-center is DC1 (any VRF):    
        * dc1_sw1: **cisco_create_access/cisco_delete_access**
-    * for DC2 (any VRF): 
+    * if data-center is DC2 (any VRF) then: 
        * nothing
-    * for DC3: 
+    * if data-center is DC3 then: 
        * nothing
 
 These command names are arbitrary. Later they will be associated with templates that provide real configuration commands for the equipment.
