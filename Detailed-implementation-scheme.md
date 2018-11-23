@@ -13,7 +13,7 @@ To setup PSEFABRIC for a new project you need to adjust the next entities (highl
 * [Resolving Element](https://github.com/nihole/PSEFABRIC/wiki/Configuration-Analyser)
 * [PSEFABRIC Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logic)
 * [Templates](https://github.com/nihole/PSEFABRIC/wiki/Configurator)
-* Host to type mapping ([See example](https://github.com/nihole/PSEFABRIC/wiki/p001-setup)]
+* Host to type mapping ([See example](https://github.com/nihole/PSEFABRIC/wiki/p001-setup))
 * [Encapsulation scripts](https://github.com/nihole/PSEFABRIC/wiki/Configuration-Encapsulator)
 * [Loading scripts](https://github.com/nihole/PSEFABRIC/wiki/Configuration-Loader)
 
