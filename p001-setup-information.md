@@ -175,3 +175,5 @@ Change is considered as "delete/create new" (it doesn't mean that outcome real c
        * nothing
     * for DC3: 
        * nothing
+
+These commands names (cisco_create_address, cisco_delete_address, srx_create_application_set, srx_delete_applciation_set, ... ) are arbitrary. Later they will related with templates providing real configuration commands for equipment. 
