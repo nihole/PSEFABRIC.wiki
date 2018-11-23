@@ -84,7 +84,7 @@ We need to describe which commands we need to implement and for which element as
 The command, in this case, means some name of the operation, for example, 'create_vlan'.
  
 ### 5. Configuration data format
-* Which format we are going to use for configuration data?
+* Which format are we going to use for configuration data?
   * cli
   * xml
   * json
