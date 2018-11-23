@@ -58,3 +58,35 @@ A: to manage security rules and subnets configuration
   * dc2_sw1 (cisco L3 switch): sub-interface creation for e0/1
   * dc3_r1 (cisco router with ZBF): n/a
   * dc3_sw1 (cisco L2 switch): sub-interface creation for e0/0
+
+* 2. Network Logical Segmentation
+
+**For security rules management:**
+
+Looks natural the next hierarchical segmentation
+
+* Data-centers: DC1, DC2, DC3, none
+* VRFs: VRF1, VRF2, VRF3, DMZ, TRUST, none 
+
+Not all devices have VRFs so we need some mapping.
+
+* DC1
+  * VRF1
+    * dc1_sw1: VRF VRF1
+    * dc1_fw1: security zone VRF1
+  * VRF2
+    * dc1_sw1: VRF VRF2
+    * dc1_fw1: security zone VRF2
+  * VRF3
+    * dc1_sw1: VRF VRF3
+    * dc1_fw1: security zone VRF3
+* DC2
+  * VRF TRUST
+    * dc2_sw1: VRF TRUST
+    * dc2_fw1: security zone TRUST
+  * VRF DMZ
+    * dc2_sw1: VRF DMZ
+    * dc2_fw1: security zone DMZ
+* DC3
+  * N/A
+
