@@ -24,17 +24,27 @@ For security rules management:
   * dc3_r1 (cisco router with ZBF): **object-group network**
   * dc3_sw1 (cisco L2 switch): **n/a** - we are not going to controll traffic here
 * Services
-  * Services for PA
-  * Filters for ACI
+  * dc1_fw1 (PA): **applications** 
+  * dc1_sw1 (cisco L3 switch): **object-group service**
+  * dc2_fw1 (cisco ASA): **object-group service**
+  * dc2_sw1 (cisco L3 switch): **n/a** - we are not going to controll traffic here
+  * dc3_r1 (cisco router with ZBF): **object-group service**
+  * dc3_sw1 (cisco L2 switch): **n/a** - we are not going to controll traffic here
 * Service-sets
-  * Service groups for PA
-  * Subjects for ACI
+  * dc1_fw1 (PA): **application-sets** 
+  * dc1_sw1 (cisco L3 switch): **object-group service**
+  * dc2_fw1 (cisco ASA): **object-group service**
+  * dc2_sw1 (cisco L3 switch): **n/a** - we are not going to controll traffic here
+  * dc3_r1 (cisco router with ZBF): **object-group service**
+  * dc3_sw1 (cisco L2 switch): **n/a** - we are not going to controll traffic here
 * Applications
-  * Applications for PA
-  * n/a for ACI
+  * n/a
 * Application-sets
-  * Application groups for PA
-  * n/a for ACI
+  * n/a
 * Policies
-  * Security rules for PA
-  * Contracts for ACI
+  * dc1_fw1 (PA): **global policy** 
+  * dc1_sw1 (cisco L3 switch): **access-list line**
+  * dc2_fw1 (cisco ASA): **access-list line**
+  * dc2_sw1 (cisco L3 switch): **n/a** - we are not going to controll traffic here
+  * dc3_r1 (cisco router with ZBF): **access-list line**
+  * dc3_sw1 (cisco L2 switch): **n/a** - we are not going to controll traffic here
