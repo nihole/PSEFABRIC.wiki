@@ -80,6 +80,31 @@ So we have to answer the next questions:
   * in the p002 project: data-centers, areas, zones, sub-zones
 
 ### 4. Global Logic
-Now when we created PSEFABRIC Structure and Resolving Element we have to describe Global (PSEFABRIC) Logic.
+This is a central concept od PSEFABRIC.
+
+We need to describe which command we need to implement and for which element of our network to respond to a PSEFABRIC configuration change.
+
+The command, in this case, means some name of the operation, for example, 'create_vlan'.
+ 
+### 5. Configuration data format
+* Which format we are going to use for configuration data?
+  * cli
+  * xml
+  * json
+  * ...
+* are we going to use some additional automation tools (do we need to adapt our data to the required format)?
+
+### 6. Templates
+Now for each command, we have to provide a template (with a correct data format).
+
+### 7. Uploading tools.
+
+At this stage, we must answer the question of how we are going to load the configuration into real equipment.
+
+Actually, this is not a question of this project to provide you with methods of configuration uploading.
+This is some separate task and we have to use some known tools or use something simple like python scripts or even copy & paste.
+
+
+
 
  
