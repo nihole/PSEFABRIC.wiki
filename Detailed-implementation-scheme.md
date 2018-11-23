@@ -8,18 +8,18 @@ One of the most important advantages of PSEFABRIC is flexibility. This means tha
 
 To setup PSEFABRIC for a new project you need to adjust the next entities (highlighted in red in our scheme above):
 
-* YANG (YANG files)
-* Vocabulary
-* Resolving Element
-* PSEFABRIC Logic
-* Templates
-* Host to type mapping
-* Encapsulation scripts
-* Loading scripts
+* [YANG](https://github.com/nihole/PSEFABRIC/wiki/Configuration-Management-Engine)
+* [Vocabulary](https://github.com/nihole/PSEFABRIC/wiki/Configuration-Management-Engine)
+* [Resolving Element](https://github.com/nihole/PSEFABRIC/wiki/Configuration-Analyser)
+* [PSEFABRIC Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logic)
+* [Templates](https://github.com/nihole/PSEFABRIC/wiki/Configurator)
+* Host to type mapping ([See example](https://github.com/nihole/PSEFABRIC/wiki/p001-setup)]
+* [Encapsulation scripts](https://github.com/nihole/PSEFABRIC/wiki/Configuration-Encapsulator)
+* [Loading scripts](https://github.com/nihole/PSEFABRIC/wiki/Configuration-Loader)
 
 ### psefabric.py
 
-The psefabric.py is the dataflow manager
+The psefabric.py is the data flow manager
 - located in $PSEFABRIC/PSEF_SCRIPTS
 - runs scripts in the correct order 
 - responsible for data exchanging between them.
