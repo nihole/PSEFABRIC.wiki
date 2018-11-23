@@ -263,3 +263,43 @@ def cisco_delete_vlan (name, ipv4_prefix, vlan, vrf, interface):
 no vlan %s''' % vlan
     return config_txt
 ```
+
+### 5. host_to_type.py
+
+```
+def host_to_type():
+    host = {}
+    host['dc1_sw1'] = 'cisco_l3sw'
+    host['dc1_fw1'] = 'juniper_srx'
+    host['dc2_fw1'] = 'cisco_asa'
+    host['dc2_sw1'] = 'cisco_l3sw'
+    host['dc3_sw1'] = 'cisco_l2sw'
+    host['dc3_r1'] = 'cisco_router'
+    return host
+```
+
+### 6. Encapsulation scripts
+
+Due to we are not going to use any intermediate auromation tools these files are pretty simple:
+
+For juniper equipment (juniper_cfg_correction.py):
+
+```  
+def juniper_xml_correction(cfg_xml):
+
+    config_ = '<configuration>' + '\n' + cfg_xml  + '\n' + '</configuration>'
+
+    return config_
+```
+
+For cisco equipment (cisco_cfg_correction.py):
+
+```
+def cisco_cli_correction(cfg_txt):
+
+    config_ = 'conf t' + '\n' + cfg_txt + '\n' + 'exit' + '\n'
+#    config_ = str_annihilation.str_annihilation('conf t' + '\n' + cfg_txt + '\n' + 'exit' + '\n')
+
+    return (config_)
+```
+
