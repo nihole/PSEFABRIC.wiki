@@ -18,6 +18,18 @@ We are going to implement PSEFABRIC to manage security rulesonly.
 
 ![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/p002_logical_segmentation.png)
 
+“-“ means that we don’t have a mapping of this object onto this device.
+
+For example, for the PSEFABRIC address object we have 2 different options:
+* it corresponds to ACI EP and address-object on PA
+* it corresponds to some aggregation subnet represented as address-object on PA side but we don’t have any EP on ACI side
+
+or in case of the PSEFABRIC policy object we have 2 possibilities:
+* in case of intra-zone traffic, a contract will be created on the ACI side (and not on the PA side)
+* for all others traffic flows policy rules will be created on PA (and not on the ACI side)
+
+Sometimes it follows from Global Logic (for policies from the example above), sometimes we have to directly inform PSEFABRIC via parameters (see below).
+
 ### 4. Object parameters
 
 * Addresses
@@ -54,6 +66,36 @@ We are going to implement PSEFABRIC to manage security rulesonly.
   * plc_par_2 -> epg-plc
   * plc_par_3 -> pa-policy-name
   * plc_par_4 -> aci-contract-name
+
+Parameters description:
+
+These parameters will be used to inform PSEFABRIC if we need to configure the correspondent objects or not:
+* configure-addr 
+* configure-addrset 
+* configure-svc
+* configure-svcset 
+* configure-app
+* configure-appser
+
+We want to use different names for PSEFABRIC objects for Palo Alto FWs and Cisco ACI. For this purpose the next object parameters are used:
+
+* For ACI objects:
+  * aci-epg-name
+  * aci-filter-name
+  * aci-subject-name
+  * aci-contract-name
+* For PA objsects:
+  * pa-address-obj-name
+  * pa-address-grp-name
+  * pa-service-name
+  * pa-service-grp-name
+  * pa-application-name
+  * pa-application-grp-name
+  * pa-policy-name
+
+There is also one important notes here. 
+
+
 
 
 `addr_par_1 -> configure-addr` means that the name of the first parameter for address object will be 'configure-addr'. This parameter will be used to inform PSEFABRIC if we want to configure this object or not.
