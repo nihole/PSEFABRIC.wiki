@@ -80,7 +80,7 @@ So we have to answer the next questions:
 For each Structural Element, you may also have different entities for different vendors/equipment.
 As in the case of PSEFABRIC objects mapping (see the section above) you have to create a one-to-one correspondence relationship across the entire infrastructure for the logical areas.
 
-Example (poo2 project):
+Example (p002 project):
 * Data-center
   * data-center for PA
   * data-center for ACI
