@@ -16,55 +16,7 @@ We are going to implement PSEFABRIC to manage security rulesonly.
 
 ### 3. Network Logical Segmentation
 
-**For security rules management:**
-
-Looks natural the next hierarchical segmentation
-
-* Data-centers: DC1, DC2, DC3, none
-* VRFs: VRF1, VRF2, VRF3, DMZ, TRUST, none 
-
-Not all devices have VRFs so we need some mapping.
-
-* DC1
-  * VRF1
-    * dc1_sw1: VRF VRF1
-    * dc1_fw1: security zone VRF1
-  * VRF2
-    * dc1_sw1: VRF VRF2
-    * dc1_fw1: security zone VRF2
-  * VRF3
-    * dc1_sw1: VRF VRF3
-    * dc1_fw1: security zone VRF3
-* DC2
-  * VRF TRUST
-    * dc2_sw1: VRF TRUST
-    * dc2_fw1: security zone TRUST
-  * VRF DMZ
-    * dc2_sw1: VRF DMZ
-    * dc2_fw1: security zone DMZ
-* DC3
-  * N/A
-
-**For subnets management:**
-
-* equipment: dc1_fw1, dc1_sw1, dc2_fw1, dc2_sw1, dc3_r1, dc3_sw1, none
-* interfaces: e0/0, e0/1, e0/2, e0/3, none
-* VLANs: 
-  * Vlan111: vlan-number 111
-  * Vlan112: vlan-number 112
-  * Vlan121: vlan-number 121
-  * Vlan122: vlan-number 122
-  * Vlan131: vlan-number 131
-  * Vlan132: vlan-number 132
-  * Vlan211: vlan-number 211
-  * Vlan212: vlan-number 212
-  * Vlan221: vlan-number 221
-  * Vlan222: vlan-number 222
-  * Vlan311: vlan-number 311
-  * Vlan312: vlan-number 312
-  * none: vlan-number 0
-
-**Reloving Element is (dc, VRF)**
+![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/p002_logical_segmentation.png)
 
 ### 4. Object parameters
 * Addresses
