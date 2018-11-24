@@ -14,7 +14,8 @@ We are going to implement PSEFABRIC to manage security rulesonly.
 
 ![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/p002_object_mapping.png)
 
-“-“ means that we don’t have a mapping of this object onto this device.
+“-” means that we do not have a mapping of this object to this device.
+
 Thus, we don't have any objects representing applications or application-set on ACI.
 
 But sometimes for the same PSEFABRIC object in some cases, we have the correspondent object for the particular equipment but sometimes we don't.
