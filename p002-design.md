@@ -5,7 +5,7 @@
 * DC1
 * DC2
 
-The diagram above shows only one data center.
+The diagram above shows only one data-center.
 The second one is designed in the same way.
 
 ### List of equipment:
