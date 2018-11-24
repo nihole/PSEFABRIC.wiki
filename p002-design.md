@@ -33,6 +33,7 @@ We have the next hierarchical segmentation:
   * area
     * zone
       * subzone
+
 Segmentation correspondence for different equipment:
 ![UNL Sheme](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/p002_seg_table.png)
 
