@@ -112,7 +112,7 @@ We want to use different names for PSEFABRIC objects for Palo Alto FWs and Cisco
 
 ### 6. Global Logic
 
-Essential conditions:
+Essential notes:
 * We don't create EP, EPG, and filters on ACI side. We consider that they are pre-configured
 * We don't create applications. We only use applications provided by PA
 * All PA objects except security rules (addresses, address-groups, services, service-groups, application-groups) must be created using `'shared'` Panorama device-group
