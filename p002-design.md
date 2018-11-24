@@ -33,7 +33,21 @@ We have the next hierarchical segmentation:
 
 ### Routing
 
-* BGP between data-centers (between dc1_fw1, dc2_fw2, dc3_r1)
-* OSPF inside DC
-* Mutual redistribution between OSPF and BGP
-* Static route 0/0 towards local FWs from each VRF (for dc1_sw1, dc2_sw2) and for dc3_sw3
+* MPLS between data-centers and between areas
+* BGP inside DC
+* PA advertises default route towards each ACI VRF
+* For each VRF ACI advertises all specific prefixes towards PA
+* ACI is a default gateway for all overlay subnets
+
+### Security
+
+* ACI contracts
+  * Control only inter-subzone traffic (inside the same data-center, area and zone)
+  * Permit ANY for ACI <-> PA traffic (will be controlled on PA side)
+* PA policies
+  * implemented for all inter-zone traffic and as result due to hierarchical logical segmentation for all inter-area and inter-dc traffic.
+  * for inter-zone traffic inside the same area one security rule should be created (from source to destination zone)
+  * for inter-area traffic two security rule should be created
+    * on the source VSYS: from source zone towards SZ-outside zone with specific source and destination networks but with any services/applications
+    * on the destination VSYS: from SZ-outside zone towards the destination zone with specific source and destination networks and specific service/application(if needed)
+    
