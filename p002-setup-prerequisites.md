@@ -134,18 +134,18 @@ Change is considered as "delete/create new" (this does not mean that the final e
   * ACI
     * n/a
 * Address-sets creation/deleting 
-  * panorama, device-group 'shared'
-    * pan_create_address_set/pan_delete_address_set
+  * panorama, device-group `'shared'`
+    * `pan_create_address_set`/`pan_delete_address_set`
   * ACI
     * n/a
 * Services creation/deleting 
-  * panorama, device-group 'shared'
-    * pan_create_service/pan_delete_service
+  * panorama, device-group `'shared'`
+    * `pan_create_service`/`pan_delete_service`
   * ACI
     * n/a
 * Service-sets creation/deleting creation/deleting
-  * panorama, device-group 'shared'
-    * pan_create_service_set/pan_delete_service_set
+  * panorama, device-group `'shared'`
+    * `pan_create_service_set`/`pan_delete_service_set`
   * ACI
     * n/a 
 * Application
@@ -154,8 +154,8 @@ Change is considered as "delete/create new" (this does not mean that the final e
   * ACI
     * n/a
 * Application-sets
-  * panorama, device-group 'shared'
-    * pan_create_applicarion_set/pan_delete_application_set
+  * panorama, device-group `'shared'`
+    * `pan_create_applicarion_set`/`pan_delete_application_set`
 * Policies
 
 
