@@ -11,13 +11,24 @@ The second one is designed in the same way.
 ### List of equipment:
 
 * Palo Alto FWs
+* Palo Alto Panorama
 * Cisco ACI
 
-There may also be some vendors management systems between PSEFABRIC and real equipment control planes, such as Palo Alto Panorama or Cisco ACI APIC (see p002 project).
+We have the situation here when between PSEFABRIC and real equipment control planes we have vendors management systems: Palo Alto Panorama and Cisco ACI APIC.
+
+That is why from the PSEFABRIC perspective it is not necessary to know about real device management (how to access, command syntax) and only Panorama and APIC should be described in host_to_type.py file.
+
+host['panorama'] = 'pa_panorama'
+    host['apic_aci_dc1'] = 'cisco_aci'
+    host['apic_aci_dc2'] = 'cisco_aci'
+
+* pa_panorama - Palo Alto Panorama
+* apic_aci_dc1 - Cisco APIC
+* apic_aci_dc2 - Cisco APIC
 
 ### Logical Segmentation:
 
-* DC1
+* DC
   * VRFs on dc1_sw1: VRF1, VRF2, VRF3 
   * Security Zones on dc1_fw1: VRF1, VRF2, VRF3, untrust
   * trunk between dc1_fw1 and dc1_sw1. VLANs: 101 (VRF1), 102 (VRF2), 103 (VRF3)
