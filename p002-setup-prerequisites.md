@@ -106,6 +106,8 @@ We want to use different names for PSEFABRIC objects for Palo Alto FWs and Cisco
 Essential conditions:
 * We don't create EP, EPG, and filters on ACI side. We consider that they are pre-configured
 * We don't create applications. We only use applications provided by PA
+* PA objects addresses, address-groups, services, service-groups, application-groups we create in `'shared'` Panorama device-group
+* PA security rules we create with device-groups correspondent to PSEFABRIC area (see 'Equipment parameter' section above)
 
 For each PSEFABRIC configuration creation/deleting/change action has to be described.
 
