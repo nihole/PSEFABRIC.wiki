@@ -1,8 +1,3 @@
-### UNL Lab Description
-
-
-![UNL Sheme](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/UNL_LAB.png)
-
 [video guide](https://youtu.be/jufT_dgLRqQ)
 
 ### Lab installation
