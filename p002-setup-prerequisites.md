@@ -117,6 +117,7 @@ Essential conditions:
 * We don't create applications. We only use applications provided by PA
 * All PA objects except security rules (addresses, address-groups, services, service-groups, application-groups) must be created using `'shared'` Panorama device-group
 * PA security rules should be created using device groups corresponding to the PA VSYS (see 'Equipment parameter' section above).
+* All ACI contracts must be created in the 'common' tenant
 
 For each PSEFABRIC configuration creation/deleting/change action has to be described.
 
