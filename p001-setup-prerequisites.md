@@ -140,7 +140,11 @@ Not all devices have VRFs so we need some mapping.
 
 `addr_par_2 -> aggregation-addr` means that the name of the second parameter for address object will be 'aggregation-addr'. This parameter will be used to inform PSEFABRIC if this address is a network aggregation or not.
 
-### 5. Global Logic
+### 5. Equipment parameter
+
+n/a
+
+### 6. Global Logic
 
 For each PSEFABRIC configuration creation/deleting/change action has to be described.
 
@@ -205,15 +209,15 @@ The same for 'dc1_sw2' and for 'dc1_sw3'
 
 These command names are arbitrary. Later they will be associated with templates that provide real configuration commands for the equipment.
 
-### 6. Configuration data format
+### 7. Configuration data format
 
-We will use cli for cisco devices configuration and xml for the juniper devices.
+We will use cli for Cisco devices configuration and XML for the Juniper devices.
 
-### 7. Templates
+### 8. Templates
 
 See jtemplates.py and ctemplates.py
 
-### 8. Uploading tools
+### 9. Uploading tools
 
-We will use perl scripts for uploading configuration.
+We will use Perl scripts for uploading configuration.
 See cload_txt.pl  jload_xml.pl  load_all.pl  SendCommands.pm scripts.
