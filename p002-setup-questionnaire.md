@@ -10,7 +10,7 @@ We are going to implement PSEFABRIC to manage security rules only.
 * apic_aci_dc1 - Cisco APIC
 * apic_aci_dc2 - Cisco APIC
 
-We also have PA FWs, MPLS routers, and ACI leafs/spines but we are not going to manage them directly via PSEFABRIC. That is why we don't have them on this list.
+We also have PA FWs and ACI leaf/spine switches but we are not going to manage them directly via PSEFABRIC. That is why we don't have them on this list.
 
 ### 2. PSEFABRIC objects mapping onto the network infrastructure
 
