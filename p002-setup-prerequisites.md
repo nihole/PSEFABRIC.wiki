@@ -102,6 +102,10 @@ We want to use different names for PSEFABRIC objects for Palo Alto FWs and Cisco
 
 ### 5. Global Logic
 
+Essential conditions:
+* we don't create EP, EPG, and filters on ACI side. We consider that they are pre-configured.
+* we use EPG and filters for ACI contracts creation
+
 For each PSEFABRIC configuration creation/deleting/change action has to be described.
 
 Change is considered as "delete/create new" (this does not mean that the final equipment configuration will actually delete the object, and then create a new one). Thus, we have to take into account creation and deleting only. 
@@ -109,59 +113,12 @@ Change is considered as "delete/create new" (this does not mean that the final e
 **For security rules management:**
 
 * Addresses creation/deleting 
-  * dc1_sw1, dc2_fw1, dc3_r1: **cisco_create_address/cisco_delete_address**
-  * dc1_fw1: **srx_create_address/srx_delete_address**
 * Address-sets creation/deleting 
-  * dc1_sw1, dc2_fw1, dc3_r1: **cisco_create_address_set/cisco_delete_address_set**
-  * dc1_fw1: **srx_create_address_set/srx_delete_address_set**
 * Services creation/deleting 
-  * dc1_sw1, dc2_fw1, dc3_r1: **cisco_create_service/cisco_delete_service**
-  * dc1_fw1: **srx_create_application/srx_delete_application**
 * Service-sets creation/deleting creation/deleting 
-  * dc1_sw1, dc2_fw1, dc3_r1: **cisco_create_service_set/cisco_delete_service_set**
-  * dc1_fw1: **srx_create_application_set/srx_delete_applciation_set**
 * Application
-  * n/a
 * Application-sets
-  * n/a
 * Policies
-  * if source and destination data-centers are different then
-    * if destination data-center is DC1 then
-      * dc1_fw1: **srx_create_policy/srx_delete_policy**
-      * dc1_sw1: **cisco_create_access/cisco_delete_access**
-    * if destination data-center is DC2 then
-      * dc2_fw1: **asa_create_policy/asa_delete_policy**
-    * if destination data-center is DC3 then
-      * dc1_r1: **zbf_create_policy/zbf_delete_policy**
-  * if source and destination data-centers are the same but source and destination VRFs are different then
-    * if data-center is DC1 (any source/destination VRFs) then
-       * dc1_fw1: **srx_create_policy/srx_delete_policy**
-       * dc1_sw1: **cisco_create_access/cisco_delete_access**
-    * if data-center is DC2 (any sorce/destination VRFs) then
-       * dc2_fw1: **asa_create_policy/asa_delete_policy**
-    * if data-center is DC2 then
-       * n/a
-  * if source and destination data-centers are the same and source and destination VRFs are the same then
-    * if data-center is DC1 (any VRF):    
-       * dc1_sw1: **cisco_create_access/cisco_delete_access**
-    * if data-center is DC2 (any VRF) then: 
-       * nothing
-    * if data-center is DC3 then: 
-       * nothing
-
-**For subnets management:**
-
-* Addresses creation/deleting 
-  * if Structure Elemenet _device_ is 'dc1_sw1' and parameter _aggregation-addr_ is 'false' then
-    * if delete then
-       * cisco_remove_vlan_to_trunk
-       * cisco_delete_svi
-       * cisco_delete_vlan
-    * if create then
-       * cisco_create_vlan
-       * cisco_create_vlan_to_trunk
-       * cisco_create_svi
-The same for 'dc1_sw2' and for 'dc1_sw3'
 
 These command names are arbitrary. Later they will be associated with templates that provide real configuration commands for the equipment.
 
