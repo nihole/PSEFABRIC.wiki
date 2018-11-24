@@ -14,10 +14,6 @@ We are going to implement PSEFABRIC to manage security rulesonly.
 
 ![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/p002_object_mapping.png)
 
-### 3. Network Logical Segmentation
-
-![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/p002_logical_segmentation.png)
-
 “-“ means that we don’t have a mapping of this object onto this device.
 
 For example, for the PSEFABRIC address object we have 2 different options:
@@ -29,6 +25,11 @@ or in case of the PSEFABRIC policy object we have 2 possibilities:
 * for all others traffic flows policy rules will be created on PA (and not on the ACI side)
 
 Sometimes it follows from Global Logic (for policies from the example above), sometimes we have to directly inform PSEFABRIC via parameters (see below).
+
+### 3. Network Logical Segmentation
+
+![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/p002_logical_segmentation.png)
+
 
 ### 4. Object parameters
 
