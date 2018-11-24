@@ -144,7 +144,7 @@ Not all devices have VRFs so we need some mapping.
 
 For each PSEFABRIC configuration creation/deleting/change action has to be described.
 
-Change is considered as "delete/create new" (it doesn't mean that outcome real configuration will really delete the object and after that create new one). So we have to take into account creation and deleting only. 
+Change is considered as "delete/create new" (this does not mean that the final equipment configuration will actually delete the object, and then create a new one). Thus, we have to take into account creation and deleting only. 
 
 **For security rules management:**
 
