@@ -90,20 +90,21 @@ We want to use different names for PSEFABRIC objects for Palo Alto FWs and Cisco
   * pa-application-grp-name
   * pa-policy-name
 
-To disti
-* epg-addrset
-* epg-plc
 
+* epg-addrset (address-set parameter)
+  * `'true'` means that this address-set object corresponds to some EPG 
+  * `'false'` means that this PSEFABRIC address-set object is only related to address-group created on PA side and doesn't correspond to any EPG on the ACI side. 
 
-`addr_par_1 -> configure-addr` means that the name of the first parameter for address object will be 'configure-addr'. This parameter will be used to inform PSEFABRIC if we want to configure this object or not.
+* epg-plc (policy parameter)
+  * `'true'` means that only address-sets with `epg-addrset == 'true'` may participate in this policy
+  * `'false'` means that only address-sets with `epg-addrset == 'false'` may participate in this policy
 
-`addr_par_2 -> aggregation-addr` means that the name of the second parameter for address object will be 'aggregation-addr'. This parameter will be used to inform PSEFABRIC if this address is a network aggregation or not.
 
 ### 5. Global Logic
 
 For each PSEFABRIC configuration creation/deleting/change action has to be described.
 
-Change is considered as "delete/create new" (it doesn't mean that outcome real configuration will really delete the object and after that create new one). So we have to take into account creation and deleting only. 
+Change is considered as "delete/create new" (this does not mean that the final equipment configuration will actually delete the object, and then create a new one). Thus, we have to take into account creation and deleting only. 
 
 **For security rules management:**
 
