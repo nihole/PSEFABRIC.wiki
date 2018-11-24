@@ -16,12 +16,6 @@ We are going to implement PSEFABRIC to manage security rules only.
 
 “-” means that we do not have a mapping of this object to this device.
 
-Sometimes for the same PSEFABRIC object in some cases, we have the correspondent object for the particular equipment but for other cases, we don't have.
-
-For example, for the PSEFABRIC address object we have 2 different options:
-* it corresponds to ACI EP and address-object on PA
-* it corresponds to some aggregation subnet represented as address-object on PA side but we don’t have any EP on the ACI side
-
 ### 3. Network Logical Segmentation
 
 ![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/p002_logical_segmentation.png)
