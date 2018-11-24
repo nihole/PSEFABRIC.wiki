@@ -10,9 +10,7 @@ The second one is designed in the same way.
 
 ### List of equipment:
 
-* Palo Alto FWs
-* Palo Alto Panorama
-* Cisco ACI
+We do not want to manage MPLS equipment, so we will skip it.
 
 We have the situation here when between PSEFABRIC and real equipment control planes we have vendors management systems: Palo Alto Panorama and Cisco ACI APIC.
 
