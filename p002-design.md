@@ -49,5 +49,5 @@ We have the next hierarchical segmentation:
   * for inter-zone traffic inside the same area one security rule should be created (from source to destination zone)
   * for inter-area traffic two security rules should be created
     * on the source VSYS: from source zone towards SZ-outside zone with specific source and destination address-groups but with 'any' services/applications
-    * on the destination VSYS: from SZ-outside zone towards the destination zone with specific source and destination address-groups and specific service/application(if needed)
+    * on the destination VSYS: from SZ-outside zone towards the destination zone with specific source and destination address-groups and specific service/application (if needed)
     
