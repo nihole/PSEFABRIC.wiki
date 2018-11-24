@@ -25,7 +25,7 @@ We also have PA FWs, MPLS routers, but we are not going to manage then via PSEFA
 
 ### 4. Object parameters
 
-Remember that for any object we can use up to 6 parameters. The first and second are logical, while others are string type.
+Remember that for any PSEFABRIC object we can use up to 6 parameters. The first and second are logical, while others are string type.
 
 * Addresses
   * addr_par_1 -> configure-addr
