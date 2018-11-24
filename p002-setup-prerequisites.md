@@ -16,7 +16,7 @@ We also have PA FWs, MPLS routers, but we are not going to manage then via PSEFA
 
 ![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/p002_object_mapping.png)
 
-“-” means that we do not have a mapping of this object to this device.
+“-” means that we do not have a mapping of such an object on this device.
 
 ### 3. Network Logical Segmentation
 
