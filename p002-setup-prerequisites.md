@@ -155,25 +155,24 @@ Change is considered as "delete/create new" (this does not mean that the final e
   * ACI
     * n/a
 * Policies
-  * if (source and destination data-centers are the same) and (source and destination areas are the same) and
-(source and destination zones are the same) and (source and destination subzones are different) then
+  * **if** (source and destination data-centers are the same) **and** (source and destination areas are the same) **and** (source and destination zones are the same) **and** (source and destination subzones are different) **then**
     * ACI in the correspondent DC, tenant `'common'`
       * commands: `aci_creat_policy`/`aci_delete_policy`
     * PA
       * n/a
-  * else if (source and destination data-centers are the same) and (source and destination areas are the same) and (source and destination data-centers subzones are different) then
+  * **else if** (source and destination data-centers are the same) **and** (source and destination areas are the same) **and** (source and destination data-centers subzones are different) **then**
     * ACI
       * n/a
     * Panorama, device group correspondent to DC/area (see '5. Equipment parameter')
       * `pan_create_policy`/``pan_delete_policy`
-  * else if (source and destination data-centers are the same) and (source and destination areas are different) then
+  * **else if** (source and destination data-centers are the same) **and** (source and destination areas are different) **then**
     * ACI
       * n/a
     * Panorama, device group correspondent to DC/source area (see '5. Equipment parameter') 
       * `pan_create_policy_allapp_dst_transit`/`pan_delete_policy_allapp_dst_transit` 
     * Panorama, device group correspondent to DC/destination area (see '5. Equipment parameter') 
       * `pan_create_policy_src_transit`/`pan_delete_policy_src_transit`   
-  * else if (source and destination data-centers are different then
+  * **else if** (source and destination data-centers are different **then**
     * ACI
       * n/a
     * Panorama, device group correspondent to source DC/source area (see '5. Equipment parameter') 
