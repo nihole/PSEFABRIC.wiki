@@ -16,10 +16,6 @@ We have the situation here when between PSEFABRIC and real equipment control pla
 
 That is why from the PSEFABRIC perspective it is not necessary to know about real device management (how to access, command syntax) and only Panorama and APIC should be described in host_to_type.py file.
 
-host['panorama'] = 'pa_panorama'
-    host['apic_aci_dc1'] = 'cisco_aci'
-    host['apic_aci_dc2'] = 'cisco_aci'
-
 * pa_panorama - Palo Alto Panorama
 * apic_aci_dc1 - Cisco APIC
 * apic_aci_dc2 - Cisco APIC
