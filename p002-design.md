@@ -12,13 +12,11 @@ The second one is designed in the same way.
 
 We do not want to manage MPLS equipment, so we will skip it.
 
-We have the situation here when between PSEFABRIC and real equipment control planes we have vendors management systems: Palo Alto Panorama and Cisco ACI APIC.
-
-That is why from the PSEFABRIC perspective it is not necessary to know about real device management (how to access, command syntax) and only Panorama and APIC should be described in host_to_type.py file.
-
 * pa_panorama - Palo Alto Panorama
 * apic_aci_dc1 - Cisco APIC
 * apic_aci_dc2 - Cisco APIC
+
+We also have PA FWs and ACI leaf/spine switches but we are not going to manage them directly via PSEFABRIC. That is why we don't have them on this list.
 
 ### Logical Segmentation:
 
