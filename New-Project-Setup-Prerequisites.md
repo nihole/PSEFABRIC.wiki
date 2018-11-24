@@ -41,7 +41,7 @@ We may have different vendors and different types of equipment in our network. W
 For example, for the project p002 we have 2 different kinds of equipment: Palo Alto FWs and Cisco ACI. And the mapping is:
 * Addresses
   * Address objects for PA
-  * End Points for ACI
+  * Endpoints for ACI
 * Address-sets
   * Address groups for PA
   * EPGs for ACI
