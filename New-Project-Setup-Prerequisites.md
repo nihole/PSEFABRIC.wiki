@@ -104,14 +104,21 @@ The most common implementation of parameters are
 * informing PSYFABRIC about the creation/not creation  of a configuration for this object
 * use of different object names for different equipment
  
-### 5. Global Logic
+### 5. Equipment parameter
+
+This parameter, as well as the device name and the list of commands, is attached to the PSEFABRIC object at the Demultiplexer level (psef_logic.py).
+
+The fact is that it is not enough to know the name (or IP address) of the device must be configured.
+In addition, some extra information may be required, such as the name of device-group or template in case of Palo-Alto Panorama or Tenant name for Cisco ACI APIC configuration.
+
+### 6. Global Logic
 This is a central concept od PSEFABRIC.
 
 We need to describe which commands we need to implement and for which element as a response to a PSEFABRIC configuration change. The decision is made on the Demultiplexer layer on the basis of Structural Elements and parameters.
 
 The command, in this case, means some name of the operation, for example, 'create_vlan'.
  
-### 6. Configuration data format
+### 7. Configuration data format
 * Which format are we going to use for configuration data?
   * cli
   * xml
@@ -119,10 +126,10 @@ The command, in this case, means some name of the operation, for example, 'creat
   * ...
 * are we going to use some additional automation tools (do we need to adapt our data to the required format)?
 
-### 7. Templates
+### 8. Templates
 Now for each command, we have to provide a template (in a correct data format).
 
-### 8. Uploading tools.
+### 9. Uploading tools.
 
 At this stage, we must answer the question of how we are going to load the configuration into real equipment.
 
