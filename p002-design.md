@@ -5,17 +5,15 @@
 * DC1
 * DC2
 
-Only one data-center is presented on the scheme above.
-The second data-center design is the same.
+The diagram above shows only one data center.
+The second one is designed in the same way.
 
 ### List of equipment:
 
-* dc1_sw1 - cisco L3 switch
-* dc1_fw1 - juniper SRX
-* dc2_fw1 - cisco ASA
-* dc2_sw1 - cisco l3 switch
-* dc3_sw1 - cisco l2 switch
-* dc3_r1 - cisco router with ZBF
+* Palo Alto FWs
+* Cisco ACI
+
+There may also be some vendors management systems between PSEFABRIC and real equipment control planes, such as Palo Alto Panorama or Cisco ACI APIC (see p002 project).
 
 ### Logical Segmentation:
 
