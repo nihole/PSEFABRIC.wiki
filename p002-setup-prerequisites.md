@@ -99,8 +99,9 @@ We want to use different names for PSEFABRIC objects for Palo Alto FWs and Cisco
   * `'true'` means that only address-sets with `epg-addrset == 'true'` may participate in this policy
   * `'false'` means that only address-sets with `epg-addrset == 'false'` may participate in this policy
 
+### 5. Equipment parameter
 
-### 5. Global Logic
+### 6. Global Logic
 
 Essential conditions:
 * We don't create EP, EPG, and filters on ACI side. We consider that they are pre-configured
@@ -165,15 +166,15 @@ Change is considered as "delete/create new" (this does not mean that the final e
 
 These command names are arbitrary. Later they will be associated with templates that provide real configuration commands for the equipment.
 
-### 6. Configuration data format
+### 7. Configuration data format
 
 We will use cli for cisco devices configuration and xml for the juniper devices.
 
-### 7. Templates
+### 8. Templates
 
 See jtemplates.py and ctemplates.py
 
-### 8. Uploading tools
+### 9. Uploading tools
 
 We will use perl scripts for uploading configuration.
 See cload_txt.pl  jload_xml.pl  load_all.pl  SendCommands.pm scripts.
