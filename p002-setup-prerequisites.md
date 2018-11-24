@@ -103,8 +103,8 @@ We want to use different names for PSEFABRIC objects for Palo Alto FWs and Cisco
 ### 5. Global Logic
 
 Essential conditions:
-* we don't create EP, EPG, and filters on ACI side. We consider that they are pre-configured.
-* we use EPG and filters for ACI contracts creation
+* We don't create EP, EPG, and filters on ACI side. We consider that they are pre-configured
+* We don't create applications. We only use applications provided by PA
 
 For each PSEFABRIC configuration creation/deleting/change action has to be described.
 
@@ -113,12 +113,55 @@ Change is considered as "delete/create new" (this does not mean that the final e
 **For security rules management:**
 
 * Addresses creation/deleting 
+  * panorama, device-group 'shared'
+    * pan_create_address/pan_delete_address
+  * ACI
+    * n/a
 * Address-sets creation/deleting 
+  * panorama, device-group 'shared'
+    * pan_create_address_set/pan_delete_address_set
+  * ACI
+    * n/a
 * Services creation/deleting 
-* Service-sets creation/deleting creation/deleting 
+  * panorama, device-group 'shared'
+    * pan_create_service/pan_delete_service
+  * ACI
+    * n/a
+* Service-sets creation/deleting creation/deleting
+  * panorama, device-group 'shared'
+    * pan_create_service_set/pan_delete_service_set
+  * ACI
+    * n/a 
 * Application
+  * panorama
+    * n/a
+  * ACI
+    * n/a
 * Application-sets
+  * panorama, device-group 'shared'
+    * pan_create_applicarion_set/pan_delete_application_set
 * Policies
+
+
+    if (same_dc_flag and same_zone_flag and same_area_flag and not same_sub_zone_flag):
+        mult[0]['cmd']['rm'].append('acitemplates.aci_delete_policy')
+        mult[0]['cmd']['ad'].append('acitemplates.aci_create_policy')
+
+    elif (same_dc_flag and same_area_flag and not same_zone_flag):
+        mult[0]['cmd']['rm'].append('ptemplates.pan_delete_policy')
+        mult[0]['cmd']['ad'].append('ptemplates.pan_create_policy')
+
+    elif (same_dc_flag and not same_area_flag):
+        mult[0]['cmd']['rm'].append('ptemplates.pan_delete_policy_allapp_dst_transit')
+        mult[0]['cmd']['ad'].append('ptemplates.pan_create_policy_allapp_dst_transit')
+        mult[1]['cmd']['rm'].append('ptemplates.pan_delete_policy_src_transit')
+        mult[1]['cmd']['ad'].append('ptemplates.pan_create_policy_src_transit')
+
+    elif (not same_dc_flag):
+        mult[0]['cmd']['rm'].append('ptemplates.pan_delete_policy_allapp_dst_transit')
+        mult[0]['cmd']['ad'].append('ptemplates.pan_create_policy_allapp_dst_transit')
+        mult[1]['cmd']['rm'].append('ptemplates.pan_delete_policy_src_transit')
+        mult[1]['cmd']['ad'].append('ptemplates.pan_create_policy_src_transit')
 
 These command names are arbitrary. Later they will be associated with templates that provide real configuration commands for the equipment.
 
