@@ -209,7 +209,7 @@ We have the next list of commands now:
 * pan_create_policy_src_transit
 * pan_delete_policy_src_transit
 
-For each command in this list, we have to create a template.
+We have to create a template for each command in this list, 
 
 See ptemplates.py and acitemplates.py
 
