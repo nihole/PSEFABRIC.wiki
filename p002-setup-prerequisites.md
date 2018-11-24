@@ -19,21 +19,42 @@ We are going to implement PSEFABRIC to manage security rulesonly.
 ![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/p002_logical_segmentation.png)
 
 ### 4. Object parameters
+
 * Addresses
   * addr_par_1 -> configure-addr
-  * addr_par_2 -> aggregation-addr 
+  * addr_par_3 -> pa-address-obj-name
+
 * Address-sets
   * addrset_par_1 -> configure-addrset
+  * addrset_par_2 -> epg-addrset
+  * addrset_par_3 -> pa-address-grp-name
+  * addrset_par_4 -> aci-epg-name
+  * addrset_par_5 -> path
+
 * Services
   * svc_par_1 -> configure-svc
+  * svc_par_3 -> pa-service-name
+  * svc_par_4 -> aci-filter-name
+
 * Service-sets
   * svcset_par_1 -> configure-svcset
-* Application
-  * n/a
+  * svcset_par_3 -> pa-service-grp-name
+  * svcset_par_4 -> aci-subject-name
+
+* Applications
+  * app_par_1 -> configure-app
+  * app_par_3 -> pa-application-name
+
 * Application-sets
-  * n/a
-* Polcies
+  * appset_par_1 -> configure-appset
+  * appset_par_3 -> pa-application-grp-name
+
+* Policies
   * plc_par_1 -> configure-plc
+  * plc_par_2 -> epg-plc
+  * plc_par_3 -> pa-policy-name
+  * plc_par_4 -> aci-contract-name
+
 
 `addr_par_1 -> configure-addr` means that the name of the first parameter for address object will be 'configure-addr'. This parameter will be used to inform PSEFABRIC if we want to configure this object or not.
 
