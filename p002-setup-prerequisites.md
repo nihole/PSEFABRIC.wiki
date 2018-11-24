@@ -16,12 +16,11 @@ We are going to implement PSEFABRIC to manage security rulesonly.
 
 “-” means that we do not have a mapping of this object to this device.
 
-Sometimes for the same PSEFABRIC object in some cases, we have the correspondent object for the particular equipment but for other cases we don't.
+Sometimes for the same PSEFABRIC object in some cases, we have the correspondent object for the particular equipment but for other cases, we don't have.
 
 For example, for the PSEFABRIC address object we have 2 different options:
 * it corresponds to ACI EP and address-object on PA
-* it corresponds to some aggregation subnet represented as address-object on PA side but we don’t have any EP on ACI side
-
+* it corresponds to some aggregation subnet represented as address-object on PA side but we don’t have any EP on the ACI side
 
 ### 3. Network Logical Segmentation
 
@@ -91,9 +90,9 @@ We want to use different names for PSEFABRIC objects for Palo Alto FWs and Cisco
   * pa-application-grp-name
   * pa-policy-name
 
-There is also one important notes here. 
-
-
+To disti
+* epg-addrset
+* epg-plc
 
 
 `addr_par_1 -> configure-addr` means that the name of the first parameter for address object will be 'configure-addr'. This parameter will be used to inform PSEFABRIC if we want to configure this object or not.
