@@ -24,11 +24,6 @@ For example, for the PSEFABRIC address object we have 2 different options:
 * it corresponds to ACI EP and address-object on PA
 * it corresponds to some aggregation subnet represented as address-object on PA side but we don’t have any EP on ACI side
 
-or in case of the PSEFABRIC policy object we have 2 possibilities:
-* in case of intra-zone traffic, a contract will be created on the ACI side (and not on the PA side)
-* for all others traffic flows policy rules will be created on PA (and not on the ACI side)
-
-Sometimes it follows from Global Logic (for policies from the example above), sometimes we have to directly inform PSEFABRIC via parameters (see below).
 
 ### 3. Network Logical Segmentation
 
