@@ -2,7 +2,7 @@ Let's refer to [New Project Setup Prerequisites](https://github.com/nihole/PSEFA
 
 ### 0. Operations
 
-We are going to implement PSEFABRIC to manage security rulesonly.
+We are going to implement PSEFABRIC to manage security rules only.
 
 ### 1. Describe the equipment types
 
