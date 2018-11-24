@@ -42,8 +42,8 @@ We have the next hierarchical segmentation:
 ### Security
 
 * ACI contracts
-  * Control only inter-subzone traffic (inside the same data-center, area and zone)
-  * Permit ANY for ACI <-> PA traffic (will be controlled on PA side)
+  * control only inter-subzone traffic (inside the same data-center, area and zone)
+  * permit ANY for ACI <-> PA traffic (will be controlled on PA side)
 * PA policies
   * implemented for all inter-zone traffic and as result due to hierarchical logical segmentation for all inter-area and inter-dc traffic.
   * for inter-zone traffic inside the same area one security rule should be created (from source to destination zone)
