@@ -111,6 +111,15 @@ This parameter, as well as the device name and the list of commands, is attached
 The fact is that it is not enough to know the name (or IP address) of the device must be configured.
 In addition, some extra information may be required, such as the name of device-group or template in case of Palo-Alto Panorama or Tenant name for Cisco ACI APIC configuration.
 
+It is a good idea if it is possible to correlate the logical segments and equipment parameters.
+
+For example, in the p002 project, we have this mathing for PA:
+
+* Data-center `'dc1'`, area `'a1'` -> Panorama device group 'dc1_a1'
+* Data-center `'dc1'`, area `'a2'` -> Panorama device group 'dc1_a2'
+* Data-center `'dc2'`, area `'a1'` -> Panorama device group 'dc2_a1'
+* Data-center `'dc2'`, area `'a2'` -> Panorama device group 'dc2_a2
+    
 ### 6. Global Logic
 This is a central concept od PSEFABRIC.
 
