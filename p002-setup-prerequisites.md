@@ -101,13 +101,26 @@ We want to use different names for PSEFABRIC objects for Palo Alto FWs and Cisco
 
 ### 5. Equipment parameter
 
+* Data-center `'dc1'`, area `'a1'` 
+  * PA: Panorama device group `'dc1_a1'`
+  * ACI: tenant `t1`
+* Data-center `'dc1'`, area `'a2'`
+  * PA: Panorama device group `'dc1_a2'`
+  * ACI: tenant `t2`
+* Data-center `'dc2'`, area `'a1'`
+  * PA: Panorama device group `'dc2_a1'`
+  * ACI: tenant `t1`
+* Data-center `'dc2'`, area `'a2'`
+  * PA: Panorama device group `'dc2_a2'`
+  * ACI: tenant `t2`
+
 ### 6. Global Logic
 
 Essential conditions:
 * We don't create EP, EPG, and filters on ACI side. We consider that they are pre-configured
 * We don't create applications. We only use applications provided by PA
-* PA objects addresses, address-groups, services, service-groups, application-groups we create in `'shared'` Panorama device-group
-* PA security rules we create with device-groups correspondent to PSEFABRIC area (see 'Equipment parameter' section above)
+* All PA objects except security rules (addresses, address-groups, services, service-groups, application-groups) must be created using `'shared'` Panorama device-group
+* PA security rules should be created using device groups corresponding to the PA VSYS (see 'Equipment parameter' section above).
 
 For each PSEFABRIC configuration creation/deleting/change action has to be described.
 
