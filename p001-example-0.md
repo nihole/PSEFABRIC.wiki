@@ -13,7 +13,7 @@ This example shows how to create
 ### Preconditions
 
 * [Installation procedure](https://github.com/nihole/PSEFABRIC/wiki/Installation) has to be done
-* [EVE lab environment](https://github.com/nihole/PSEFABRIC/wiki/Examples) has to be installed
+* [EVE lab environment](https://github.com/nihole/PSEFABRIC/wiki/p001-PSEFABRIC-configuration) has to be installed
 
 ### Zero configuration
 
