@@ -115,10 +115,10 @@ It is a good idea if it is possible to correlate the logical segments and equipm
 
 For example, in the p002 project, we have this mathing for PA:
 
-* Data-center `'dc1'`, area `'a1'` -> Panorama device group 'dc1_a1'
-* Data-center `'dc1'`, area `'a2'` -> Panorama device group 'dc1_a2'
-* Data-center `'dc2'`, area `'a1'` -> Panorama device group 'dc2_a1'
-* Data-center `'dc2'`, area `'a2'` -> Panorama device group 'dc2_a2
+* Data-center `'dc1'`, area `'a1'` -> Panorama device group `'dc1_a1'`
+* Data-center `'dc1'`, area `'a2'` -> Panorama device group `'dc1_a2'`
+* Data-center `'dc2'`, area `'a1'` -> Panorama device group `'dc2_a1'`
+* Data-center `'dc2'`, area `'a2'` -> Panorama device group `'dc2_a2'`
     
 ### 6. Global Logic
 This is a central concept od PSEFABRIC.
