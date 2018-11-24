@@ -16,7 +16,7 @@ We also have PA FWs, MPLS routers, but we are not going to manage then via PSEFA
 
 ![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/p002_object_mapping.png)
 
-“-” means that we do not have a mapping of such an PSEFABRIC object on this device.
+“-” means that we do not have a mapping of such a PSEFABRIC object on this device.
 
 ### 3. Network Logical Segmentation
 
@@ -77,7 +77,7 @@ We want to use different names for PSEFABRIC objects for Palo Alto FWs and Cisco
   * aci-filter-name
   * aci-subject-name
   * aci-contract-name
-* For PA objsects:
+* For PA objects:
   * pa-address-obj-name
   * pa-address-grp-name
   * pa-service-name
