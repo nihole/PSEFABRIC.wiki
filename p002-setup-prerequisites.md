@@ -16,7 +16,7 @@ We are going to implement PSEFABRIC to manage security rulesonly.
 
 “-” means that we do not have a mapping of this object to this device.
 
-Thus, we don't have any objects representing applications or application-set on ACI.
+Thus, we don't have any objects representing applications or application-sets on ACI.
 
 But sometimes for the same PSEFABRIC object in some cases, we have the correspondent object for the particular equipment but sometimes we don't.
 
