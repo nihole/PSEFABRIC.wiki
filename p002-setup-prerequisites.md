@@ -184,13 +184,12 @@ These command names are arbitrary. Later they will be associated with templates 
 
 ### 7. Configuration data format
 
-We will use cli for cisco devices configuration and xml for the juniper devices.
+We will use cli for Palo Alto Panorama configuration and json for the Cisco ACI APIC.
 
 ### 8. Templates
 
-See jtemplates.py and ctemplates.py
+See ptemplates.py and acitemplates.py
 
 ### 9. Uploading tools
 
-We will use perl scripts for uploading configuration.
-See cload_txt.pl  jload_xml.pl  load_all.pl  SendCommands.pm scripts.
+We will use copy & paste for Palo Alto Panorama configuration and Postman application for the REST request to ACI.
