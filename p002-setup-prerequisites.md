@@ -188,7 +188,7 @@ We will use cli for Palo Alto Panorama configuration and json for the Cisco ACI 
 
 ### 8. Templates
 
-We have the next list of commands now
+We have the next list of commands now:
 * pan_create_address
 * pan_delete_address
 * pan_create_address_set
