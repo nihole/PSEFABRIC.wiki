@@ -151,13 +151,13 @@ Change is considered as "delete/create new" (this does not mean that the final e
     * n/a
 * Application-sets
   * Panorama, device-group `'shared'`
-    * `pan_create_applicarion_set`/`pan_delete_application_set`
+    * `pan_create_application_set`/`pan_delete_application_set`
   * ACI
     * n/a
 * Policies
   * **if** (source and destination data-centers are the same) **and** (source and destination areas are the same) **and** (source and destination zones are the same) **and** (source and destination subzones are different) **then**
     * ACI in the correspondent DC, tenant `'common'`
-      * commands: `aci_creat_policy`/`aci_delete_policy`
+      * commands: `aci_create_policy`/`aci_delete_policy`
     * PA
       * n/a
   * **else if** (source and destination data-centers are the same) **and** (source and destination areas are the same) **and** (source and destination data-centers subzones are different) **then**
@@ -187,6 +187,28 @@ These command names are arbitrary. Later they will be associated with templates 
 We will use cli for Palo Alto Panorama configuration and json for the Cisco ACI APIC.
 
 ### 8. Templates
+
+We have the next list of commands now
+* pan_create_address
+* pan_delete_address
+* pan_create_address_set
+* pan_delete_address_set
+* pan_create_service
+* pan_delete_service
+* pan_create_service_set
+* pan_delete_service_set
+* pan_create_application_set
+* pan_delete_application_set
+* aci_create_policy
+* aci_delete_policy
+* pan_create_policy
+* pan_delete_policy
+* pan_create_policy_allapp_dst_transit
+* pan_delete_policy_allapp_dst_transit
+* pan_create_policy_src_transit
+* pan_delete_policy_src_transit
+
+For each command in this list, we have to create a template.
 
 See ptemplates.py and acitemplates.py
 
