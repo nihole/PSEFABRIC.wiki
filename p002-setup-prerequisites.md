@@ -4,11 +4,13 @@ Let's refer to [New Project Setup Prerequisites](https://github.com/nihole/PSEFA
 
 We are going to implement PSEFABRIC to manage security rules only.
 
-### 1. Describe the equipment types
+### 1. Describe the managed equipment types
 
 * pa_panorama - Palo Alto Panorama
 * apic_aci_dc1 - Cisco APIC
 * apic_aci_dc2 - Cisco APIC
+
+We also have PA FWs, MPLS routers, but we are not going to manage then via PSEFABRIC. That is why we don't have them on this list.
 
 ### 2. PSEFABRIC objects mapping onto the network infrastructure
 
