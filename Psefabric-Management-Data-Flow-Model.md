@@ -58,7 +58,7 @@ The function of this layer is preliminary data processing.
 * provides the convenient format of required data for Demultiplexer Layer
 
 #### 3. Demultiplexer Layer
-It is a core idea of a PSEFABRIC.
+It is a core part of a PSEFABRIC.
 It determines the sequence of commands for each MO (CPs of network equipment) and transfers these commands with all necessary data to the Configurator Layer.
 
 The decision of which commands for which MOs have to be implemented is made on the basis of
