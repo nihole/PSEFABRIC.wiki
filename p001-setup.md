@@ -15,7 +15,7 @@ Now we have enough information to
 * Change **structure.yang** file with new Structure Elements:
   * [structure.yang](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p001/PSEF_YANG/structure.yang)
 
-* Change parameter and structure names for all PSEFABRIC objects (**addresses.yang, services.yang, policies.yang**). For example for addresses:
+* Change parameter and Structure Elements names for all PSEFABRIC objects (**addresses.yang, services.yang, policies.yang**). For example for addresses:
   * [addresses.yang](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p001/PSEF_YANG/addresses.yang)
   * [services.yang](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p001/PSEF_YANG/services.yang)
   * [application.yang](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p001/PSEF_YANG/application.yang)
@@ -24,7 +24,7 @@ Now we have enough information to
 ### 2. vocabulary.py
 
 
-* Describe all structure and parameter'names.
+* Describe all Structure Elements and object parameter names.
   * [vocabulary.py](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p001/PSEF_SCRIPTS/vocabulary.py)
 
 * Important.Structure Elements participating in Resolving Element should be the values of the keys `'str_1'`, `'str_2'`, `'str_3'`, `'str_4'`. In our example these are 'dc', 'vrf':
