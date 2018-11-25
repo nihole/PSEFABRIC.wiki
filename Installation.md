@@ -51,7 +51,7 @@ sudo sh confd-basic-6.6.linux.x86_64.installer.bin $CONFD_DIR
 cd $CONFD_DIR
 ```
 With the default ConfD configuration confd.conf, the default value will not show. 
-We want to change that behavior in the confd.conf ConfD configuration. 
+We want to change this behavior in the confd.conf ConfD configuration. 
 
 For this purpose in confd.conf we have to add this line
 ```
