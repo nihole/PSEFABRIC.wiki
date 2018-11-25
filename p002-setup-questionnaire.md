@@ -97,6 +97,9 @@ We want to use different names for PSEFABRIC objects for Palo Alto FWs and Cisco
   * `'true'` means that only address-sets with `epg-addrset == 'true'` may participate in this policy
   * `'false'` means that only address-sets with `epg-addrset == 'false'` may participate in this policy
 
+* path ( address-set parameter)
+  * ACI path for EPG configuration (for attachment to contracts as consumer or provider)
+
 ### 5. Equipment parameter
 
 * Data-center `'dc1'`, area `'a1'` 
