@@ -70,7 +70,7 @@ sudo cp $PSEFABRIC/PSEFABRIC/PSEF_YANG/* $CONFD_DIR/myprojects/psefabric/
 PSEFABRIC scripts use the CONFD_DIR and PSEFABIRC variables. 
 To switch between projects additional variable PROJECT is also used. 
 
-To copy environment variables in /etc/profile.d/ and install new CONFD interface (YANG)
+To copy environment variables to /etc/profile.d/ and install new CONFD interface (YANG)
 
 * go in folder $PSEFABRIC
 
