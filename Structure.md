@@ -1,7 +1,7 @@
 
 Along with [Psefbric Management Data Flow Model](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-Management-Data-Flow-Model) and [Global Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logic) the Structure is a key concept of PSEFABRIC. 
 
-A Structure is a predetermined list of variables (Structure Elements) that an administrator can assign to PSEFABRIC configuration objects (addresses in our examples). 
+A Structure is a predetermined list of variables that an administrator can assign to PSEFABRIC configuration objects (addresses in our examples). 
 Then it will be used at the Demultiplexer Layer to determine which network equipment should be configured uniquely.
 
 Her is an example of a YANG piece of code which describes the structure elements:
