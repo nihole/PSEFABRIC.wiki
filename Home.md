@@ -12,7 +12,7 @@ We also need to add the possibility of using different architectures, vendors an
 
 So we have a straightforward view from the level of application and a rather complicated picture from the network perspective. 
 
-But the good news is that if your network infrastructure has been created, then for that particular infrastructure almost all of this stuff is now determined, and we no longer need to think about it.
+But the good news is that when your network infrastructure has been created, then for that particular infrastructure almost all of this stuff is now determined, and we no longer need to think about it.
 We usually have a limited set of daily operational tasks. 
 
 The very general idea of PSEFABRIC is to take some important isolated set of operations (like subnets or security rules management) and provide a simple interface for them.
