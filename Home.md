@@ -8,7 +8,7 @@ In spite of the complexity of modern networks, from the application point of vie
 But from the network architecture perspective, the picture is certainly not so simple.
 We have to think about such things as physical connectivity, switching, routing, security, redundancy, performance, ...
 
-We also need to add the possibility of using different architectures, different vendors, and different equipment. As a result, for the same task, we have a huge number of possible realizations.
+We also need to add the possibility of using different architectures, vendors and different equipment. As a result, for the same task, we have a huge number of possible realizations.
 
 So we have a straightforward view from the level of application and a rather complicated picture from the network perspective. 
 
