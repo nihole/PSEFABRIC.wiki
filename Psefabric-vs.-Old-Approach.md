@@ -10,4 +10,4 @@ For simplicity, the layers 2 through 4 of [Psefabric Management Data Flow Model]
 
 ![Psefabric approach:](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/psefabric_approach.jpg)
 
-PSEFABRIC has all advantages of the traditional approach. It may use any network infrastructure as a bottom layer. PSEFABRIC gives essential management advantages.
+PSEFABRIC has all advantages of the traditional approach. It may use any network infrastructure as a bottom layer. 
