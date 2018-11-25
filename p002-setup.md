@@ -71,7 +71,7 @@ In psef_logic.py this part looks like:
 
 We have to use vendor/equipment configuration syntax to create templates.
 
-For this, we use python scripts.
+We use python scripts.
 
 See files: [ptemplates.py](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p002/PSEF_SCRIPTS/ptemplates.py) (Palo Alto) and [acitemplates.py](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p002/PSEF_SCRIPTS/acitemplates.py) (Cisco ACI).
 
