@@ -19,7 +19,7 @@ This approach is usual for some vendors (Palo Alto, Juniper for example).
 
 It is assumed that these relations should not be changed, but there are a few things which may be adapted to the specific project:
  
-* structure elements (see [structure](https://github.com/nihole/PSEFABRIC/wiki/structure))
+* Structure Elements (see [structure](https://github.com/nihole/PSEFABRIC/wiki/structure))
   * PSEFABRIC structure elements represent the logical segmentation of the underlying network infrastructure
 * objects parameters
   * each object can have up to 8 parameters which may be used for configuration 
