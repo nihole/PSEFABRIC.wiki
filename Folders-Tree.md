@@ -1,8 +1,8 @@
 ### Common and project-specific folders
 
-* Common for all projects parts (only essential files and folders are represented)
+* Folders and files common for all projects (only essential files and folders are represented):
 
-During PSEFABRIC setup process for a new project, you DON'T NEED TO CHANGE CODE IN THIS FILES
+During PSEFABRIC setup process for a new project, you DON'T NEED TO CHANGE THESE FILES
 
 ```
 cd $PSEFABRIC
@@ -29,7 +29,7 @@ tree
 
 ```
 
-* Project-specific folders and files (p001 project)
+* Project-specific folders and files (p001 project):
 
 ```
 cd $PROJECT
