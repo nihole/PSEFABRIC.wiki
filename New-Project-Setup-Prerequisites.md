@@ -36,7 +36,7 @@ In this PSEFABRIC implementation we have the next PSEFABRIC configuration object
 * Application-sets
 * Policies
 
-We may have different vendors and different types of equipment in our network. We have to map all these entities onto our real network.
+We may have different vendors and different types of equipment in our network. We have to map PSEFABRIC configuration objects onto our real network.
 
 For example, for the project p002 we have 2 different kinds of equipment: Palo Alto FWs and Cisco ACI. And the mapping is:
 * Addresses
