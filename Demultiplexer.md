@@ -25,7 +25,7 @@ Python functions:
 
 * multiplexer.opt_policy
 
-The operation of changing an object is represented as two operations in the cmd_for_host dictionary: remove & creation. It means that this changing object presents in both lists (as creation as deleting).
+The operation of changing an object is represented as two operations in the cmd_for_host dictionary: remove & creation. It means that this changing object presents in both lists: with created and deleted objects.
 
 The purpose of this function is to exclude such objects from both lists.
 
