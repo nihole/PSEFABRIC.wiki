@@ -40,26 +40,26 @@ We may have different vendors and different types of equipment in our network. W
 
 For example, for the project p002 we have 2 different kinds of equipment: Palo Alto FWs and Cisco ACI. And the mapping is:
 * Addresses
-  * Address objects for PA
-  * Endpoints for ACI
+  * PA: address objects
+  * ACI: Endpoints
 * Address-sets
-  * Address groups for PA
-  * EPGs for ACI
+  * PA: Address groups
+  * ACI: EPGs
 * Services
-  * Services for PA
-  * Filters for ACI
+  * PA: Services
+  * ACI: Filters
 * Service-sets
-  * Service groups for PA
-  * Subjects for ACI
+  * PA: Service groups
+  * ACI: Subjects
 * Applications
-  * Applications for PA
-  * n/a for ACI
+  * PA: Applications
+  * ACI: n/a
 * Application-sets
-  * Application groups for PA
-  * n/a for ACI
+  * PA: Application groups
+  * ACI: n/a
 * Policies
-  * Security rules for PA
-  * Contracts for ACI
+  * PA: Security rules
+  * ACI: Contracts
 
 If you can create a one-to-one correspondence relationship across the entire infrastructure, this is a good sign, because you will have a unified approach.
 If this is not the case, you can use other PSEFABRIC tools to mitigate this.
