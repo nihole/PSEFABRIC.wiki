@@ -28,7 +28,8 @@ We will use copy & paste for Palo Alto Panorama configuration and Postman applic
 * Describe all structure and parameter'names.
   * [vocabulary.py](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p002/PSEF_SCRIPTS/vocabulary.py)
 
-* Important.Structure Elements participating in Resolving Element should be the values of the keys `'str_1'`, `'str_2'`, `'str_3'`, `'str_4'`. In our example these are 'dc', 'area', 'zone', 'sub-zone':
+* Important! 
+  * Structure Elements participating in Resolving Element should be the values of the keys `'str_1'`, `'str_2'`, `'str_3'`, `'str_4'`. In our example these are 'dc', 'area', 'zone', 'sub-zone':
 
 ```
 str_voc['str_1'] = 'dc'
