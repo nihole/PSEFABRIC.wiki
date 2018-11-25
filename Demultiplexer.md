@@ -9,7 +9,7 @@ Python functions:
 
 * multiplexer.demultiplex
 
-The idea of demultiplexing is to, based on the structural elements and Resolving Element (see [Layer 2](https://github.com/nihole/PSEFABRIC/wiki/Configuration-Analyser)) created from them, extract from the PSEFABRIC necessary configuration for correspondent equipment.
+The idea of demultiplexing is to, based on the structural elements and Resolving Element (see [Layer 2](https://github.com/nihole/PSEFABRIC/wiki/Configuration-Analyser)), extract from the PSEFABRIC necessary configuration for correspondent equipment.
 
 Order of actions for different PSEFABRIC objects:
 
