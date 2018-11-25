@@ -246,9 +246,8 @@ We will use cli for Cisco devices configuration and XML for the Juniper devices.
 
 ### 8. Templates
 
-See jtemplates.py and ctemplates.py
+We use python for templates creation.
 
 ### 9. Uploading tools
 
-We will use Perl scripts for uploading configuration.
-See cload_txt.pl  jload_xml.pl  load_all.pl  SendCommands.pm scripts.
+We use Perl scripts for uploading configuration.
