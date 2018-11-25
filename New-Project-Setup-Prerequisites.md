@@ -68,15 +68,15 @@ If this is not the case, you can use other PSEFABRIC tools to mitigate this.
 First of all, we must think about a PSEFABRIC Structure Elements and Global Logic.
 
 So we have to answer the next questions:
-* Which network logical entities are essential for the decision-making process at Demultiplexer layer? 
+* Which network logical segmentation entities are essential for the decision-making process at Demultiplexer layer? 
   * Example 1 (p001 project): data-centers, VRFs, security zones, devices, interfaces, VLANs
   * Example 2 (p002 project): data-centers, areas, zones, sub-zones
-* Which structure elements will make up the Resolver Element? 
-  * Example 1 (p001 project): data-centers, VRFs, security zones
+* Which Structure Elements will make up the Resolver Element? 
+  * Example 1 (p001 project): data-centers, VRFs
   * Example 2 (p002 project): data-centers, areas, zones, sub-zones
 
 For each Structural Element, you may also have different entities for different vendors/equipment.
-As in the case of PSEFABRIC objects mapping (see the section above) you have to create a one-to-one correspondence relationship across the entire infrastructure for the logical areas.
+As in the case of PSEFABRIC objects mapping (see the section above) you have to create a one-to-one correspondence for the logical elements across the entire infrastructure.
 
 Example (p002 project):
 * Data-center
