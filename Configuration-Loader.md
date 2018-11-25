@@ -7,7 +7,7 @@ Different methods may be used here:
 * cisco UCSD
 * ...
 
-There may also be some vendors management systems between PSEFABRIC and real equipment control planes, such as Palo Alto Panorama or Cisco ACI APIC (see p002 project).
+There may also be some vendors management systems between PSEFABRIC and equipment control planes, such as Palo Alto Panorama or Cisco ACI APIC (see p002 project).
 
 We use python/Perl scripts in our projects (see p001 for example).
 
