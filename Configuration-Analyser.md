@@ -52,7 +52,7 @@ These are:
   * ...
   * plc_par_6
 
-If we want to use other names in CONFD interface (YANG configuration) then we have to use vocabulary to let PSEFABRIC be aware of it. Using this vocabulary PSEFABRIC transforms interface names to the predefined ones.
+If we want to use other names in CONFD interface (YANG configuration) then we have to use vocabulary to let PSEFABRIC be aware of it. Based on this vocabulary PSEFABRIC transforms interface names to the predefined ones.
 
 See file [p001 vocabulary.py](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p001/PSEF_SCRIPTS/vocabulary.py) for the examples.
 
@@ -66,7 +66,7 @@ Python functions:
 * cda.address_full
 * cda.psef_full
 
-The idea is that objects that have some child objects (destinations, service sets, application sets, policies) add complete information associated with these child objects. 
+The idea is that information related to objects that have some child objects should be completed with the full information associated with these child objects.
 
 ![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/psef_conf_policy_full.png)
 
