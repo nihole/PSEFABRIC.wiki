@@ -128,35 +128,47 @@ Change is considered as "delete/create new" (this does not mean that the final e
 **For security rules management:**
 
 * Addresses creation/deleting 
-  * Panorama, device-group 'shared'
-    * pan_create_address/pan_delete_address
-  * ACI
-    * n/a
+```
+  device: Panorama, device-group 'shared'
+    commands: pan_create_address/pan_delete_address
+  device: ACI
+    commands: n/a
+```
 * Address-sets creation/deleting 
-  * Panorama, device-group `'shared'`
-    * `pan_create_address_set`/`pan_delete_address_set`
-  * ACI
-    * n/a
+```  
+  device: Panorama, device-group `'shared'`
+    commands: `pan_create_address_set`/`pan_delete_address_set`
+  device: ACI
+    commands: n/a
+```
 * Services creation/deleting 
-  * Panorama, device-group `'shared'`
-    * `pan_create_service`/`pan_delete_service`
-  * ACI
-    * n/a
+```
+  device: Panorama, device-group `'shared'`
+    commands: `pan_create_service`/`pan_delete_service`
+  device: ACI
+    commands: n/a
+```
 * Service-sets creation/deleting creation/deleting
-  * Panorama, device-group `'shared'`
-    * `pan_create_service_set`/`pan_delete_service_set`
-  * ACI
-    * n/a 
+```
+  device: Panorama, device-group `'shared'`
+    commands: `pan_create_service_set`/`pan_delete_service_set`
+  device: ACI
+    commands: n/a 
+```
 * Application
-  * Panorama
-    * n/a
-  * ACI
-    * n/a
+```  
+  device: Panorama
+    commands: n/a
+  device: ACI
+    commands: n/a
+```
 * Application-sets
-  * Panorama, device-group `'shared'`
-    * `pan_create_application_set`/`pan_delete_application_set`
-  * ACI
-    * n/a
+```
+  device: Panorama, device-group `'shared'`
+    commands: `pan_create_application_set`/`pan_delete_application_set`
+  device: ACI
+    commands: n/a
+```
 * Policies
 ```
   if (source and destination data-centers are the same) and (source and destination areas are the same) and (source and destination zones are the same) and (source and destination subzones are different) then
