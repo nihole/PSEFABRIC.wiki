@@ -211,7 +211,7 @@ Change is considered as "delete/create new" (this does not mean that the final e
        nothing
   if source and destination data-centers are the same and source and destination VRFs are the same then
     if data-center is DC1 (any VRF) then    
-       device: dc1_sw1: 
+       device: dc1_sw1 
          ccommands: cisco_create_access/cisco_delete_access
     if data-center is DC2 (any VRF) then: 
        nothing
