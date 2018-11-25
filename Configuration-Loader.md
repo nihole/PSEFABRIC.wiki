@@ -18,7 +18,7 @@ At this stage, we have created all the configuration files corresponding to the 
 We may do it automatically, semi-automatically or manually.
 
 * Full automation
-  * Automatically upload the data received from Layer 5 of DMDFM to the Control Planes (CP) of Managed Objects (MO)
+  * Automatically upload the data received from Layer 5 of DMDFM to the Control Planes (CP) of Managed Objects (MO) (or intermediate management systems)
 * Semi-automation
   * We may use configuration files saved on the disc. For example, we may want to verify them before uploading and after that use some scripts to upload configuration to CP of MOs.
 * Manual
