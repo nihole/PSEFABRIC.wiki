@@ -9,7 +9,7 @@ To demonstrate this principle, 3 different projects have been created:
   * Topology: 3 data-centers
   * Management: security policies, ACL, subnets
 * p002
-  * Equipment: Cisco ACI, Palo Alto FWs
+  * Equipment: Cisco ACI, Palo Alto FWs managed via Palo Alto Panorama
   * Topology: 2 data-centers
   * Management: security rules, contracts
 
