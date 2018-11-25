@@ -1,12 +1,13 @@
 Along with [Psefbric Management Data Flow Model](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-Management-Data-Flow-Model) and [Structure](https://github.com/nihole/PSEFABRIC/wiki/Structure) the `Global Logic` is a fundamental concept of PSEFABRIC. 
 
 
-To understand this point answer the question: "what we have to do if we want to automate some operations in our network?"
+To understand this point answer the question: "What should we do to automate some operations in our network?"
+
 First of all, of course, we need to describe the algorithm how the automation will work.
 We have the same situation here. 
 
 In our case, we use python dictionaries for this purpose (see **psef_logic.py**).
-For example this part of code (p001 project) describes what PSEFABRIC has to do when we add or remove address with structure parameters: 
+For example this part of code (p001 project) describes what PSEFABRIC has to do when we add or remove an address: 
 ```
 def mult_dict_address(str_dict, parameters):
 
@@ -37,14 +38,13 @@ def mult_dict_address(str_dict, parameters):
   ...
   return (mult)
 ```
-So we require the next sequences of actions with dc1_sw1 as a result of adding or removal of an address:
-
+Thus, this code fragment defines the following action with dc1_sw1 as a result of adding or removing an address:
 
 * in case of removal
 ```python
 ctemplates.cisco_delete_address
 ```
-And if the structure element attached to the removed address is `dc1_sw1` and this address is not aggregation network then:
+And if the Structure Element attached to the removed address is `dc1_sw1` and this address is not aggregation network then:
 
 ```python
 ctemplates.cisco_remove_vlan_to_trunk
@@ -56,7 +56,7 @@ ctemplates.cisco_delete_address
 ```python
 ctemplates.cisco_create_address
 ```
-And if the structure element attached to the removed address is `dc1_sw1` and this address is not aggregation network then:
+And if the Structure Alement attached to the removed address is `dc1_sw1` and this address is not aggregation network then:
 
 ```python
 ctemplates.cisco_create_vlan
