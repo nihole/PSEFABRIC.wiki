@@ -1,5 +1,9 @@
 **module mult_cfg**
 
+* [p000](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p000/PSEF_SCRIPTS/mult_cfg.py)
+* [p001](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p001/PSEF_SCRIPTS/mult_cfg.py)
+* [p002](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p002/PSEF_SCRIPTS/mult_cfg.py)
+
 ### Configuration Encapsulation
 
 python function:
@@ -17,7 +21,7 @@ Three purposes of this layer:
 
 Additional scripts may be used for the configuration manipulation.
 
-For example, this script from p001 project (cisco_cfg_correction.py) adds `conf t` line at the beginning of configuration for cisco equipment:
+For example, this script from p001 project (cisco_cfg_correction.py) adds `conf t` line at the beginning of configuration for Cisco equipment:
 
 ```
 import re
