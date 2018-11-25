@@ -42,7 +42,7 @@ this particular project.
 
 ### Vocabulary
 
-Every time we change the names of the PSEFABRIC structural elements or object parameters name we have to let PSEFABRIC be aware of it. The dictionaries located in $PROJECT/PSEF_SCRIPTS/vocabulary.py are used for this:
+Every time we change the names of the PSEFABRIC Structural Elements or object parameters name we have to let PSEFABRIC be aware of it. The dictionaries located in $PROJECT/PSEF_SCRIPTS/vocabulary.py are used for this purpose:
 
 * par_voc
 * str_voc
