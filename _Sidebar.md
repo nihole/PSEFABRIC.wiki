@@ -25,6 +25,7 @@
    * [p001 example 2](https://github.com/nihole/PSEFABRIC/wiki/p001-example-2)
  * [p002 design](https://github.com/nihole/PSEFABRIC/wiki/p002-design)
  * [p002 setup questionnaire](https://github.com/nihole/PSEFABRIC/wiki/p002-setup-questionnaire)
+ * [p002 setup](https://github.com/nihole/PSEFABRIC/wiki/p001-setup)
  * [p000 examples](https://github.com/nihole/PSEFABRIC/wiki/p000-examples)
 * **Comparison with Other Approaches**
    * [Psefbric vs. Network Fabric](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-vs.-Network-Fabric)
