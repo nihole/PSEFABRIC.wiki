@@ -98,29 +98,20 @@ See [host_to_type.py](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p
 
 Due to we are not going to use any intermediate auromation tools these files are pretty simple:
 
-* For juniper equipment (**juniper_cfg_correction.py**):
+* [cisco_cfg_correction.py](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p001/PSEF_SCRIPTS/cisco_cfg_correction.py)
+* [juniper_cfg_correction.py](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p001/PSEF_SCRIPTS/cisco_cfg_correction.py)
 
-```  
-def juniper_xml_correction(cfg_xml):
-
-    config_ = '<configuration>' + '\n' + cfg_xml  + '\n' + '</configuration>'
-
-    return config_
-```
-
-* For cisco equipment (**cisco_cfg_correction.py**):
-
-```
-def cisco_cli_correction(cfg_txt):
-
-    config_ = 'conf t' + '\n' + cfg_txt + '\n' + 'exit' + '\n'
-#    config_ = str_annihilation.str_annihilation('conf t' + '\n' + cfg_txt + '\n' + 'exit' + '\n')
-
-    return (config_)
-```
 
 ### 7. Uploading scripts
 
 We follow the semi-automation approach in p001 (see [Configuration Loader](https://github.com/nihole/PSEFABRIC/wiki/Configuration-Loader))
 
-For more details see **cload_txt.pl jload_xml.pl load_all.pl SendCommands.pm** scripts.
+For more details see 
+
+* [cload_txt.pl](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p001/EQ_SCRIPTS/cload_txt.pl)
+* [jload_xml.pl](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p001/EQ_SCRIPTS/jload_xml.pl)
+* [load_all.pl](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p001/EQ_SCRIPTS/load_all.pl)
+
+The last script (load_all.pl) is used for uploading configuration on all equipment. 
+
+`perl load_all.pl`
