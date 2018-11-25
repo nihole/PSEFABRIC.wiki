@@ -62,18 +62,18 @@ It is a core part of a PSEFABRIC.
 It determines the sequence of commands for each MO (CPs of network equipment) and transfers these commands with all necessary data to the Configurator Layer.
 
 The decision of which commands for which MOs have to be implemented is made on the basis of
-* assigned [structure](https://github.com/nihole/PSEFABRIC/wiki/Structure)
-* [global logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logic)
+* assigned [Structure](https://github.com/nihole/PSEFABRIC/wiki/Structure)
+* [Global Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logic)
 
 #### 4. Configurator Layer
 Creates configurations for real network equipment.
-Takes the data from Demultiplexer Layer and translates it to the configuration. For this purpose, templates are used.
+Accepts the data from Demultiplexer Layer and translates it to the configuration. For this purpose, templates are used.
 
 #### 5. Configuration Encapsulator Layer
-The purpose of this layer is to encapsulate or adapt the data to protocols or tools at layer 6 (telnet/ssh, netconf, ansible, etc.).
+The purpose of this layer is to encapsulate or adapt the data to protocols or tools used at layer 6 (telnet/ssh, netconf, Ansible, etc.).
 
 #### 6. MOs Configuration Loader Layer
-This is a layer of automation. All necessary data have prepared on the previous layers, and we need to deliver it and implement. Any appropriate tools may be used. In our examples, we use perl scripting.
+This is a layer of automation. The task is to load all configurations prepared at the previous levels onto real equipment. Any appropriate tools may be used. We use Perl scripts in our examples.
 
-#### 7. Control Plans, Data Plans of network equipment
+#### 7. Control Planes, Data Planes of network equipment
 It is your usual network with routers, switches, load balancers, network fabrics, etc.
