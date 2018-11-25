@@ -1,5 +1,9 @@
 **module cfg**
 
+* [p000](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p000/PSEF_SCRIPTS/cfg.py)
+* [p001](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p001/PSEF_SCRIPTS/cfg.py)
+* [p002](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p002/PSEF_SCRIPTS/cfg.py)
+
 The goal of this layer is real equipment (MO) configuration creation.
 
 ### Configuration Creation
