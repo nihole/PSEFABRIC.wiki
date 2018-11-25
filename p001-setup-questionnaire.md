@@ -221,15 +221,21 @@ Change is considered as "delete/create new" (this does not mean that the final e
 **For subnets management:**
 
 * Addresses creation/deleting 
-  * if Structure Elemenet _device_ is 'dc1_sw1' and parameter _aggregation-addr_ is 'false' then
-    * if delete then
-       * cisco_remove_vlan_to_trunk
-       * cisco_delete_svi
-       * cisco_delete_vlan
-    * if create then
-       * cisco_create_vlan
-       * cisco_create_vlan_to_trunk
-       * cisco_create_svi
+```
+  if device == 'dc1_sw1' and aggregation-addr == 'false' then
+    if delete then
+      device: dc1_sw1
+        commands:
+          cisco_remove_vlan_to_trunk
+          cisco_delete_svi
+          cisco_delete_vlan
+    if create then
+      device: dc1_sw1
+        commands:
+          cisco_create_vlan
+          cisco_create_vlan_to_trunk
+          cisco_create_svi
+```
 The same for 'dc1_sw2' and for 'dc1_sw3'
 
 These command names are arbitrary. Later they will be associated with templates that provide real configuration commands for the equipment.
