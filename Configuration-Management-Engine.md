@@ -30,12 +30,12 @@ It is assumed that these relations should not be changed, but there are a few th
 
 CONFD Interface is programmed via 6 YANG files located in $PROJECT/PSEF_YANG folder:  
 
-psefabric-types.yang    
-structure.yang
-addresses.yang
-services.yang
-applications.yang    
-policy.yang
+* psefabric-types.yang    
+* structure.yang
+* addresses.yang
+* services.yang
+* applications.yang    
+* policy.yang
 
 For each project, these files may be changed in accordance with specific interface requirements for 
 this particular project.
