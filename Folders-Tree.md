@@ -5,8 +5,8 @@
 During PSEFABRIC setup process for a new project, you DON'T NEED TO CHANGE THESE FILES
 
 * [p000 project-specific folders and files](https://github.com/nihole/PSEFABRIC/tree/master/PROJECTS/p000)
-* [p001 project-specific folders and files]https://github.com/nihole/PSEFABRIC/tree/master/PROJECTS/p001)
-* [p002 project-specific folders and files]https://github.com/nihole/PSEFABRIC/tree/master/PROJECTS/p002)
+* [p001 project-specific folders and files](https://github.com/nihole/PSEFABRIC/tree/master/PROJECTS/p001)
+* [p002 project-specific folders and files](https://github.com/nihole/PSEFABRIC/tree/master/PROJECTS/p002)
 ```
 
 ### Description of folders
