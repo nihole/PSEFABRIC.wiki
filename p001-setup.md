@@ -86,7 +86,7 @@ if (dst_dc == 'DC1'):
 
 We have to use vendor/equipment configuration syntax to create templates.
 
-For this, we use python scripts.
+We use python scripts.
 
 See files: [ptemplates.py](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p001/PSEF_SCRIPTS/jtemplates.py) (Juniper) and [ctemplates.py](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p001/PSEF_SCRIPTS/ctemplates.py) (Cisco ACI).
 
@@ -96,7 +96,7 @@ See [host_to_type.py](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p
 
 ### 6. Encapsulation scripts
 
-Due to we are not going to use any intermediate auromation tools these files are pretty simple:
+Due to we are not going to use any intermediate automation tools these files are pretty simple:
 
 * [cisco_cfg_correction.py](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p001/PSEF_SCRIPTS/cisco_cfg_correction.py)
 * [juniper_cfg_correction.py](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p001/PSEF_SCRIPTS/cisco_cfg_correction.py)
