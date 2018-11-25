@@ -152,18 +152,34 @@ Change is considered as "delete/create new" (this does not mean that the final e
 
 **For security rules management:**
 
-* Addresses creation/deleting 
-  * dc1_sw1, dc2_fw1, dc3_r1: **cisco_create_address/cisco_delete_address**
-  * dc1_fw1: **srx_create_address/srx_delete_address**
+* Addresses creation/deleting
+``` 
+  devices: dc1_sw1, dc2_fw1, dc3_r1 
+    commands: cisco_create_address/cisco_delete_address
+  devices: dc1_fw1 
+    commands: srx_create_address/srx_delete_address
+```
 * Address-sets creation/deleting 
-  * dc1_sw1, dc2_fw1, dc3_r1: **cisco_create_address_set/cisco_delete_address_set**
-  * dc1_fw1: **srx_create_address_set/srx_delete_address_set**
+```
+  devices: dc1_sw1, dc2_fw1, dc3_r1 
+    commands: cisco_create_address_set/cisco_delete_address_set
+  devices: dc1_fw1
+    commands: srx_create_address_set/srx_delete_address_set
+```
 * Services creation/deleting 
-  * dc1_sw1, dc2_fw1, dc3_r1: **cisco_create_service/cisco_delete_service**
-  * dc1_fw1: **srx_create_application/srx_delete_application**
+```
+  devices: dc1_sw1, dc2_fw1, dc3_r1
+    commands: cisco_create_service/cisco_delete_service
+  devices: dc1_fw1 
+    commands: srx_create_application/srx_delete_application
+```
 * Service-sets creation/deleting creation/deleting 
-  * dc1_sw1, dc2_fw1, dc3_r1: **cisco_create_service_set/cisco_delete_service_set**
-  * dc1_fw1: **srx_create_application_set/srx_delete_applciation_set**
+```
+  devices: dc1_sw1, dc2_fw1, dc3_r1 
+    commands: cisco_create_service_set/cisco_delete_service_set
+  devices: dc1_fw1
+    commands: srx_create_application_set/srx_delete_applciation_set
+```
 * Application
   * n/a
 * Application-sets
