@@ -11,7 +11,7 @@ There may also be some vendors management systems between PSEFABRIC and equipmen
 
 We use python/Perl scripts in our projects (see p001 for example).
 
-At this stage, we have created all the configuration files corresponding to the PSEFABIRIC configuration change and now we have to implement it in our real network.
+At this stage, we have created all the configuration files corresponding to the PSEFABIRIC configuration change and now we have to implement it to our underlying network.
 
 **A few general notices about the process.** 
 
