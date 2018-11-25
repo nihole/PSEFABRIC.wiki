@@ -86,21 +86,22 @@ Python functions:
 * psef_index.policy_index
 * psef_index.address_index
 
-Change the python dictionary to a form suitable for decision making at the demultiplexer level.
+The goal is to create dictionaries suitable for decision making at the demultiplexer level.
+See Resolving Element concept below.
 
 ![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/indexing.png)
 
 ### Resolving Element
 
-This concept is important for the Multiplexer layer. 
+This concept is important for the Demultiplexer Layer. 
 
-Resolving Element is the key for the decision-making process, on the basis of which PSEFABRIC determines where and which commands should be implemented.
+Resolving Element is the key for the decision-making process, on the basis of which PSEFABRIC determines where and which commands should be implemented to the equipment.
 
-Four structure elements are used for the creation of resolving element:
+Four structure elements are used for the creation of Resolving Element:
 
 `(str_1, str_2, str_3, str_4)`
 
-The decision on which elements of the structure should participate in Resolving Element is one of the important steps that we must take during the new project creation. For this purpose the `vocabulary.str_voc` dictionary is used.
+The decision on which elements of the structure should participate in Resolving Element is one of the important steps that we must take during PSEFABRIC setup for a new project. For this purpose the `vocabulary.str_voc` dictionary is used.
 
 In this example structure elements `'dc', 'vrf' and 'zone'` will be used for the demultiplexing decision.
 
