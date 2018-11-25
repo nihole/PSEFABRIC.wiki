@@ -44,11 +44,11 @@ See [psef_logic.py](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p00
 One example. Let's consider condition:
 
 ```
-  * if (source and destination data-centers are the same) and (source and destination areas are the same) and (source and destination zones are the same) and (source and destination subzones are different) then
-    * ACI in the correspondent DC, tenant `'common'`
-      * commands: `aci_create_policy`/`aci_delete_policy`
-    * PA
-      * n/a
+  if (source and destination data-centers are the same) and (source and destination areas are the same) and (source and destination zones are the same) and (source and destination subzones are different) then
+    device: ACI in the correspondent DC, tenant `'common'`
+      commands: `aci_create_policy`/`aci_delete_policy`
+    device: Panorama
+      commands: n/a
 ```
 
 In psef_logic.py this part looks like:
