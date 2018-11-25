@@ -11,8 +11,8 @@ For which operations are you going to use PSEFABRIC?
 
 For example 
 
-* in the p001 project, we use it to manage security rules and subnets configuration
-* in the p002 project security rules management is implemented only
+* p001 project: security rules and subnets management
+* p002 project: security rules management only
 
 ### 1. Describe the equipment types
 
