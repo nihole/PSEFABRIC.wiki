@@ -34,7 +34,7 @@ PSEFABRIC can be used with any of these solutions while retaining its advantages
 
 ### What is PSEFABRIC?
 
-Let's imagine which approach would be ideal? 
+Let's imagine which management approach would be ideal? 
 
 * a single point of administration for the entire network infrastructure
 * simple, user-friendly interface
