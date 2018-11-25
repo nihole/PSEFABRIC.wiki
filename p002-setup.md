@@ -7,7 +7,7 @@ Now we have enough information to
 5. describe equipment in **host_to_type.py**
 6. create **encapsulation scripts**, if necessary, to adapt configuration to the automation tools or equipment management interface
 
-We will use copy & paste for Palo Alto Panorama configuration and Postman application for the REST request to ACI. Thus, we don't need to create **configuration uploading scripts** or integrate PSEFABRIC with an existing automation solution
+We will use copy & paste for Palo Alto Panorama configuration and Postman application for the REST request to ACI. Thus, we don't need to create **configuration uploading scripts** or integrate PSEFABRIC with some existing automation solutions.
 
 ### 1. YANG
 
