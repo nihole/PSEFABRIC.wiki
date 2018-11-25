@@ -12,7 +12,7 @@ At this level, several tasks are solved (see scripts comments).
 But we have one important for creating a new project task here.
 When we set up PSEFABRIC for a new network infrastructure, we need to keep that in mind.
 
-Structure and parameters names used in the PSEFABRIC code are fixed:
+Structure Element and parameter names used in the PSEFABRIC code are fixed:
 These are:
 
 * Structure: str_1, str_2, ..., str_9, vlans
@@ -52,9 +52,9 @@ These are:
   * ...
   * plc_par_6
 
-If we want to use other names in COND interface (YANG configuration) then we have to use vocabulary to let PSEFABRIC be aware of it. Using this vocabulary PSEFABRIC transforms interface names to the predefined ones.
+If we want to use other names in CONFD interface (YANG configuration) then we have to use vocabulary to let PSEFABRIC be aware of it. Using this vocabulary PSEFABRIC transforms interface names to the predefined ones.
 
-See file $PROJECT/PSEF_SCRIPTS/vocabulary.py in the examples.
+See file [p001 vocabulary.py](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p001/PSEF_SCRIPTS/vocabulary.py) for the examples.
 
 
 ### Addition
