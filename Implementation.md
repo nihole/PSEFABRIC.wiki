@@ -1,3 +1,24 @@
-The implementation of the PSEFABRIC concept may vary. You may use different structures, a different global logic or even different suit of scripts. The main idea is that this approach is extremely flexible. You may apply this concept to various architects, vendors or set of equipment. And it may be done easily and in the cheapest way.
+### PSEFABRIC implementation
 
-You can also use this approach in combination with other modern solutions, such as network fabrics, sdn, usual automation (scripts, templates, ansible, puppets, Cisco UCSD ... ). In this case, PSEFABRIC gives you a simple and powerful method for integrating all these solutions into one logical management system.
+PSEFABRIC is a management approach based on 3 principles:
+
+* [Psefabric Management Data Flow Model](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-Management-Data-Flow-Model)
+* [Structure](https://github.com/nihole/PSEFABRIC/wiki/Structure)
+* [Global Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logic)  
+
+If these three concepts are present, we may say about PSEFABRIC.
+We may have a different suite of codes, different Management Agents (not CONFD), different management interface concept,  ...
+
+From this point of view, this is only one specific implementation of the PSEFABRIC concept.
+
+### PSEFABRIC projects
+
+One of the most important advantages of PSEFABRIC is flexibility. This means that we can quite easily implement this approach to the network infrastructures with different designs, vendors, equipment, topologies, routing ...
+
+To demonstrate this principle, [3 different projects](https://github.com/nihole/PSEFABRIC/wiki/Projects) have been created:
+
+* p000
+* p001
+* p002
+
+
