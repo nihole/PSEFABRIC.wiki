@@ -20,10 +20,10 @@ We may do it automatically, semi-automatically or manually.
 * Full automation
   * Automatically upload the data received from Layer 5 of DMDFM to the Control Planes (CP) of Managed Objects (MO) (or intermediate management systems)
 * Semi-automation
-  * We may use configuration files saved on the disc. For example, we may want to verify them before uploading and after that use some scripts to upload configuration to CP of MOs.
+  * We may use configuration files saved on the disc. We may want to verify them before uploading and after that use some scripts to upload configuration to CP of MOs (we use this approach for p001 project)
 * Manual
-  * Copy & Paste the configuration to the CP of MOs.
+  * Copy & Paste the configuration to the CP of MOs or to some application for configuration uploading (Postman for example) (we use this approach for p002 project).
 
-The recommended method is to use the “Manual” or “Semi-Automation” methods to change the configuration you are doing the first time or are not sure for any reason. When you have repeatedly tested some changes, you can add them to the automation processes.
+The recommended method is to use the “Manual” or “Semi-Automation” methods to change the configuration you are doing the first time or are not sure the results for any reason. When you have repeatedly tested some changes, you can add them to the automation processes.
 
 And, of course, having some kind of laboratory environment in which you can test any changes before production is the best approach.
