@@ -14,7 +14,7 @@ The idea of demultiplexing is to, based on the structural elements and Resolving
 Order of actions for different PSEFABRIC objects:
 
 * For each created/deleted/changed address:
-  * Values of parameters and structured elements are sent to [Global Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logix) description module (psef_logic.py)
+  * Values of parameters and structured elements are analyzed with Global Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logix) (psef_logic.py)
   * The reply consists of equipment names with equipment parameters and list of commands for each combination of equipment name/parameter
   * This answer is used for the creation of a new python dictionary 
 
