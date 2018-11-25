@@ -38,28 +38,4 @@ def mult_dict_address(str_dict, parameters):
   ...
   return (mult)
 ```
-Thus, this code fragment defines the following action with dc1_sw1 as a result of adding or removing an address:
 
-* in case of removal
-```python
-ctemplates.cisco_delete_address
-```
-And if the Structure Element attached to the removed address is `dc1_sw1` and this address is not aggregation network then:
-
-```python
-ctemplates.cisco_remove_vlan_to_trunk
-ctemplates.cisco_delete_svi
-ctemplates.cisco_delete_vlan
-ctemplates.cisco_delete_address
-```
-* in case of adding
-```python
-ctemplates.cisco_create_address
-```
-And if the Structure Alement attached to the removed address is `dc1_sw1` and this address is not aggregation network then:
-
-```python
-ctemplates.cisco_create_vlan
-ctemplates.cisco_create_svi
-ctemplates.cisco_create_address
-```
