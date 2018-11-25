@@ -7,9 +7,7 @@ Here is a step-by-step instruction for Ubuntu.
 
 ### Variables
 
-`$PSEFABRIC` and `$CONFD_DIR` are environment variables represented any path where you want to install PSEFABRIC and CONFD (http://www.tail-f.com).
-
-These variables are used in our scripts. So, we have to assign paths to them.
+`$PSEFABRIC` and `$CONFD_DIR` are environment variables representing any path where you want to install PSEFABRIC and CONFD (http://www.tail-f.com).
 
 For example, it might be something like that
 
@@ -22,7 +20,7 @@ export CONFD_DIR='/opt/QA/CONFD'
 
 "_Any variables added to these locations will not be reflected when invoking them with a sudo command, as sudo has a default policy of resetting the Environment and setting a secure path (this behavior is defined in /etc/sudoers). As a workaround, you can use sudo su that will provide a shell with root privileges but retaining any modified PATH variables. Alternatively, you can setup sudo not to reset certain environment variables by adding some explicit environment settings to keep in /etc/sudoers_" [link](https://help.ubuntu.com/community/EnvironmentVariables)
 
-So for ubuntu we may
+So for Ubuntu:
  
 `sudo visudo`
 
@@ -30,7 +28,7 @@ insert `Defaults        env_keep += "PSEFABRIC CONFD_DIR"`
 
 ### Psefabric installation
 
-Clone git repository in the `$PSEFABRIC`. 
+Clone git repository to `$PSEFABRIC`. 
 ```
 sudo mkdir $PSEFABRIC
 cd  $PSEFABRIC
