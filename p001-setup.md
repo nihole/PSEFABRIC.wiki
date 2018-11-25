@@ -58,7 +58,7 @@ if source and destination data-centers are the same but source and destination V
        device: dc1_sw1 
          commands: cisco_create_access/cisco_delete_access
 ```
-In psef_logic.py this part looks like:
+In psef_logic.py this piece looks like:
 
 ```
 if (dst_dc == 'DC1'):
