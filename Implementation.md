@@ -9,7 +9,7 @@ PSEFABRIC is a management approach based on 3 principles:
 If these three concepts are present, we may say about PSEFABRIC.
 We may have a different suite of codes, different Management Agents (not CONFD), different management interface concept,  ...
 
-From this point of view, this is only one specific implementation of the PSEFABRIC concept.
+From this point of view, this is only one specific implementation of the PSEFABRIC approach.
 
 ### PSEFABRIC projects
 
