@@ -112,6 +112,6 @@ For more details see
 * [jload_xml.pl](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p001/EQ_SCRIPTS/jload_xml.pl)
 * [load_all.pl](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p001/EQ_SCRIPTS/load_all.pl)
 
-The last script (load_all.pl) is used for uploading configuration on all equipment. 
+The last script (load_all.pl) is used for uploading configuration to all equipment. 
 
 `perl load_all.pl`
