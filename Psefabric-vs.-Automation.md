@@ -9,6 +9,6 @@ For simplicity, the layers 2 through 4 of [Psefabric Management Data Flow Model]
 
 ![Psefabric approach:](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/psefabric_approach.jpg)
 
-Automation is an organic part of PSEFABRIC. But it is only one part of the concept. Only two layers of PSEFABRIC Management Data Flow Model are related to automation: "MOs Configuration Layer" and "Configuration Encapsulation Layer".
+Automation is an organic part of PSEFABRIC. But it is only one element of the concept. Only two layers of PSEFABRIC Management Data Flow Model are related to automation: "MOs Configuration Layer" and "Configuration Encapsulation Layer".
 
 Automation only doesn't give you a possibility to see the picture as a whole and manage all your network as one fabric. 
