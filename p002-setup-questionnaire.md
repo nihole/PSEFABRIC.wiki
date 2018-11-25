@@ -158,31 +158,32 @@ Change is considered as "delete/create new" (this does not mean that the final e
   * ACI
     * n/a
 * Policies
-  * **if** (source and destination data-centers are the same) **and** (source and destination areas are the same) **and** (source and destination zones are the same) **and** (source and destination subzones are different) **then**
-    * ACI in the correspondent DC, tenant `'common'`
+```
+  * if (source and destination data-centers are the same) and (source and destination areas are the same) and (source and destination zones are the same) and (source and destination subzones are different) then
+    * device: ACI APIC in the correspondent DC, tenant `'common'`
       * commands: `aci_create_policy`/`aci_delete_policy`
-    * PA
+    * device Panorama:
       * n/a
-  * **else if** (source and destination data-centers are the same) **and** (source and destination areas are the same) **and** (source and destination data-centers subzones are different) **then**
-    * ACI
+  * else if (source and destination data-centers are the same) and (source and destination areas are the same) and (source and destination data-centers subzones are different) then
+    * ACI APIC
       * n/a
     * Panorama, device group correspondent to DC/area
       * `pan_create_policy`/``pan_delete_policy`
-  * **else if** (source and destination data-centers are the same) **and** (source and destination areas are different) **then**
-    * ACI
+  * else if (source and destination data-centers are the same) and (source and destination areas are different) then
+    * ACI APIC
       * n/a
     * Panorama, device group correspondent to DC/source area 
       * `pan_create_policy_allapp_dst_transit`/`pan_delete_policy_allapp_dst_transit` 
     * Panorama, device group correspondent to DC/destination area 
       * `pan_create_policy_src_transit`/`pan_delete_policy_src_transit`   
-  * **else if** (source and destination data-centers are different **then**
-    * ACI
+  * else i* (source and destination data-centers are different then
+    * ACI APIC
       * n/a
     * Panorama, device group correspondent to source DC/source area
       * `pan_create_policy_allapp_dst_transit`/`pan_delete_policy_allapp_dst_transit` 
     * Panorama, device group correspondent to destination DC/destination area 
       * `pan_create_policy_src_transit`/`pan_delete_policy_src_transit`  
-
+```
 These command names are arbitrary. Later they will be associated with templates that provide real configuration commands for the equipment.
 
 ### 7. Configuration data format
