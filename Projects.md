@@ -3,7 +3,7 @@ One of the most important advantages of PSEFABRIC is flexibility. This means tha
 To demonstrate this principle, 3 different projects have been created:
 * p000
 
-  * This is a project with a base configuration and may be used as a template for a new project creation. If you want to create a project new_project copy all files and folders from $PSEFABRIC/PROJECTS/p000 to a new folder $PSEFABRIC/PROJECTS/new_project and change these files in accordance with requirements of the project.
+  * This is a project with a base configuration and may be used as a template for a new project creation. If you want to create a project new_project copy all files and folders from $PSEFABRIC/PROJECTS/p000 to a new folder $PSEFABRIC/PROJECTS/new_project and change these files in accordance with requirements of new project.
 * p001
   * Equipment: Cisco routers/switches, Cisco ASA, Juniper FW
   * Topology: 3 data-centers
