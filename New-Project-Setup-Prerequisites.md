@@ -76,7 +76,7 @@ So we have to answer the next questions:
   * Example 2 (p002 project): data-centers, areas, zones, sub-zones
 
 For each Structural Element, you may also have different entities for different vendors/equipment.
-As in the case of PSEFABRIC objects mapping (see the section above) you have to create a one-to-one correspondence for the logical elements across the entire infrastructure.
+As in the case of PSEFABRIC objects mapping (see the section above) you have to create a one-to-one correspondence for the logical segments across the entire infrastructure.
 
 Example (p002 project):
 * Data-center
@@ -107,9 +107,9 @@ The most common implementation of parameters are
 This parameter, as well as the device name and the list of commands, is attached to the PSEFABRIC object at the Demultiplexer level (psef_logic.py).
 
 The fact is that it is not enough to know the name (or IP address) of the device must be configured.
-In addition, some extra information may be required, such as the name of device-group or template in case of Palo-Alto Panorama or Tenant name for Cisco ACI APIC configuration.
+Some extra information may also be required, such as the name of device-group or template in case of Palo-Alto Panorama or tenant name for Cisco ACI APIC configuration.
 
-It is a good idea if it is possible to correlate the logical segments and equipment parameters.
+If it is possible it is a good idea to correlate the logical segments and equipment parameters.
 
 For example, in the p002 project, we have this mathing for PA:
 
@@ -121,9 +121,9 @@ For example, in the p002 project, we have this mathing for PA:
 ### 6. Global Logic
 This is a central concept od PSEFABRIC.
 
-We need to describe which commands we need to implement and for which element as a response to a PSEFABRIC configuration change. The decision is made on the Demultiplexer layer on the basis of Structural Elements and parameters.
+We need to describe which commands we need to implement and for which network elements as a response to a PSEFABRIC configuration change. The decision is made on the Demultiplexer layer on the basis of Structural Elements and parameters.
 
-The command, in this case, means some name of the operation, for example, 'create_vlan'.
+The command, in this case, means no more than some name of the operation, for example, 'create_vlan'.
  
 ### 7. Configuration data format
 * Which format are we going to use for configuration data?
