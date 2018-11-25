@@ -185,30 +185,39 @@ Change is considered as "delete/create new" (this does not mean that the final e
 * Application-sets
   * n/a
 * Policies
-  * if source and destination data-centers are different then
-    * if destination data-center is DC1 then
-      * dc1_fw1: **srx_create_policy/srx_delete_policy**
-      * dc1_sw1: **cisco_create_access/cisco_delete_access**
-    * if destination data-center is DC2 then
-      * dc2_fw1: **asa_create_policy/asa_delete_policy**
-    * if destination data-center is DC3 then
-      * dc1_r1: **zbf_create_policy/zbf_delete_policy**
-  * if source and destination data-centers are the same but source and destination VRFs are different then
-    * if data-center is DC1 (any source/destination VRFs) then
-       * dc1_fw1: **srx_create_policy/srx_delete_policy**
-       * dc1_sw1: **cisco_create_access/cisco_delete_access**
-    * if data-center is DC2 (any sorce/destination VRFs) then
-       * dc2_fw1: **asa_create_policy/asa_delete_policy**
-    * if data-center is DC2 then
-       * n/a
-  * if source and destination data-centers are the same and source and destination VRFs are the same then
-    * if data-center is DC1 (any VRF):    
-       * dc1_sw1: **cisco_create_access/cisco_delete_access**
-    * if data-center is DC2 (any VRF) then: 
-       * nothing
-    * if data-center is DC3 then: 
-       * nothing
-
+```
+  if source and destination data-centers are different then
+    if destination data-center is DC1 then
+      device: dc1_fw1 
+        commands: srx_create_policy/srx_delete_policy
+      device: dc1_sw1 
+        commands: cisco_create_access/cisco_delete_access
+    if destination data-center is DC2 then
+      device: dc2_fw1 
+        commands: asa_create_policy/asa_delete_policy
+    if destination data-center is DC3 then
+      device: dc1_r1 
+        commands: zbf_create_policy/zbf_delete_policy
+  if source and destination data-centers are the same but source and destination VRFs are different then
+    if data-center is DC1 (any source/destination VRFs) then
+       device: dc1_fw1 
+         commands: srx_create_policy/srx_delete_policy
+       device: dc1_sw1 
+         commands: cisco_create_access/cisco_delete_access
+    if data-center is DC2 (any sorce/destination VRFs) then
+       device: dc2_fw1 
+         commands: asa_create_policy/asa_delete_policy
+    if data-center is DC2 then
+       nothing
+  if source and destination data-centers are the same and source and destination VRFs are the same then
+    if data-center is DC1 (any VRF) then    
+       device: dc1_sw1: 
+         ccommands: cisco_create_access/cisco_delete_access
+    if data-center is DC2 (any VRF) then: 
+       nothing
+    if data-center is DC3 then: 
+       nothing
+```
 **For subnets management:**
 
 * Addresses creation/deleting 
