@@ -10,7 +10,7 @@ The second one is designed in the same way.
 
 ### List of equipment:
 
-We do not want to manage MPLS equipment, so we will skip it.
+We do not want to manage MPLS equipment, so we skip it.
 
 * pa_panorama - Palo Alto Panorama
 * apic_aci_dc1 - Cisco APIC
@@ -40,11 +40,11 @@ We have the next hierarchical segmentation:
 ### Security
 
 * ACI contracts
-  * control only inter-subzone traffic (inside the same data-center, area and zone)
+  * control only intra-zone (inside the ame zone) inter-subzone traffic
   * permit ANY for ACI <-> PA traffic (will be controlled on PA side)
 * PA policies
   * implemented for all inter-zone traffic and as result due to hierarchical logical segmentation for all inter-area and inter-dc traffic.
-  * for inter-zone traffic inside the same area one security rule should be created (from source to destination zone)
+  * for inter-zone intra-area traffic (inside the same area) one security rule should be created (from source to destination zone)
   * for inter-area traffic two security rules should be created
     * on the source VSYS: from source zone towards SZ-outside zone with specific source and destination address-groups but with 'any' services/applications
     * on the destination VSYS: from SZ-outside zone towards the destination zone with specific source and destination address-groups and specific service/application (if needed)
