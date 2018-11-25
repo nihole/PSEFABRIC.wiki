@@ -45,11 +45,9 @@ It also provides a set of interfaces and protocols for administration:
 * http 
 * cli
 
-The entire configuration of a PSEFABRIC is performed by the configuration of this engine.
-It is thanks to this element that the administrator gets an impression that he works with a network fabric.
 
 Configuration Management Engine is an essential part of the PSEFABRIC, but it is not a part of this project except one element.
-This element is YANG data model. We use it to describe a PSEFABRIC configuration model structure. This way we may create cisco-like or juniper-like etc. configuration model or create something new one.  
+This element is YANG data model. We use it to describe a PSEFABRIC configuration model structure. 
 
 #### 2. Configuration Analyser Layer
 The function of this layer is preliminary data processing.
