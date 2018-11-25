@@ -11,6 +11,8 @@ We will use copy & paste for Palo Alto Panorama configuration and Postman applic
 
 ### 1. YANG
 
+See [YANG Folder](https://github.com/nihole/PSEFABRIC/tree/master/PROJECTS/p002/PSEF_YANG)
+
 * Add PSEFABRIC Structure Element types in **psefabric-types.yang** (data-centers, VRFs, equipment, interfaces, VLANs):
 
 ```
