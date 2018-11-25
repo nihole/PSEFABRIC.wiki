@@ -3,20 +3,19 @@
 
 ### Introduction
 
-In spite of the complexity of modern networks, the main task of them is, of course, traffic transmission and from the application point of view, only two simple things are usually required: subnets and connectivity. 
+In spite of the complexity of modern networks, from the application point of view, only two simple things are required: subnets and connectivity. 
 
 But from the network architecture perspective, the task is certainly not so simple.
 We have to think about such things as physical connectivity, switching, routing, security, redundancy, performance, ...
 
 We also need to add the possibility of using different architectures, different vendors, and different equipment. As a result, for the same task, we have a huge number of possible realizations.
 
-So we have a straightforward view from the level of application and a very complicated picture from the network perspective. It means that we probably can't completely resolve this conflict in general. 
+So we have a straightforward view from the level of application and a rather complicated picture from the network perspective. 
 
-But the good news is that if your network infrastructure has been created, then for that particular infrastructure
-almost all of these things are now determined, and we no longer need to think about it.
+But the good news is that if your network infrastructure has been created, then for that particular infrastructure almost all of this stuff is now determined, and we no longer need to think about it.
 We usually have a limited set of daily operational tasks. 
 
-The very general idea of PSEFABRIC is to take some important isolated set of operational actions (create subnets or security rules for example) and provide a simple interface for them.
+The very general idea of PSEFABRIC is to take some important isolated set of operations (like subnets or security rules management) and provide a simple interface for them.
 
 This idea is not new of course. There are some approaches which usually used for that.
 
@@ -25,13 +24,13 @@ In general, we may
   * [network fabrics](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-vs.-Network-Fabric)
   * [SDN solutions](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-vs.-SDN)
 * use some instruments designed specifically for our particular network
-  * [automation with scripts, templates, ansible, etc.](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-vs.-Automation)
+  * [automation with scripts, templates, Ansible, etc.](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-vs.-Automation)
 * try to use some universal approaches suitable for some limited range of tasks, architectures, and equipment
   * [different network management systems](https://github.com/nihole/PSEFABRIC/wiki/Psefabric-vs.-Management-Systems)
 
 Each of these approaches has strengths and weaknesses. 
 
-PSEFABRIC can be used with any of these solutions preserving their advantages and compensating for their shortcomings. It also gives some new benefits.
+PSEFABRIC can be used with any of these solutions while retaining its advantages and compensating for their disadvantages. It also provides some new benefits.
 
 ### What is PSEFABRIC?
 
