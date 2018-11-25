@@ -64,8 +64,6 @@ For example, for the project p002 we have 2 different kinds of equipment: Palo A
 If you can create a one-to-one correspondence relationship across the entire infrastructure, this is a good sign, because you will have a unified approach.
 If this is not the case, you can use other PSEFABRIC tools to mitigate this.
 
-For example, in the p002 project, we do not have entities corresponding to the Application/Application-set objects for ACI and we use the object parameters to inform PSEFABRIC that these objects are not applicable to ACI.
-
 ### 3. Network Logical Segmentation
 First of all, we must think about a PSEFABRIC Structure Elements and Global Logic.
 
