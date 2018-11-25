@@ -17,11 +17,11 @@ Two dictionaries from the Demultiplexer layer are used (see [Demultiplexer Layer
 * cmd_for_host_full
 * cmd_for_host_diff
 
-The using of these two dictionaries is the result of the fact that for different vendors/equipment/configuration method (cli, netconf, ...) different approach should be used. See comments in the cfg.cfg function.
+The using of these two dictionaries is the result of the fact that for different vendors/equipment/configuration method (cli, netconf, ...) different approaches should be used. See comments in the cfg.cfg function.
  
 ### Templates
 
-For each command received from the Demultiplexer layer, a template has to be provided on the basis of which the actual equipment configuration will be created.
+For each command received from the Demultiplexer layer, a template has to be provided on the basis of which the equipment configuration will be created.
 
 Here is an example of a template for VLAN creation/deleting on Cisco switches (project p001 file ctemplate.py):
 
