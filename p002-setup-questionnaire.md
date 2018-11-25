@@ -230,4 +230,4 @@ See ptemplates.py and acitemplates.py
 
 ### 9. Uploading tools
 
-We don't use copy & paste for Palo Alto Panorama configuration and Postman application for the REST requests to ACI.
+We use copy & paste for Palo Alto Panorama configuration and Postman application for the REST requests to ACI.
