@@ -26,7 +26,7 @@ For example for p001 we have:
 
 ### 2. PSEFABRIC objects mapping onto the network infrastructure
 
-In this PSEFABRIC implementation we have the next objects:
+In this PSEFABRIC implementation we have the next PSEFABRIC configuration objects:
 
 * Addresses
 * Address-sets
