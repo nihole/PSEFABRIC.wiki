@@ -196,7 +196,7 @@ Change is considered as "delete/create new" (this does not mean that the final e
     device: Panorama, device group correspondent to destination DC/destination area 
       commands: `pan_create_policy_src_transit`/`pan_delete_policy_src_transit`  
 ```
-These command names are arbitrary. Later they will be associated with templates that provide real configuration commands for the equipment.
+Command names used in psef_logic.py dictioanaes are arbitrary. Later they will be associated with templates that provide real configuration commands for the equipment.
 
 ### 7. Configuration data format
 
