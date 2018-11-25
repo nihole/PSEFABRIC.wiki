@@ -1,6 +1,7 @@
 
 There is a powerful debugging mechanism in this PSEFABRIC implementation. You may examine all essential internal data exchange.
 If debugging is on this information is saved in the folder `$PSEFABRIC/PSEF_LOGS/`.  
+
 For ease of reading, they will be saved in json format.
 
 You may turn it on/off in `$PSEFABRIC/PSEF_SCRIPTS/psef_debug.py`
