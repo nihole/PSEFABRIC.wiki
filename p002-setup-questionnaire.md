@@ -25,7 +25,7 @@ We also have PA FWs and ACI leaf/spine switches but we are not going to manage t
 
 ### 4. Object parameters
 
-Remember that for any PSEFABRIC object we can use up to 6 parameters. The first and second are logical, while others are string type.
+Remember that for any PSEFABRIC object we can use up to 6 parameters. The first and the second ones are logical, while others are string type.
 
 * Addresses
   * addr_par_1 -> configure-addr
@@ -64,7 +64,7 @@ Remember that for any PSEFABRIC object we can use up to 6 parameters. The first 
 
 Parameters description:
 
-These parameters will be used to inform PSEFABRIC if we need to configure the correspondent objects or not:
+These parameters will be used to inform PSEFABRIC if we need to implement the configuration of the correspondent objects to real equipment or not:
 * configure-addr 
 * configure-addrset 
 * configure-svc
