@@ -1,4 +1,4 @@
-An example of a possible configuration is demonstrated here (see correspondent configuration PSEFABRIC commands) 
+An example of a possible configuration is demonstrated here (see correspondent configuration PSEFABRIC commands): 
 
 * Addresses:
 
