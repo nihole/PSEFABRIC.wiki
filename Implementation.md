@@ -7,9 +7,9 @@ PSEFABRIC is a management approach based on 3 principles:
 * [Global Logic](https://github.com/nihole/PSEFABRIC/wiki/Global-Logic)  
 
 If these three concepts are present, we may say about PSEFABRIC.
-We may have a different suite of codes, different Management Agents (not CONFD), different management interface concept,  ...
+But implementations may be different. We may have a different suite of codes, different Management Agents (not CONFD), different management interface concept,  ...
 
-From this point of view, this is only one specific implementation of the PSEFABRIC approach.
+From this point of view, only one specific implementation of the PSEFABRIC approach is present here.
 
 ### PSEFABRIC projects
 
