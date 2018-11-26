@@ -81,8 +81,9 @@ See [host_to_type.py](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p
 
 ### 6. Encapsulation scripts
 
-Because we are not going to use any intermediate automation tools we don't use encapsulation scripts in this example.
+Because we are not going to use any intermediate automation tools for Panorama we don't use encapsulation scripts for Palo Alto configuration.
 
+For ACI configuration we use Postman. Thus we "encapsulate" our json body (see [aci_cfg_correction.py](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p002/PSEF_SCRIPTS/aci_cfg_correction.py))
 
 ### 7. Uploading scripts
 
