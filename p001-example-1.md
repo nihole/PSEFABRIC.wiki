@@ -2,7 +2,7 @@
 
 This example shows how to manage (create/delete/change) vlans, networks, interfaces. In this example, we will configure all networks (except loopbacks), vlans, interfaces (https://github.com/nihole/PSEFABRIC/wiki/Structure) described in the scheme above are configured here. 
 
-### Preconditions
+### Prerequisites
 
 * [Installation procedure](https://github.com/nihole/PSEFABRIC/wiki/Installation) has to be done
 * [EVE lab environment](https://github.com/nihole/PSEFABRIC/wiki/Examples) has to be installed
