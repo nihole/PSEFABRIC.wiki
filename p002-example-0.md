@@ -94,7 +94,7 @@ We will divide the task of configuration creation into two stages:
   ```
   You will see the Panorama and ACI configuration created.
 
-  File apic_aci_dc1.json should be empty because we are not going to create EP/EPGs/Filters on ACI site in this example (see [6.Global Logic]t(https://github.com/nihole/PSEFABRIC/wiki/p002-setup-questionnaire)]
+  File apic_aci_dc1.json should be empty because we are not going to create EP/EPGs/Filters on ACI site in this example (see [6.Global Logic](https://github.com/nihole/PSEFABRIC/wiki/p002-setup-questionnaire)]
 
 * PA configuration
   * Connect to Panorama via ssh
