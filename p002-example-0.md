@@ -68,40 +68,21 @@ See also [diagram](https://github.com/nihole/PSEFABRIC/wiki/p002-design)
 
 ### PSEFABRIC configuration
 
-We will divide the task of configuration creation into two stages:
+We will divide the task of configuration creation into four stages:
 
 * Create structure, addresses, address-sets, services, service-sets, application, application-sets
-  * PSEFABRIC configuration
-  * Panorama configuration
-  * ACI configuration (not needed in this case)
+  * PSEFABRIC (CONFD) configuration
+  * copy & paste the created configuration to Panorama via cli
+  * implement the created configuration to ACI with postman POST (not needed in this case)
 * Create policies
-  * PSEFABRIC configuration
-  * Panorama configuration
-  * ACI configuration 
-
-#### Create structure, addresses, address-sets, services, service-sets, application, application-sets
-
-* PSEFABRIC CONFD configuration
-  * Copy [PSEFABRIC configuration](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p002/DOCS/EXAMPLES/EXAMPLE_0/AD/term_download.conf) (except policy configuration) and paste it in PSEFABRIC (CONFD session in configuration mode)
-
-  * Commit config and verify that there are no errors there (see the first terminal session CONFD has been started with the command `sudo make all start`)
-
-  * In the third terminal session 
-  ```
-  cd $PSEFABRIC/PSEF_CONF/EQ_CONF
-  more panorama.txt
-  more apic_aci_dc1.json
-  ```
-  You will see the Panorama and ACI configuration created.
-
-  File apic_aci_dc1.json should be empty because we are not going to create EP/EPGs/Filters on ACI site in this example (see [6.Global Logic](https://github.com/nihole/PSEFABRIC/wiki/p002-setup-questionnaire)]
-
-* PA configuration
-  * Connect to Panorama via ssh
-  * Copy and paste the output of panorama.txt 
-  * Verify that configuration is implemented om Panorama
-
-* ACI configuration
-  * We have nothing to configure in this case
- 
-
+  * PSEFABRIC (CONFD) configuration
+  * copy & paste the created configuration to Panorama via cli
+  * implement the created configuration to ACI with postman POST
+* Delete policies
+  * PSEFABRIC (CONFD) configuration
+  * copy & paste the created configuration to Panorama via cli
+  * implement the created configuration to ACI with postman POST
+* Delete 
+  * PSEFABRIC (CONFD) configuration
+  * copy & paste the created configuration to Panorama via cli
+  * implement the created configuration to ACI with postman POST (not needed in this case)
