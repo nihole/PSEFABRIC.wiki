@@ -8,9 +8,11 @@ This example shows how to create and delete
 * address-sets
 * services
 * service-sets
+* applications
+* application-sets
 * policies (access between networks)
 
-### Preconditions
+### Prerequisites
 
 * [Installation procedure](https://github.com/nihole/PSEFABRIC/wiki/Installation) has to be done
 * Cisco dCloud session for ACI configuration 
