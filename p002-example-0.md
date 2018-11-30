@@ -88,7 +88,7 @@ We will divide the task of configuration creation into four stages:
   * PSEFABRIC (CONFD) configuration
   * copy & paste the created configuration to Panorama via cli
   * implement the created configuration to ACI with postman POST
-* Delete 
+* Delete structure, addresses, address-sets, services, service-sets, application, application-sets
   * PSEFABRIC (CONFD) configuration
   * copy & paste the created configuration to Panorama via cli
   * implement the created configuration to ACI with postman POST (not needed in this case)
