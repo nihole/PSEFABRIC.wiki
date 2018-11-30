@@ -53,12 +53,12 @@ All configuration of PSEFABRIC will be performed in this window.
 
 * Create one more terminal session
 
-In this point, we have 3 terminal sessions.
+At this point, we have 3 terminal sessions.
 
 Now we may start our configurations.
 
 ### Configuration
-Configuration for the Example 0 is located in the file '$PROJECTS/p002/DOCS/EXAMPLES/EXAMPLE_0/AD/term_download.conf'
+Configuration for the Example 0 is located in the file `$PROJECTS/p002/DOCS/EXAMPLES/EXAMPLE_0/AD/term_download.conf`
 
 You may also refer to [p002 example 0](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p002/DOCS/EXAMPLES/EXAMPLE_0/AD/term_download.conf)
 
@@ -73,7 +73,7 @@ We will divide the task of configuration creation into two stages:
 * Create structure, addresses, address-sets, services, service-sets, application, application-sets
   * PSEFABRIC configuration
   * Panorama configuration
-  * ACI configuration (not needed in thid case)
+  * ACI configuration (not needed in this case)
 * Create policies
   * PSEFABRIC configuration
   * Panorama configuration
@@ -87,21 +87,21 @@ We will divide the task of configuration creation into two stages:
   * Commit config and verify that there are no errors there (see the first terminal session CONFD has been started with the command `sudo make all start`)
 
   * In the third terminal session 
-```
-cd $PSEFABRIC/PSEF_CONF/EQ_CONF
-more panorama.txt
-more apic_aci_dc1.json
-```
+  ```
+  cd $PSEFABRIC/PSEF_CONF/EQ_CONF
+  more panorama.txt
+  more apic_aci_dc1.json
+  ```
+  You will see the Panorama and ACI configuration created.
 
-You will see the Panorama and ACI configuration created.
-
-File apic_aci_dc1.json should be empty because we are not going to create EP/EPGs/Filters on ACI site in this example (see [6.Global Logic[(https://github.com/nihole/PSEFABRIC/wiki/p002-setup-questionnaire)]
+  File apic_aci_dc1.json should be empty because we are not going to create EP/EPGs/Filters on ACI site in this example (see [6.Global Logic]t(https://github.com/nihole/PSEFABRIC/wiki/p002-setup-questionnaire)]
 
 * PA configuration
   * Connect to Panorama via ssh
   * Copy and paste the output of panorama.txt 
   * Verify that configuration is implemented om Panorama
 
-ACI configuration
-  * 
+* ACI configuration
+  * We have nothing to configure in this case
+ 
 
