@@ -16,7 +16,7 @@ This example shows how to create and delete
 
 * [Installation procedure](https://github.com/nihole/PSEFABRIC/wiki/Installation) has to be done
 * Cisco ACI APIC for configuration
-  * I use Cisco dCloud lab [Cisco Datacenter Automation with Ansible v1](https://dcloud2-lon.cisco.com/content/demo/310094?returnPathTitleKey=content-view&isLoggingIn=true). It is free
+  * I use Cisco dCloud lab [Cisco Datacenter Automation with Ansible v1](https://dcloud2-lon.cisco.com/content/demo/310094?returnPathTitleKey=content-view&isLoggingIn=true)
   * It should be pre-configured in accordance with [our design](https://github.com/nihole/PSEFABRIC/wiki/p002-design): tenants, VRFs, applications, EPGs
 * Panorama virtual/hardware appliances for PA configuration
   * It should be pre-configured in accordance with [our design](https://github.com/nihole/PSEFABRIC/wiki/p002-design): device-groups
