@@ -43,7 +43,6 @@ It also provides a set of interfaces and protocols for administration:
 * snmp
 * rest
 * http 
-* cli
 
 
 Configuration Management Engine is an essential part of the PSEFABRIC, but it is not a part of this project except one element.
