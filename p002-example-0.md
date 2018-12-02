@@ -1,5 +1,7 @@
 [video guide](https://youtu.be/ecKux8eecNU)
 
+![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/p002_ex0_PMDFM_logic.png)
+
 ### Brief descrition
 
 This example shows how to create and delete
