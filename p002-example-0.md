@@ -14,7 +14,7 @@ This example shows how to create and delete
 
 ### Order of actions
 
-* We will use the CONFD interface as PSEFABRIC interface. [Configuration](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p002/DOCS/EXAMPLES/EXAMPLE_0/AD/term_download.conf) will be downloaded to PSEFABRIC.
+* We will use the CONFD interface as PSEFABRIC interface. [Configuration](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p002/DOCS/EXAMPLES/EXAMPLE_0/AD/term_download.conf) will be uploaded to PSEFABRIC.
 
 * Then PSEFABRIC Layers 1 - 5 transform this to the configuration files for the real equipment (Cisco ACI, PA Panorama). These files are saved in the folder `$PSEFABRC/PSEF_CONF/EQ_CONF`.
 
