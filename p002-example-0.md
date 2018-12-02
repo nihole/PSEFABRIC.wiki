@@ -18,7 +18,7 @@ This example shows how to create and delete
 
 * Then PSEFABRIC Layers 1 - 5 transform this to the configuration files for the real equipment (Cisco ACI, PA Panorama). These files are saved in the folder `$PSEFABRC/PSEF_CONF/EQ_CONF`.
 
-* We will upload these configs to ACI and Panorama. Methods:
+* We will upload these configs to ACI and Panorama using
   * Copy & Paste for PA
   * Postman application for Cisco ACI
 
