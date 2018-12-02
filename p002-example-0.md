@@ -1,7 +1,5 @@
 [video guide](https://youtu.be/ecKux8eecNU)
 
-![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/p002_ex0_PMDFM_logic.png)
-
 ### Brief descrition
 
 This example shows how to create and delete
@@ -13,6 +11,19 @@ This example shows how to create and delete
 * applications
 * application-sets
 * policies (access between networks)
+
+### Order of actions
+
+* We will use the CONFD interface as PSEFABRIC interface. [Configuration](https://github.com/nihole/PSEFABRIC/blob/master/PROJECTS/p002/DOCS/EXAMPLES/EXAMPLE_0/AD/term_download.conf) will be downloaded to PSEFABRIC.
+
+* Then PSEFABRIC Layers 1 - 5 transform this to the configuration files for the real equipment (Cisco ACI, PA Panorama). These files are saved in the folder `$PSEFABRC/PSEF_CONF/EQ_CONF`.
+
+* We will upload these configs to ACI and Panorama. Methods:
+  * Copy & Paste for PA
+  * Postman application for Cisco ACI
+
+![](https://github.com/nihole/PSEFABRIC/blob/master/PSEF_DOCS/p002_ex0_PMDFM_logic.png)
+
 
 ### Prerequisites
 
