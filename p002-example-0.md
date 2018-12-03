@@ -1,4 +1,3 @@
-[video guide](https://youtu.be/ecKux8eecNU)
 
 ### Brief descrition
 
